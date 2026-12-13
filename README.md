@@ -4,6 +4,8 @@
 
 从 [GitHub Releases](https://github.com/allexxex/DouShanLuma/releases) 下载 Windows 预览包，解压后运行 `Start.cmd`。包内自带所需运行时。日常自动回复还需配置 OneBot 机器人并启用转发。详见 [本版说明](docs/RELEASE-0.4.13.md)、[开发交接](docs/HANDOFF-0.4.13.md) 和 [自动构建](docs/GITHUB-RELEASE.md)。
 
+后续开发见 [开发 TODO](TODO.md)，按优先级记录已知问题、待验收项和完成标准。
+
 在 Windows 上把抖音聊天的**指定文字私聊**接入本机控制台和 OneBot 11。可以只收信、在日志中手动回复，或由 AstrBot 自动回复。关闭浏览器后，托盘程序继续运行。
 
 **想手动模拟不同的人发消息，或测试自己的程序**，解压单独的 `DouShanLuma-PortLab-win-x64-v0.4.13.zip`，双击 `DouShanLuma.Lab.exe`。在[本机联调页](docs/PORT-LAB.md)切换 Alice、Bob、Cara，输入同一段文字、隐藏会话或重启验证。默认联调端口 17633，不需要真实账号。
