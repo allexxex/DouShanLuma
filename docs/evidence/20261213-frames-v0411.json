@@ -1,0 +1,247 @@
+{
+  "scope": "Two separate test-instrumentation failures on the same Windows runtime and additional independent probes. Earlier partial runs are excluded from release acceptance. The Windows reader now counts a layout only after reading the full tree.",
+  "version": "0.4.11",
+  "runtimeSHA256": "f79b6055b716124749c64ad1b24caee2735e3594df2d24a425d9c18cb2eea57f",
+  "workerSHA256": "ee2372ee56663824111775ff1dfaeb59044c2feda5ef8030fd562e6d83f9be90",
+  "coreSHA256": "fff776f5f9db3a3e1c0a4787a88394d38421c4643aab55c99f696a6c731cbf55",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "realContacts": false,
+  "realKeyboard": false,
+  "partialRuns": [
+    {
+      "name": "A previous cap of four skipped frames per switch rejected a complete short probe",
+      "accepted": false,
+      "result": "pass",
+      "completed": 2,
+      "switches": 21,
+      "received": 12,
+      "confirmed": 12,
+      "clicks": 12,
+      "keyboardBatches": 12,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "maxActionWaitMs": 22943,
+      "staleFrameDelayMs": 550,
+      "msaa": {
+        "captures": 170,
+        "staleSkips": 104,
+        "objects": 17762,
+        "maxNodes": 149,
+        "maxCaptureMs": 340
+      },
+      "verifiedStorage": true,
+      "timings": [
+        {
+          "round": 1,
+          "elapsed": 22943,
+          "firstMs": 3541
+        },
+        {
+          "round": 2,
+          "elapsed": 19698,
+          "firstMs": 997
+        }
+      ]
+    },
+    {
+      "name": "A generated layout was counted before Windows finished reading it",
+      "accepted": false,
+      "error": "both layouts must reach oleacc, received 34/34/63",
+      "failedStage": {
+        "received": 3,
+        "confirmed": 3,
+        "queued": 0,
+        "blocked": 0,
+        "pending": 0,
+        "working": 0,
+        "unknown": 0
+      },
+      "finished": "2026-12-13T12:54:18.035Z"
+    }
+  ],
+  "slowHistory": {
+    "result": "pass",
+    "completed": 2,
+    "switches": 21,
+    "received": 12,
+    "confirmed": 12,
+    "clicks": 12,
+    "keyboardBatches": 12,
+    "duplicateIncoming": 0,
+    "remainingDraftMarkers": 0,
+    "maxActionWaitMs": 23255,
+    "staleFrameDelayMs": 550,
+    "msaa": {
+      "captures": 168,
+      "staleSkips": 104,
+      "skipsByFrame": [
+        20,
+        21,
+        21,
+        21,
+        21
+      ],
+      "objects": 17613,
+      "maxNodes": 149,
+      "maxCaptureMs": 292
+    },
+    "verifiedStorage": true,
+    "timings": [
+      {
+        "round": 1,
+        "elapsed": 23255,
+        "firstMs": 4429
+      },
+      {
+        "round": 2,
+        "elapsed": 19587,
+        "firstMs": 680
+      }
+    ]
+  },
+  "slowTitle": {
+    "result": "pass",
+    "completed": 4,
+    "switches": 24,
+    "received": 24,
+    "confirmed": 24,
+    "clicks": 24,
+    "keyboardBatches": 24,
+    "duplicateIncoming": 0,
+    "remainingDraftMarkers": 0,
+    "msaa": {
+      "captures": 287,
+      "staleSkips": 94,
+      "skipsByFrame": [
+        22,
+        24,
+        24,
+        24,
+        0
+      ],
+      "objects": 35389,
+      "maxNodes": 203,
+      "maxCaptureMs": 424
+    },
+    "verifiedStorage": true,
+    "titleFrameDelayMs": 360,
+    "titleTimings": [
+      {
+        "round": 1,
+        "inboundMs": 23249,
+        "confirmedMs": 23558
+      },
+      {
+        "round": 2,
+        "inboundMs": 15798,
+        "confirmedMs": 16263
+      },
+      {
+        "round": 3,
+        "inboundMs": 16408,
+        "confirmedMs": 16875
+      },
+      {
+        "round": 4,
+        "inboundMs": 18624,
+        "confirmedMs": 19559
+      }
+    ]
+  },
+  "directVisibleBot": {
+    "senders": 3,
+    "received": 6,
+    "uniqueReceipts": 6,
+    "inputs": 6,
+    "clicks": 6,
+    "switches": 11,
+    "restarts": 2,
+    "nativeCaptures": 116,
+    "flat": 51,
+    "wrapped": 57,
+    "working": 0,
+    "pending": 0,
+    "unknown": 0,
+    "modelCalls": 6,
+    "finished": "2026-12-13T12:56:51.224Z",
+    "cleanCoreExits": [
+      {
+        "exitCode": 0,
+        "pulsed": true,
+        "elapsedMs": 23,
+        "starts": 1
+      },
+      {
+        "exitCode": 0,
+        "pulsed": true,
+        "elapsedMs": 21,
+        "starts": 1
+      },
+      {
+        "exitCode": 0,
+        "pulsed": true,
+        "elapsedMs": 23,
+        "starts": 1
+      }
+    ],
+    "writesBeforeRestart": [
+      {
+        "confirmed": 3,
+        "inFlight": 0,
+        "remaining": 0,
+        "waitMs": 0
+      },
+      {
+        "confirmed": 6,
+        "inFlight": 0,
+        "remaining": 0,
+        "waitMs": 0
+      }
+    ]
+  },
+  "directRecovery": {
+    "senders": 3,
+    "received": 15,
+    "uniqueReceipts": 15,
+    "inputs": 15,
+    "clicks": 15,
+    "switches": 23,
+    "restarts": 2,
+    "nativeCaptures": 419,
+    "flat": 201,
+    "wrapped": 206,
+    "working": 0,
+    "pending": 0,
+    "unknown": 0,
+    "modelCalls": 15,
+    "hiddenAttempts": 0,
+    "otherRepliesDuringRecovery": 2,
+    "queuedDuringRecovery": 3,
+    "receivedAfterRestore": 2,
+    "reusedDeferredReceipt": true,
+    "waitAfterRestartMs": 186198,
+    "resumedAfterMs": 189893,
+    "finished": "2026-12-13T13:01:02.408Z"
+  },
+  "progressVerifier": {
+    "result": "pass",
+    "version": "0.4.11",
+    "sampled": 24,
+    "correctlyIncomplete": true,
+    "rejected": [
+      "non-simulation",
+      "desktop mismatch",
+      "changed version",
+      "changed core",
+      "partial success",
+      "extra click",
+      "repeated receipt",
+      "fraction",
+      "missing batch",
+      "time",
+      "unknown",
+      "fake restart",
+      "lost hold"
+    ]
+  }
+}

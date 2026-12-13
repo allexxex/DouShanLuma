@@ -1,0 +1,22 @@
+{
+  "suite": "approved_official_window",
+  "model": "fixed reply via local AstrBot",
+  "originalSettingsModified": false,
+  "previousMessages": 4,
+  "events": 1,
+  "modelCalls": 1,
+  "passedActions": 1,
+  "confirmed": 1,
+  "matchingOutgoing": 1,
+  "eventId": 5,
+  "restarted": true,
+  "duplicateEvents": 0,
+  "finished": "2026-12-12T07:45:42.023Z",
+  "subsequentCheck": {
+    "state": "observed",
+    "direction": "out",
+    "count": 1,
+    "read": true,
+    "checkedUtc": "2026-12-12 07:55:13 UTC"
+  }
+}

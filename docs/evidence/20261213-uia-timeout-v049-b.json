@@ -1,0 +1,134 @@
+{
+  "scope": "Isolated Windows UI Automation fixture using a managed profile and reverse OneBot. No real contacts, test failure excluded from completed runs.",
+  "version": "0.4.9",
+  "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+  "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "started": "2026-12-13T12:18:46.975Z",
+  "updated": "2026-12-13T12:24:14.081Z",
+  "result": "fail",
+  "errors": [
+    "Four replies not confirmed before timeout"
+  ],
+  "wallSeconds": 327,
+  "completed": 4,
+  "received": 16,
+  "confirmed": 16,
+  "clicks": 16,
+  "switches": 33,
+  "deadlineMs": 55000,
+  "roundMs": {
+    "median": 28058,
+    "p95": 43046,
+    "p99": 43046,
+    "max": 43046
+  },
+  "workerRestarts": 0,
+  "coreRestarts": 0,
+  "snapshot": {
+    "mode": "ready",
+    "detail": "ready",
+    "heartbeatAgeMs": 176,
+    "working": 1,
+    "unknown": 0,
+    "pending": 0,
+    "switches": 41,
+    "invocations": 19,
+    "ignoredEditorInput": 0,
+    "activations": 0,
+    "received": 20,
+    "sent": 19
+  },
+  "lastBatch": [
+    {
+      "sender": "A",
+      "state": "sent",
+      "attempts": 1,
+      "reason": "",
+      "sameChat": 1
+    },
+    {
+      "sender": "A",
+      "state": "sent",
+      "attempts": 1,
+      "reason": "",
+      "sameChat": 1
+    },
+    {
+      "sender": "B",
+      "state": "sent",
+      "attempts": 1,
+      "reason": "",
+      "sameChat": 1
+    },
+    {
+      "sender": "B",
+      "state": "working",
+      "attempts": 1,
+      "reason": "",
+      "sameChat": null
+    }
+  ],
+  "actions": [
+    {
+      "retcode": 0
+    },
+    {
+      "retcode": 0
+    },
+    {
+      "retcode": 0
+    }
+  ],
+  "activity": [
+    {
+      "event": "send_sent",
+      "reason": null
+    },
+    {
+      "event": "onebot_reply",
+      "reason": null
+    },
+    {
+      "event": "send_sent",
+      "reason": null
+    },
+    {
+      "event": "onebot_reply",
+      "reason": null
+    },
+    {
+      "event": "send_sent",
+      "reason": null
+    },
+    {
+      "event": "onebot_reply",
+      "reason": null
+    },
+    {
+      "event": "onebot_reply",
+      "reason": null
+    },
+    {
+      "event": "incoming",
+      "reason": null
+    },
+    {
+      "event": "incoming",
+      "reason": null
+    },
+    {
+      "event": "incoming",
+      "reason": null
+    },
+    {
+      "event": "incoming",
+      "reason": null
+    },
+    {
+      "event": "send_sent",
+      "reason": null
+    }
+  ],
+  "note": "Totals at the top only cover fully validated batches. The fixture snapshot includes the failed batch. The original deadline is unchanged. Timing alone cannot determine the source of a particular disconnect."
+}

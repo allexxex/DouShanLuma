@@ -1,0 +1,319 @@
+{
+  "scope": "Independent Windows tests using synthetic senders and simulated input. Identically named versions used different pre-release workers and different system load. Do not count these trials toward the simultaneous release runs.",
+  "latencyUnit": "ms",
+  "history": "Five stale transcript captures per change, 550 ms per stale capture. 45 s per reply batch. The first build missed the eighth batch. The second uses a fixed multi-recipient scheduling window. The third may reject old frames with a two-row check. All positive authorizations still require complete captures.",
+  "title": "A prior 0.4.6 endurance run timed out waiting for six incoming test codes with four old titles, with two replies pending or working. In a later controlled test the synthetic provider shows the old title for four reads of 360 ms each. The two 35 s budgets for reading and for subsequent receipts are unchanged. The patched worker retries the same verified previous selection without acting on partial reads.",
+  "controlledTitleSingleReply": {
+    "original": {
+      "staleReads": 4,
+      "result": "retry",
+      "reason": "visible_switching_conversation",
+      "inputs": 0,
+      "clicks": 0
+    },
+    "updated": {
+      "result": "sent",
+      "switches": 1,
+      "inputs": 1,
+      "clicks": 1,
+      "replayAddedClicks": 0
+    }
+  },
+  "tests": {
+    "oldLong": {
+      "version": "0.4.6",
+      "workerSHA256": "ab99ea9918601e3a08b5d6ca15dd7ef4faf6ffd42a8d4f069247f1e67c156a64",
+      "coreSHA256": "b127a5175b381686f414750369992d9600443d73a5b87bb04a5507cd68fdb7c2",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "started": "2026-12-13T03:21:13.601Z",
+      "checked": "2026-12-13T07:05:07.330Z",
+      "wallSeconds": 13433,
+      "nativeMsaa": true,
+      "completed": 186,
+      "received": 1210,
+      "confirmed": 1210,
+      "keyboardBatches": 1210,
+      "clicks": 1210,
+      "duplicateIncoming": 0,
+      "restarts": 0,
+      "switches": 3007,
+      "maxActionWaitMs": 38720,
+      "msaa": {
+        "captures": 38508,
+        "objects": 6137622,
+        "maxNodes": 206,
+        "maxCaptureMs": 1602
+      },
+      "result": "fail",
+      "running": {
+        "round": 187,
+        "mode": "test",
+        "fault": "delayedSelection"
+      },
+      "failureState": {
+        "pending": 1,
+        "working": 1,
+        "unknown": 0,
+        "heartbeatAgeMs": 3346,
+        "answers": 0
+      },
+      "errors": [
+        "Timed out: all inbound 6"
+      ]
+    },
+    "early": {
+      "version": "0.4.9",
+      "workerSHA256": "e6cf686e7269079f6c2fb7f9e6ef399a2b2cb76d85b5bebcf5097b4604b14c2f",
+      "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "started": "2026-12-13T07:08:42.257Z",
+      "checked": "2026-12-13T07:17:35.888Z",
+      "wallSeconds": 533,
+      "nativeMsaa": true,
+      "staleFrameDelayMs": 550,
+      "completed": 7,
+      "received": 48,
+      "confirmed": 42,
+      "keyboardBatches": 42,
+      "clicks": 42,
+      "duplicateIncoming": 0,
+      "restarts": 1,
+      "switches": 81,
+      "maxActionWaitMs": 45110,
+      "msaa": {
+        "captures": 982,
+        "objects": 138373,
+        "maxNodes": 203,
+        "maxCaptureMs": 567
+      },
+      "result": "fail",
+      "running": {
+        "round": 8,
+        "mode": "onebot",
+        "fault": "slowHistory"
+      },
+      "failureState": {
+        "pending": 0,
+        "working": 1,
+        "unknown": 0,
+        "heartbeatAgeMs": 5246,
+        "answers": 5
+      },
+      "errors": [
+        "Timed out: all OneBot action receipts"
+      ],
+      "actionLatency": [
+        26146,
+        25041,
+        38736,
+        41951,
+        40638,
+        39940,
+        37628,
+        45110
+      ]
+    },
+    "multi": {
+      "version": "0.4.9",
+      "workerSHA256": "b762ccb4c7714824d273a7c0a314a516e64d2fcf53780a4313e6e7f8126ef223",
+      "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "started": "2026-12-13T07:00:53.134Z",
+      "checked": "2026-12-13T07:19:57.992Z",
+      "wallSeconds": 1144,
+      "nativeMsaa": true,
+      "staleFrameDelayMs": 550,
+      "completed": 18,
+      "received": 108,
+      "confirmed": 108,
+      "verifiedStorage": true,
+      "keyboardBatches": 108,
+      "clicks": 108,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 2,
+      "switches": 195,
+      "maxActionWaitMs": 43970,
+      "msaa": {
+        "captures": 2404,
+        "objects": 366753,
+        "maxNodes": 203,
+        "maxCaptureMs": 2043
+      },
+      "result": "pass",
+      "errors": [],
+      "actionLatency": [
+        31874,
+        30584,
+        36338,
+        43970,
+        26359,
+        27027,
+        29894,
+        34636,
+        41364,
+        39524,
+        35158,
+        36583,
+        37727,
+        31152,
+        30449,
+        36828,
+        36858,
+        37927
+      ]
+    },
+    "partial": {
+      "version": "0.4.9",
+      "workerSHA256": "54de7c44c2945fe64a05ddaf8532cf51988a8960b1b916dfb768c07e6ac54570",
+      "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "started": "2026-12-13T07:09:01.270Z",
+      "checked": "2026-12-13T07:25:27.943Z",
+      "wallSeconds": 986,
+      "nativeMsaa": true,
+      "staleFrameDelayMs": 550,
+      "completed": 18,
+      "received": 108,
+      "confirmed": 108,
+      "verifiedStorage": true,
+      "keyboardBatches": 108,
+      "clicks": 108,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 2,
+      "switches": 195,
+      "maxActionWaitMs": 37481,
+      "msaa": {
+        "captures": 1625,
+        "staleSkips": 780,
+        "objects": 247422,
+        "maxNodes": 203,
+        "maxCaptureMs": 1021
+      },
+      "result": "pass",
+      "errors": [],
+      "actionLatency": [
+        29420,
+        21603,
+        32653,
+        37481,
+        35561,
+        32496,
+        31614,
+        25188,
+        36962,
+        35149,
+        31058,
+        30263,
+        26154,
+        23624,
+        29812,
+        25641,
+        29135,
+        34071
+      ]
+    },
+    "oldTitle": {
+      "version": "0.4.9",
+      "workerSHA256": "54de7c44c2945fe64a05ddaf8532cf51988a8960b1b916dfb768c07e6ac54570",
+      "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "started": "2026-12-13T07:23:58.845Z",
+      "checked": "2026-12-13T07:25:38.239Z",
+      "wallSeconds": 99,
+      "nativeMsaa": true,
+      "titleFrameDelayMs": 360,
+      "completed": 1,
+      "received": 12,
+      "confirmed": 6,
+      "keyboardBatches": 6,
+      "clicks": 6,
+      "duplicateIncoming": 0,
+      "restarts": 0,
+      "switches": 14,
+      "msaa": {
+        "captures": 175,
+        "staleSkips": 0,
+        "objects": 16878,
+        "maxNodes": 122,
+        "maxCaptureMs": 256
+      },
+      "titleTimings": [
+        {
+          "round": 1,
+          "inboundMs": 15411,
+          "confirmedMs": 44607
+        }
+      ],
+      "result": "fail",
+      "running": {
+        "round": 2,
+        "mode": "test",
+        "fault": "delayedSelection"
+      },
+      "failureState": {
+        "pending": 1,
+        "working": 1,
+        "unknown": 0,
+        "heartbeatAgeMs": 2395,
+        "answers": 0
+      },
+      "errors": [
+        "Timed out: local test results"
+      ]
+    },
+    "lateTitle": {
+      "version": "0.4.9",
+      "workerSHA256": "694b836507284183f829a36fcd224cb78107d5beb88e1a04142cf1c5fe257855",
+      "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "started": "2026-12-13T07:24:12.231Z",
+      "checked": "2026-12-13T07:25:54.289Z",
+      "wallSeconds": 102,
+      "nativeMsaa": true,
+      "titleFrameDelayMs": 360,
+      "completed": 4,
+      "received": 24,
+      "confirmed": 24,
+      "verifiedStorage": true,
+      "keyboardBatches": 24,
+      "clicks": 24,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 1,
+      "switches": 24,
+      "msaa": {
+        "captures": 310,
+        "staleSkips": 72,
+        "objects": 38348,
+        "maxNodes": 203,
+        "maxCaptureMs": 518
+      },
+      "titleTimings": [
+        {
+          "round": 1,
+          "inboundMs": 19571,
+          "confirmedMs": 20341
+        },
+        {
+          "round": 2,
+          "inboundMs": 22095,
+          "confirmedMs": 23013
+        },
+        {
+          "round": 3,
+          "inboundMs": 27313,
+          "confirmedMs": 29166
+        },
+        {
+          "round": 4,
+          "inboundMs": 21950,
+          "confirmedMs": 23178
+        }
+      ],
+      "result": "pass",
+      "errors": []
+    }
+  }
+}

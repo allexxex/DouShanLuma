@@ -1,0 +1,14 @@
+{
+  "suite": "windows_fixture",
+  "runId": "46b20f3bc855",
+  "passed": [
+    "authenticated reverse WebSocket and live UIA desktop",
+    "background inactive B, bursts and interleaved A/B, distinct recipients, no self-loop",
+    "minimized desktop fixture restored and receipt confirmed",
+    "Agent/Core restart, delayed receipt reconciled without duplicate send",
+    "WebSocket reconnect and explicit client error persisted",
+    "client exit/restart and successful delivery with preserved transcript",
+    "temporarily disabled editor retried automatically with one confirmed send"
+  ],
+  "finished": "2026-11-23T16:21:16.418Z"
+}

@@ -1,0 +1,61 @@
+{
+  "version": "0.4.12",
+  "runtimeSHA256": "0264c4ada5c9b854d5523bfaaf5428edddd967e07618ac814311c75b17299a63",
+  "testDriverSHA256": "1ccbf56d7810070902e00dde999fe9bbbf7987605ef889bd3bec6a5ce3b32657",
+  "isolated": true,
+  "syntheticWindow": true,
+  "passed": [
+    "PASS a line arriving during the switch stays with the departing sender",
+    "PASS matching previews and matching cropped histories wait for distinct context across restart",
+    "PASS older repeated words before a distinct checkpoint cannot block a new line",
+    "PASS the new transcript cannot be attributed to an old heading",
+    "PASS two cropped identical chats cannot authorize typing until context returns",
+    "PASS an old heading cannot claim another contact's matching outgoing receipt",
+    "PASS an overdue quiet contact gets a turn despite nonstop busy senders"
+  ],
+  "windowsReads": [
+    {
+      "captures": 52,
+      "objects": 4325,
+      "flat": 25,
+      "wrapped": 27
+    },
+    {
+      "captures": 47,
+      "objects": 4789,
+      "flat": 23,
+      "wrapped": 24
+    },
+    {
+      "captures": 21,
+      "objects": 1836,
+      "flat": 10,
+      "wrapped": 11
+    },
+    {
+      "captures": 21,
+      "objects": 1710,
+      "flat": 10,
+      "wrapped": 11
+    },
+    {
+      "captures": 20,
+      "objects": 1698,
+      "flat": 10,
+      "wrapped": 10
+    },
+    {
+      "captures": 17,
+      "objects": 1451,
+      "flat": 8,
+      "wrapped": 9
+    },
+    {
+      "captures": 87,
+      "objects": 9112,
+      "flat": 43,
+      "wrapped": 44
+    }
+  ],
+  "finished": "2026-12-13T13:53:35.4327916Z"
+}

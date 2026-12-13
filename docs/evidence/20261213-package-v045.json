@@ -1,0 +1,38 @@
+{
+  "scope": "Release rebuild with anonymized guides, matched against running 0.4.5. Check covers every file outside docs except build-info.json (build time).",
+  "version": "0.4.5",
+  "installedPayloadArchive": "0dede0dad5a6f175727cc76244701c33f46174500639b328ad2ad954d72b93c3",
+  "publishedArchive": "a7f31d4fa273e4527039da76709f876865038783106be665fcbae34dc264a26e",
+  "nonGuideFilesCompared": 299,
+  "differentPayloadFiles": 0,
+  "workerSHA256": "2cdb6d934425a98e766aaf39b7b8920c03ce8709df31a1d63b17d9d800688e3b",
+  "coreSHA256": "68fabed0f423d1d1d9ac949b18defbf50f057af4d69e249948361ef3bc8a50d2",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "releasePackage": {
+    "files": 346,
+    "runtimeBytes": 226516337,
+    "bytes": 87791677,
+    "version": "0.4.5"
+  },
+  "privateFileScreening": {
+    "files": 346,
+    "textFiles": 63,
+    "privatePaths": 0,
+    "knownContactOrTestPhrases": 0
+  },
+  "visibleCheckUtc": "2026-12-13T00:03:22.7717637+00:00",
+  "selectedCounts": {
+    "node": 56,
+    "visibleGroups": 34,
+    "capacity": 384,
+    "native": 3
+  },
+  "localBot": {
+    "calls": 6,
+    "confirmed": 6,
+    "clicks": 6,
+    "inputs": 6,
+    "restored": 2,
+    "synthetic": true
+  }
+}

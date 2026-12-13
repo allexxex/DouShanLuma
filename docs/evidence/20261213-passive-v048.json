@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-13",
+  "version": "0.4.8",
+  "runtimeSha256": "f832897dad23f57ac81fdbbecc618d8b14877bcd215085ff42abd838fcdcb847",
+  "workerSHA256": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+  "scope": "The packaged Windows worker in two fresh read-only processes. The live tray remained on 0.4.5. No edits, switching, clipboard, incoming requests to the bot or message sends.",
+  "officialClient": "1.1.36.0",
+  "observations": [
+    {
+      "capturedUtc": "2026-12-13T06:14:31.8004442+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "resume": {
+        "matchedInbound": 5,
+        "distinctIds": 5,
+        "tailLength": 3,
+        "newMessages": 0
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    },
+    {
+      "capturedUtc": "2026-12-13T06:16:27.6024171+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "resume": {
+        "matchedInbound": 5,
+        "distinctIds": 5,
+        "tailLength": 3,
+        "newMessages": 0
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    }
+  ],
+  "independentSnapshotComparison": {
+    "at": "2026-12-13T06:14:32.134Z",
+    "unchanged": {
+      "contacts": true,
+      "chats": true,
+      "messages": true,
+      "outbox": true,
+      "inbox": true,
+      "attempts": true,
+      "cursor": true,
+      "tail": true,
+      "prior": true,
+      "uniquePair": true,
+      "preview": true,
+      "clock": true,
+      "justNow": true
+    },
+    "confirmedInbound": 5,
+    "unacknowledged": 0,
+    "tailLength": 3,
+    "newOutbox": 0,
+    "newAttempts": 0
+  },
+  "limitations": "One selected contact. Same visible messages at both reads. This checks continuity and prior positions only. It cannot establish live multi-sender routing or automatic delivery."
+}

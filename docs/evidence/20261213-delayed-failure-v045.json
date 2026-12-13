@@ -1,0 +1,175 @@
+{
+  "version": "0.4.5",
+  "scope": "Isolated temporary contacts only. Neither run used the logged-in account.",
+  "testWindow": "Six synthetic senders, real service, OneBot and worker. Outgoing keys and pointers simulated.",
+  "sha256": {
+    "worker": "2cdb6d934425a98e766aaf39b7b8920c03ce8709df31a1d63b17d9d800688e3b",
+    "core": "68fabed0f423d1d1d9ac949b18defbf50f057af4d69e249948361ef3bc8a50d2",
+    "node": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "firstFailure": {
+    "finished": "2026-12-13T02:24:29.163Z",
+    "reportSHA256": "14a82d7bfb8536d613764fd51a3c58d755791c32812a45694c5d11bfb0b91915",
+    "mode": "Hidden Windows MSAA with both layouts",
+    "completed": 148,
+    "priorConfirmed": 964,
+    "failedAt": {
+      "round": 149,
+      "mode": "onebot",
+      "fault": "slowHistory"
+    },
+    "errors": [
+      "Timed out: all OneBot action receipts"
+    ],
+    "sendStates": [
+      "visible_switching_conversation",
+      "send_sent",
+      "visible_history_changed"
+    ]
+  },
+  "reproduction": {
+    "finished": "2026-12-13T03:02:14.341Z",
+    "mode": "Virtual window, five stale captures per selection",
+    "delayPerFrameMs": 220,
+    "received": 6,
+    "confirmedAtTimeout": 1,
+    "pending": 4,
+    "working": 1,
+    "unknown": 0,
+    "switches": 29,
+    "elapsedActionWaitMs": 45085,
+    "trace": [
+      {
+        "ms": 21,
+        "replies": 0,
+        "pending": 6,
+        "working": 0,
+        "unknown": 0
+      },
+      {
+        "ms": 2509,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 5156,
+        "replies": 1,
+        "pending": 5,
+        "working": 0,
+        "unknown": 0
+      },
+      {
+        "ms": 7641,
+        "replies": 1,
+        "pending": 5,
+        "working": 0,
+        "unknown": 0
+      },
+      {
+        "ms": 10113,
+        "replies": 1,
+        "pending": 5,
+        "working": 0,
+        "unknown": 0
+      },
+      {
+        "ms": 12595,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 15070,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 17559,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 20045,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 22536,
+        "replies": 1,
+        "pending": 5,
+        "working": 0,
+        "unknown": 0
+      },
+      {
+        "ms": 25026,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 27511,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 30141,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 32637,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 35124,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 37613,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 40101,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 42595,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      }
+    ],
+    "errors": [
+      "Timed out: all OneBot action receipts"
+    ]
+  },
+  "result": "failed",
+  "note": "The total confirmed field in the original endurance harness is advanced only after a whole batch completes. In-flight receipts are shown separately. These results cannot count toward the next build."
+}

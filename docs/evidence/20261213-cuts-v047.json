@@ -1,0 +1,66 @@
+{
+  "scope": "Byte-checked Windows release 0.4.7. Six synthetic senders, 160 injected interruptions, never connected to an official account. Independent of the other endurance suites.",
+  "version": "0.4.7",
+  "sha256": "f7423732a7a8ae99ebd2bc0169bfe2a1b74118ea5fa7a66338e9dc2fab0a1721",
+  "components": {
+    "worker": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+    "core": "b8d6a3a6b92fdc7560aa6547f48bff5d582b14a5b4ad93415b6f57b8994f0618",
+    "node": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "stats": {
+    "state": "pass",
+    "start": "2026-12-13T05:17:59.433Z",
+    "end": "2026-12-13T05:54:28.308Z",
+    "seconds": 2188,
+    "rounds": 160,
+    "received": 1068,
+    "dualLayoutRounds": 160,
+    "historyFrames": {
+      "flat": 9072,
+      "wrapped": 9236
+    },
+    "confirmed": 1068,
+    "clicks": 1068,
+    "inputs": 1068,
+    "switches": 2272,
+    "duplicates": 0,
+    "fullRestarts": 13,
+    "workerCuts": 80,
+    "coreCuts": 80,
+    "onebot": 0,
+    "http": 1068,
+    "testCodes": 0,
+    "maxActionWaitMs": null,
+    "duplicateSubmissions": 160,
+    "heldReplies": null,
+    "heldHttpReplies": null,
+    "lastSilentArrivalMaxMs": null,
+    "recoveries": {
+      "worker-typed": 40,
+      "worker-clicked": 40,
+      "core-typed": 40,
+      "core-clicked": 40
+    },
+    "msaa": null,
+    "roundMs": {
+      "median": 7908,
+      "p95": 21031,
+      "p99": 21421,
+      "max": 21616
+    },
+    "maxWorkerMiB": 78,
+    "maxCoreMiB": 86,
+    "storageVerified": true,
+    "draftMarkers": 0
+  },
+  "reportSha256": "e0f2f6241fcf6bf2cf4538279a79aed1e8ec06c06505d67b7c60909b4bc2a96a",
+  "remainingDraftMarkers": 0,
+  "storage": true,
+  "interruptions": {
+    "worker-typed": 40,
+    "worker-clicked": 40,
+    "core-typed": 40,
+    "core-clicked": 40
+  },
+  "remainingTests": "Other suites were still running when this result was saved."
+}

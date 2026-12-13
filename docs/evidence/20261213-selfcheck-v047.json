@@ -1,0 +1,96 @@
+{
+  "version": "0.4.7",
+  "scope": "Synthetic windows, local HTTP and simulated private contacts. The browser tests compare static responses to the manifest before serving them to Edge. Live loopback API, no requests to other origins permitted.",
+  "runtimeSHA256": "f7423732a7a8ae99ebd2bc0169bfe2a1b74118ea5fa7a66338e9dc2fab0a1721",
+  "standaloneSHA256": "1a7f8550bc7d85e04290bc20d4fc872eed32464bb1203364bcbaf1f3924fd021",
+  "workerSHA256": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+  "coreSHA256": "b8d6a3a6b92fdc7560aa6547f48bff5d582b14a5b4ad93415b6f57b8994f0618",
+  "realKeyboard": false,
+  "officialContacts": false,
+  "acceptance": [
+    {
+      "checked": "2026-12-13T05:19:19.665Z",
+      "identitySHA256": "d1ad20c134fc1fd5eb6ddec43ecc32cb20c463ff736e7a10028da1bb81c1f5ea",
+      "verifiedStaticResponses": 3,
+      "widths": 12,
+      "externalRequests": 0,
+      "downloads": 2,
+      "variant": "windows",
+      "runs": [
+        {
+          "slow": true,
+          "received": 6,
+          "confirmed": 6,
+          "switches": 8,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "restarted": true,
+          "verifiedStorage": true,
+          "wallMs": 16843
+        },
+        {
+          "slow": false,
+          "received": 6,
+          "confirmed": 6,
+          "switches": 9,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "restarted": true,
+          "verifiedStorage": true,
+          "wallMs": 14895
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13T05:16:54.772Z",
+      "identitySHA256": "ba8dade3c308baa4dd88cc6f330bab89e1048e493ff5ac16b96f1e59a9e3c8b0",
+      "verifiedStaticResponses": 3,
+      "widths": 12,
+      "externalRequests": 0,
+      "downloads": 2,
+      "variant": "standalone",
+      "runs": [
+        {
+          "slow": true,
+          "received": 6,
+          "confirmed": 6,
+          "switches": 9,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "restarted": true,
+          "verifiedStorage": true,
+          "wallMs": 16212
+        },
+        {
+          "slow": false,
+          "received": 6,
+          "confirmed": 6,
+          "switches": 9,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "restarted": true,
+          "verifiedStorage": true,
+          "wallMs": 14964
+        }
+      ]
+    }
+  ],
+  "rejectedInconsistentReports": [
+    "wrong executable",
+    "wrong core",
+    "another manifest",
+    "two fast runs",
+    "extra input",
+    "second click",
+    "unverified database",
+    "wrong recipient",
+    "reused source",
+    "skipped restart",
+    "non-isolated input",
+    "failed download"
+  ]
+}

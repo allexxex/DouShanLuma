@@ -1,0 +1,37 @@
+{
+  "scope": "Isolated synthetic Windows chats only. No real messages.",
+  "initial": {
+    "version": "0.4.2",
+    "started": "2026-12-12T11:36:06.181Z",
+    "checked": "2026-12-12T12:11:59.186Z",
+    "result": "fail",
+    "sourceSHA256": "942ab5b83f94bc4b2ee09999fc30ed79c908e32ba2576e5c1d886cfa99d6f62a",
+    "round": 40,
+    "route": "http",
+    "fault": "selectionFailed",
+    "verifiedRounds": 39,
+    "confirmedThroughLastCompleteRound": 254,
+    "receivedIncludingInterrupted": 262,
+    "temporaryRoute": 5,
+    "delivery": "pause",
+    "reason": "visible_switch_retry",
+    "error": "HTTP inbox returned canReply=false"
+  },
+  "focusedReproduction": {
+    "version": "0.4.2",
+    "result": "fail",
+    "error": "a verified temporary route must still accept a reply",
+    "sourceSHA256": "f2a96615fe6835a9cf657ac0796c088e800b22c9b531f44a20bcb91cc301cbc5"
+  },
+  "repeatedCase": {
+    "version": "0.4.3",
+    "result": "pass",
+    "checks": 9,
+    "runtimeSHA256": "5c1429a8eb112a88407f48b8a79143100655736006f7da966010a68c5a808444",
+    "reportSHA256": "18cfbaed9e4a8382d3e5feabfc9fd186c4c1c4ad081ea47b2e1b28075f2b8ef3",
+    "workerSHA256": "ac59c93c77f50977968144a71d1e7ea80b62fdd6ecce14444986c8b4d4e962d8",
+    "finished": "2026-12-12T12:42:16.985Z",
+    "deferredScenarioReplies": 2,
+    "check": "HTTP kept a verified reply across a missing row and restart without blocking or misrouting the other sender"
+  }
+}

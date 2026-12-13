@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-13",
+  "version": "0.4.9",
+  "runtimeSha256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+  "scope": "Two fresh read-only worker processes within the same authorized private conversation. The original 0.4.5 tray remained active. No switching, typing, send, clipboard or bot requests.",
+  "officialClient": "1.1.36.0",
+  "observations": [
+    {
+      "capturedUtc": "2026-12-13T07:28:26.9784147+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "fullMs": 625,
+        "prefixMs": 47,
+        "samePrefix": true,
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "resume": {
+        "matchedInbound": 5,
+        "distinctIds": 5,
+        "tailLength": 3,
+        "newMessages": 0
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    },
+    {
+      "capturedUtc": "2026-12-13T07:30:25.520129+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "fullMs": 187,
+        "prefixMs": 16,
+        "samePrefix": true,
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "resume": {
+        "matchedInbound": 5,
+        "distinctIds": 5,
+        "tailLength": 3,
+        "newMessages": 0
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    }
+  ],
+  "independentSnapshotComparison": {
+    "at": "2026-12-13T07:30:25.860Z",
+    "unchanged": {
+      "contacts": true,
+      "chats": true,
+      "messages": true,
+      "outbox": true,
+      "inbox": true,
+      "attempts": true,
+      "cursor": true,
+      "tail": true,
+      "prior": true,
+      "uniquePair": true,
+      "preview": true,
+      "clock": true,
+      "justNow": true
+    },
+    "confirmedInbound": 5,
+    "unacknowledged": 0,
+    "tailLength": 3,
+    "newOutbox": 0,
+    "newAttempts": 0
+  },
+  "limitations": "One selected private conversation. Compares only visible messages, local IDs and saved position. This does not test sending to a real user or routing between real people."
+}

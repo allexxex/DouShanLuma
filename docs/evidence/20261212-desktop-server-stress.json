@@ -1,0 +1,20 @@
+{
+  "suite": "Windows server, visible routing, test interface and local HTTP",
+  "isolated": true,
+  "syntheticWindow": true,
+  "editor": "MSAA composer, synthetic accessible objects and keyboard",
+  "passed": [
+    "authenticated production server, locked local endpoints, no unsolicited outgoing",
+    "Edge opened /test, issued six codes; three contacts replied once; wrong and duplicate codes ignored",
+    "restarted Core, worker and ledger mid-test; restored original IDs and sent only three fresh replies",
+    "HTTP long poll, cursor continuation, wrong recipient refusal, duplicate submission and delivery receipt",
+    "cancelled from Edge; subsequent code remained local with no send",
+    "a lost receipt switched away after click; Bob continued while Alice reconciled without resending",
+    "three simultaneous identical inputs, reversed OneBot actions and deliberate changes of active chat, 36 verified replies"
+  ],
+  "verifiedTestReplies": 6,
+  "onebotReplies": 36,
+  "onebotElapsedMs": 30535,
+  "switchesAfterRestart": 73,
+  "finished": "2026-12-12T09:24:34.134Z"
+}

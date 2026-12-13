@@ -1,0 +1,121 @@
+{
+  "scope": "Pre-release experiments under concurrent Windows load. Each repeated the same delayed history test with 6 synthetic conversations, 5 stale frames per switch, 550 ms added per stale frame, a restart every 6 rounds and 45 s per reply batch. All failures retained. The completed count excludes the batch at the deadline. Timing is not a promise for other machines.",
+  "trials": [
+    {
+      "experiment": "A",
+      "changes": "Reduced structural label reads and repeated synchronous captures",
+      "workerSHA256": "d210ae7393e8928a0fd90708a2846caece6288402661a2b2f29578a972ad7bbd",
+      "coreSHA256": "d8fcdd3146d1cb0a87ca9f1d75a8ce05eb3546a299ddc7562a2cc5bdcceafead",
+      "started": "2026-12-13T06:33:33.669Z",
+      "checked": "2026-12-13T06:50:27.203Z",
+      "completed": 14,
+      "confirmedInCompletedRounds": 84,
+      "failedRound": 15,
+      "reason": "Timed out: all OneBot action receipts",
+      "maxActionWaitMs": 45089,
+      "wsAcknowledgedAtCutoff": 5,
+      "fixtureBubbleCountsAfterCutoff": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "waiting": []
+    },
+    {
+      "experiment": "B",
+      "changes": "A plus one idle-queue pane preference",
+      "workerSHA256": "d210ae7393e8928a0fd90708a2846caece6288402661a2b2f29578a972ad7bbd",
+      "coreSHA256": "51c9bea650bf0643d11ee42494df5264603f6ee2fb6baf88b745c7166538af57",
+      "started": "2026-12-13T06:39:04.472Z",
+      "checked": "2026-12-13T06:45:55.113Z",
+      "completed": 5,
+      "confirmedInCompletedRounds": 30,
+      "failedRound": 6,
+      "reason": "Timed out: all OneBot action receipts",
+      "maxActionWaitMs": 45020,
+      "wsAcknowledgedAtCutoff": 5,
+      "fixtureBubbleCountsAfterCutoff": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "waiting": []
+    },
+    {
+      "experiment": "C",
+      "changes": "A plus dispatch scheduling and a verified departure frame",
+      "workerSHA256": "43848d5e9abe5f8aa914bb6d5bac9aa6a6ddf09ea83d8d43e11a2ff557e5bb4c",
+      "coreSHA256": "d8fcdd3146d1cb0a87ca9f1d75a8ce05eb3546a299ddc7562a2cc5bdcceafead",
+      "started": "2026-12-13T06:42:50.654Z",
+      "checked": "2026-12-13T06:55:19.582Z",
+      "completed": 10,
+      "confirmedInCompletedRounds": 60,
+      "failedRound": 11,
+      "reason": "Timed out: all OneBot action receipts",
+      "maxActionWaitMs": 45135,
+      "wsAcknowledgedAtCutoff": 5,
+      "fixtureBubbleCountsAfterCutoff": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "waiting": [
+        "visible_switching_conversation",
+        "visible_switching_conversation",
+        "visible_switching_conversation",
+        "visible_switching_conversation",
+        "visible_history_changed"
+      ]
+    },
+    {
+      "experiment": "D",
+      "changes": "Combination of B and C before adapting to the slow provider",
+      "workerSHA256": "454bb7bcc6e29ba0032432a160498fa452adb116437d77d6f2f6fc4fbb152bb5",
+      "coreSHA256": "668e6ad85e236fe90785af7609282d58acd49e305ca2fbd56940801282a1d249",
+      "started": "2026-12-13T06:48:46.278Z",
+      "checked": "2026-12-13T06:58:13.725Z",
+      "completed": 7,
+      "confirmedInCompletedRounds": 42,
+      "failedRound": 8,
+      "reason": "Timed out: all OneBot action receipts",
+      "maxActionWaitMs": 45147,
+      "wsAcknowledgedAtCutoff": 5,
+      "fixtureBubbleCountsAfterCutoff": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "waiting": []
+    }
+  ],
+  "slowWindowControl": {
+    "message": "Each of five stale captures was delayed 1010 ms to reproduce a busy accessibility thread. Five reads exceeded 4.8 seconds before the first new history could be observed.",
+    "before": {
+      "state": "retry",
+      "reason": "visible_history_changed",
+      "switches": 1,
+      "keyboardBatches": 0,
+      "clicks": 0
+    },
+    "after": {
+      "test": "slow COM scheduling cannot discard the first fresh pane after five stale frames",
+      "groups": 49,
+      "state": "sent",
+      "switches": 1,
+      "keyboardBatches": 1,
+      "clicks": 1
+    }
+  }
+}

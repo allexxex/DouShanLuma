@@ -1,0 +1,305 @@
+{
+  "scope": "Synthetic six-sender desktop comparison. Same local services and Windows host under concurrent test load. Timing starts when all six actions have been submitted and firstMs ends at receipt on the WebSocket. Test characters only, no official client or real contacts. The trial is a pre-release build and is not a release attestation.",
+  "control": {
+    "suite": "six-sender delayed history probe",
+    "staleFrameDelayMs": 180,
+    "keepPane": true,
+    "timings": [
+      {
+        "round": 1,
+        "elapsed": 6204,
+        "firstMs": 1082,
+        "matched": false
+      },
+      {
+        "round": 2,
+        "elapsed": 7125,
+        "firstMs": 1073,
+        "matched": false
+      },
+      {
+        "round": 3,
+        "elapsed": 6959,
+        "firstMs": 1083,
+        "matched": false
+      },
+      {
+        "round": 4,
+        "elapsed": 7253,
+        "firstMs": 1076,
+        "matched": false
+      },
+      {
+        "round": 5,
+        "elapsed": 7242,
+        "firstMs": 1181,
+        "matched": false
+      },
+      {
+        "round": 6,
+        "elapsed": 7245,
+        "firstMs": 1071,
+        "matched": false
+      },
+      {
+        "round": 7,
+        "elapsed": 6357,
+        "firstMs": 1186,
+        "matched": false
+      },
+      {
+        "round": 8,
+        "elapsed": 7241,
+        "firstMs": 1182,
+        "matched": false
+      },
+      {
+        "round": 9,
+        "elapsed": 7235,
+        "firstMs": 1197,
+        "matched": false
+      },
+      {
+        "round": 10,
+        "elapsed": 7241,
+        "firstMs": 1074,
+        "matched": false
+      },
+      {
+        "round": 11,
+        "elapsed": 7155,
+        "firstMs": 1199,
+        "matched": false
+      },
+      {
+        "round": 12,
+        "elapsed": 7133,
+        "firstMs": 1077,
+        "matched": false
+      }
+    ],
+    "isolated": true,
+    "syntheticWindow": true,
+    "packaged": true,
+    "overlappingBursts": false,
+    "crashBoundaries": false,
+    "quiet": false,
+    "workerCuts": 0,
+    "coreCuts": 0,
+    "requestedSeconds": 0,
+    "intervalSeconds": 0,
+    "restartEvery": 6,
+    "requestedRounds": 12,
+    "nativeMsaa": false,
+    "dualLayoutRounds": 12,
+    "historyFrames": {
+      "flat": 999,
+      "wrapped": 1011
+    },
+    "workerSHA256": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+    "coreSHA256": "d8fcdd3146d1cb0a87ca9f1d75a8ce05eb3546a299ddc7562a2cc5bdcceafead",
+    "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+    "started": "2026-12-13T06:50:47.097Z",
+    "completed": 12,
+    "received": 72,
+    "confirmed": 72,
+    "clicks": 72,
+    "keyboardBatches": 72,
+    "switches": 142,
+    "restarts": 1,
+    "onebot": 72,
+    "http": 0,
+    "testCode": 0,
+    "refusedDuplicateSubmissions": 0,
+    "duplicateIncoming": 0,
+    "recoveries": {
+      "slowHistory": 12
+    },
+    "maxWorkerMB": 76,
+    "peakHeapMB": 17,
+    "maxCoreMB": 83,
+    "errors": [],
+    "checked": "2026-12-13T06:53:55.251Z",
+    "wallSeconds": 188,
+    "roundMs": {
+      "median": 15697,
+      "p95": 15853,
+      "p99": 15853,
+      "max": 15853
+    },
+    "version": "0.4.8",
+    "maxActionWaitMs": 7253,
+    "remainingDraftMarkers": 0,
+    "verifiedStorage": true,
+    "result": "pass",
+    "syntheticOnly": true,
+    "comparison": {
+      "result": "pass",
+      "rounds": 12,
+      "confirmed": 72,
+      "matched": 0,
+      "totalSwitches": 142,
+      "firstMs": {
+        "min": 1071,
+        "median": 1082.5,
+        "max": 1199
+      },
+      "allMs": {
+        "min": 6204,
+        "median": 7195,
+        "max": 7253
+      }
+    }
+  },
+  "combined": {
+    "suite": "six-sender delayed history probe",
+    "staleFrameDelayMs": 180,
+    "keepPane": true,
+    "timings": [
+      {
+        "round": 1,
+        "elapsed": 5559,
+        "firstMs": 230,
+        "matched": true
+      },
+      {
+        "round": 2,
+        "elapsed": 5585,
+        "firstMs": 229,
+        "matched": true
+      },
+      {
+        "round": 3,
+        "elapsed": 5431,
+        "firstMs": 339,
+        "matched": true
+      },
+      {
+        "round": 4,
+        "elapsed": 5557,
+        "firstMs": 246,
+        "matched": true
+      },
+      {
+        "round": 5,
+        "elapsed": 5548,
+        "firstMs": 124,
+        "matched": true
+      },
+      {
+        "round": 6,
+        "elapsed": 5410,
+        "firstMs": 231,
+        "matched": true
+      },
+      {
+        "round": 7,
+        "elapsed": 5572,
+        "firstMs": 231,
+        "matched": true
+      },
+      {
+        "round": 8,
+        "elapsed": 5424,
+        "firstMs": 122,
+        "matched": true
+      },
+      {
+        "round": 9,
+        "elapsed": 5400,
+        "firstMs": 124,
+        "matched": true
+      },
+      {
+        "round": 10,
+        "elapsed": 5698,
+        "firstMs": 229,
+        "matched": true
+      },
+      {
+        "round": 11,
+        "elapsed": 5543,
+        "firstMs": 229,
+        "matched": true
+      },
+      {
+        "round": 12,
+        "elapsed": 5437,
+        "firstMs": 231,
+        "matched": true
+      }
+    ],
+    "isolated": true,
+    "syntheticWindow": true,
+    "packaged": true,
+    "overlappingBursts": false,
+    "crashBoundaries": false,
+    "quiet": false,
+    "workerCuts": 0,
+    "coreCuts": 0,
+    "requestedSeconds": 0,
+    "intervalSeconds": 0,
+    "restartEvery": 6,
+    "requestedRounds": 12,
+    "nativeMsaa": false,
+    "dualLayoutRounds": 12,
+    "historyFrames": {
+      "flat": 743,
+      "wrapped": 755
+    },
+    "workerSHA256": "454bb7bcc6e29ba0032432a160498fa452adb116437d77d6f2f6fc4fbb152bb5",
+    "coreSHA256": "668e6ad85e236fe90785af7609282d58acd49e305ca2fbd56940801282a1d249",
+    "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+    "started": "2026-12-13T06:50:49.601Z",
+    "completed": 12,
+    "received": 72,
+    "confirmed": 72,
+    "clicks": 72,
+    "keyboardBatches": 72,
+    "switches": 120,
+    "restarts": 1,
+    "onebot": 72,
+    "http": 0,
+    "testCode": 0,
+    "refusedDuplicateSubmissions": 0,
+    "duplicateIncoming": 0,
+    "recoveries": {
+      "slowHistory": 12
+    },
+    "maxWorkerMB": 76,
+    "peakHeapMB": 15,
+    "maxCoreMB": 89,
+    "errors": [],
+    "checked": "2026-12-13T06:53:34.622Z",
+    "wallSeconds": 165,
+    "roundMs": {
+      "median": 13559,
+      "p95": 14441,
+      "p99": 14441,
+      "max": 14441
+    },
+    "version": "0.4.8",
+    "maxActionWaitMs": 5698,
+    "remainingDraftMarkers": 0,
+    "verifiedStorage": true,
+    "result": "pass",
+    "syntheticOnly": true,
+    "comparison": {
+      "result": "pass",
+      "rounds": 12,
+      "confirmed": 72,
+      "matched": 12,
+      "totalSwitches": 120,
+      "firstMs": {
+        "min": 122,
+        "median": 229.5,
+        "max": 339
+      },
+      "allMs": {
+        "min": 5400,
+        "median": 5545.5,
+        "max": 5698
+      }
+    }
+  }
+}

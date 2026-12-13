@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-13",
+  "scope": "Loopback only. Unmodified AstrBot 4.29.4 and local Qwen2.5-0.5B-Instruct. Three generated private contacts in a hidden Windows accessibility window. No live account or recipients.",
+  "method": "Hold the first model result until its contact disappears. Restart the desktop and Core while the result is pending and two messages for that contact are queued. Keep the same bot process. Verify each reply against a distinct original word, the sender, the source, the local chat transcript, and the delivered receipt.",
+  "before": {
+    "version": "0.4.7",
+    "runtime": "f7423732a7a8ae99ebd2bc0169bfe2a1b74118ea5fa7a66338e9dc2fab0a1721",
+    "result": "fail",
+    "observed": "2026-12-13T06:09:33.239Z",
+    "afterRestart": [
+      {
+        "time": "2026-12-13T06:06:38.974Z",
+        "phases": "pending,queued,queued"
+      },
+      {
+        "time": "2026-12-13T06:06:39.956Z",
+        "phases": "working,issued,queued"
+      },
+      {
+        "time": "2026-12-13T06:06:40.692Z",
+        "phases": "sent,issued,queued"
+      },
+      {
+        "time": "2026-12-13T06:08:40.000Z",
+        "phases": "sent,expired,issued"
+      },
+      {
+        "time": "2026-12-13T06:09:32.009Z",
+        "phases": "sent,expired,pending"
+      },
+      {
+        "time": "2026-12-13T06:09:32.134Z",
+        "phases": "sent,expired,working"
+      },
+      {
+        "time": "2026-12-13T06:09:33.119Z",
+        "phases": "sent,expired,sent"
+      }
+    ],
+    "secondExpired": true,
+    "thirdReplyMatchedSecond": true,
+    "thirdReplyMatchedThird": false,
+    "detail": "Without an action result the bot held the original session for 180 seconds. The second authorization expired, then an unquoted response to the second message consumed the third authorization. This occurred within one contact."
+  },
+  "after": {
+    "result": "pass",
+    "runtime": "f832897dad23f57ac81fdbbecc618d8b14877bcd215085ff42abd838fcdcb847",
+    "reportSha256": "6b395e031c1d0ecd274094b0cd61e5209aa60f8900f29a69b54683a2a35743f7",
+    "proofNegativeTests": 15,
+    "extra": "Send a new wave to all three senders during recovery. Then minimize the client while another model result is being returned. Inject two incoming messages. Restore and restart once more with no new messages.",
+    "suite": "AstrBot bursts, deferred replies, empty restart and minimized Windows fixture",
+    "isolated": true,
+    "packaged": true,
+    "workerSHA256": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+    "syntheticWindow": true,
+    "editor": "Isolated WinForms HWND, native oleacc capture and simulated keyboard",
+    "passed": [
+      "Authenticated real AstrBot on loopback WSS with three isolated visible chats",
+      "Six replies completed while one verified reply waited and two incoming messages stayed in order",
+      "Two additional people received immediate replies while the previous connection timed out",
+      "The reserved job kept its ID and all later messages resumed in order after the cold restart",
+      "Minimized desktop accepted a late model reply without touching the editor and caught both new arrivals on restore",
+      "Second reconnect produced no extra input, click, inbound or queued task",
+      "Matched 15 unique receipts and per-contact conversation traces against the real model outputs"
+    ],
+    "coreSHA256": "d8fcdd3146d1cb0a87ca9f1d75a8ce05eb3546a299ddc7562a2cc5bdcceafead",
+    "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+    "senders": 3,
+    "restarts": 2,
+    "inputs": 15,
+    "clicks": 15,
+    "switches": 22,
+    "nativeCaptures": 482,
+    "flat": 233,
+    "wrapped": 236,
+    "transport": "wss, certificate chain and loopback IP SAN verified",
+    "version": "0.4.8",
+    "completedWhileOtherMissing": 6,
+    "queuedBehindFirst": 2,
+    "waitAfterRestartMs": 184411,
+    "otherRepliesDuringRecovery": 2,
+    "queuedDuringRecovery": 3,
+    "recoveryPageWidths": 4,
+    "countdownUpdated": true,
+    "afterRestart": [
+      {
+        "time": "2026-12-13T06:09:29.327Z",
+        "phases": "sent,queued,queued,queued"
+      },
+      {
+        "time": "2026-12-13T06:12:25.215Z",
+        "phases": "sent,issued,queued,queued"
+      },
+      {
+        "time": "2026-12-13T06:12:25.462Z",
+        "phases": "sent,pending,queued,queued"
+      },
+      {
+        "time": "2026-12-13T06:12:25.583Z",
+        "phases": "sent,working,queued,queued"
+      },
+      {
+        "time": "2026-12-13T06:12:26.821Z",
+        "phases": "sent,sent,issued,queued"
+      },
+      {
+        "time": "2026-12-13T06:12:27.067Z",
+        "phases": "sent,sent,working,queued"
+      },
+      {
+        "time": "2026-12-13T06:12:28.286Z",
+        "phases": "sent,sent,sent,queued"
+      },
+      {
+        "time": "2026-12-13T06:12:28.533Z",
+        "phases": "sent,sent,sent,issued"
+      },
+      {
+        "time": "2026-12-13T06:12:28.658Z",
+        "phases": "sent,sent,sent,working"
+      },
+      {
+        "time": "2026-12-13T06:12:29.649Z",
+        "phases": "sent,sent,sent,sent"
+      }
+    ],
+    "resumedAfterMs": 189041,
+    "reusedDeferredReceipt": true,
+    "hiddenAttempts": 0,
+    "receivedAfterRestore": 2,
+    "distinctOutputs": 15,
+    "received": 15,
+    "uniqueReceipts": 15,
+    "modelCalls": 15,
+    "completionTokens": 43,
+    "pending": 0,
+    "working": 0,
+    "unknown": 0,
+    "repliesPerSender": [
+      5,
+      5,
+      5
+    ],
+    "finished": "2026-12-13T06:12:46.693Z"
+  },
+  "constraints": "A completed WebSocket write is not remote acknowledgement. The 190 s recovery window does not turn unquoted actions into source-bound replies. For a hard binding the client must quote the original message ID."
+}

@@ -1,0 +1,20 @@
+{
+  "suite": "official_window_read_only",
+  "version": "1.1.36.0",
+  "verifiedBackgroundSwitch": false,
+  "source": "isolated SQLite snapshot, approved contact only",
+  "previousMessages": 4,
+  "distinctPreviousIds": 4,
+  "previousRepeatedText": true,
+  "newIncoming": 1,
+  "distinctNewIds": 1,
+  "repeatedText": false,
+  "alreadyFollowedByOutgoing": 1,
+  "oldIdsStable": true,
+  "migratedSettings": false,
+  "verifiedMinimizedRestore": true,
+  "sameConversation": true,
+  "newRowsOnRestart": 0,
+  "canSend": false,
+  "finished": "2026-12-12T07:50:10.748Z"
+}

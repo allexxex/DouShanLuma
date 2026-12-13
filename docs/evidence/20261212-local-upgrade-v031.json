@@ -1,0 +1,45 @@
+{
+  "keyboard": {
+    "suite": "isolated_winforms_keyboard",
+    "matched": true,
+    "guardedBefore": true,
+    "guardedAfter": true,
+    "sends": 0,
+    "failure": null,
+    "finished": "2026-12-12T17:31:51.7672931+08:00"
+  },
+  "upgrade": {
+    "suite": "user service restart on package upgrade",
+    "from": "0.3.0",
+    "to": "0.3.1",
+    "verifiedAtUtc": "2026-12-12 09:31:13 UTC",
+    "originalIncoming": 5,
+    "originalIdsRetained": 5,
+    "distinctAfter": 5,
+    "afterEntries": 5,
+    "compared": "local id, uid, flow",
+    "userContentsIncluded": false,
+    "sent": 0,
+    "unknown": 0,
+    "failed": 0
+  },
+  "service": {
+    "suite": "Windows local server",
+    "version": "0.3.1",
+    "client": "1.1.36.0",
+    "observedUtc": "2026-12-12T17:28:28.4757887+08:00",
+    "role": "one Windows login, bound private senders",
+    "loopbackOnly": true,
+    "port": 17631,
+    "testPage": 200,
+    "online": true,
+    "agent": "ready",
+    "boundRecipientWritable": true,
+    "followBackground": true,
+    "automaticForwarding": false,
+    "outstanding": 0,
+    "testSessionActive": false,
+    "defaultInboxSkipsHistory": true,
+    "runtimeSHA256": "7b171b0cbfb6545255c20a8f0e4747fd87a526caf23de8d9140ff62905e62bda"
+  }
+}

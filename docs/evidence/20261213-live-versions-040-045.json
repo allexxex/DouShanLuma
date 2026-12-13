@@ -1,0 +1,54 @@
+{
+  "scope": "Historical status monitor, one installed Windows service spanning six preview versions. Sampling only. Data are not a 0.4.9 delivery test.",
+  "suite": "read-only local readiness, no inbound traffic assumed",
+  "started": "2026-12-12T10:38:22.644Z",
+  "intervalSeconds": 15,
+  "samples": 5279,
+  "durationsMs": {
+    "not_ready/visible_minimized_reading": 5252693,
+    "not_ready/unreachable": 60037,
+    "ready/visible_chat_ready": 46963366,
+    "not_ready/desktop_inactive": 15004,
+    "not_ready/sidebar_unconfirmed": 765403,
+    "not_ready/target_row_ambiguous_or_missing": 2281189,
+    "not_ready/target_row_missing": 23051885,
+    "not_ready/visible_history_too_short": 795428,
+    "not_ready/starting": 15004
+  },
+  "maxGapMs": 15020,
+  "unobservedMs": 0,
+  "maxRequestMs": 82,
+  "versions": [
+    "0.4.0",
+    "0.4.1",
+    "0.4.2",
+    "0.4.3",
+    "0.4.4",
+    "0.4.5"
+  ],
+  "maxPendingConfirmation": 0,
+  "maxFailed": 0,
+  "reachable": 5275,
+  "reliabilitySamples": 5275,
+  "heartbeatSamples": 5275,
+  "maxHeartbeatAgeMs": 6823,
+  "peakWorkerMB": 105,
+  "peakCoreMB": 162,
+  "maxCoreRestarts": 0,
+  "maxWorkerRestarts": 0,
+  "maxBacklog": 0,
+  "modes": {
+    "passive": 350,
+    "ready": 3131,
+    "blocked": 1794
+  },
+  "updated": "2026-12-13T08:38:22.656Z",
+  "wallSeconds": 79200,
+  "finished": true,
+  "stoppedEarly": false,
+  "notes": [
+    "Loopback accessibility does not establish that a particular conversation can be selected.",
+    "Durations assume that the last observed status continued until the next poll. Planned upgrades happened during this test.",
+    "An unavailable row is not evidence of a missed message. There is no measurement of incoming traffic in this period."
+  ]
+}

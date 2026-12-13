@@ -1,0 +1,210 @@
+{
+  "suite": "Real official client, one approved visible private conversation, passive checks on upgrade and same-version cold restart",
+  "localSampleOnly": true,
+  "isolated": false,
+  "officialClient": "1.1.36.0",
+  "package": {
+    "files": 344,
+    "runtimeBytes": 226505599,
+    "bytes": 87787416,
+    "version": "0.4.5",
+    "sha256": "0dede0dad5a6f175727cc76244701c33f46174500639b328ad2ad954d72b93c3",
+    "agentSha256": "2cdb6d934425a98e766aaf39b7b8920c03ce8709df31a1d63b17d9d800688e3b"
+  },
+  "before": {
+    "version": "0.4.4",
+    "mode": "blocked",
+    "reason": "visible_history_too_short",
+    "parsed": 0,
+    "storedIncoming": 5
+  },
+  "newParser": {
+    "capturedUtc": "2026-12-12T23:37:47.7909225+00:00",
+    "version": "1.1.36.0",
+    "minimized": false,
+    "selected": true,
+    "sidebar": "confirmed",
+    "layout": {
+      "parsed": 7,
+      "incoming": 5,
+      "outgoing": 2,
+      "wrapped": true,
+      "editor": "blank",
+      "msaa": "blank"
+    },
+    "anyExactLabel": true,
+    "anyFormattingVariant": false,
+    "foregroundUnchanged": true
+  },
+  "upgrade": {
+    "smoke": {
+      "observedUtc": "2026-12-12T23:39:15.874Z",
+      "version": "0.4.5",
+      "port": 17631,
+      "mode": "ready",
+      "detail": "visible_chat_ready",
+      "heartbeatAgeMs": 771,
+      "workerRestarts": 0,
+      "coreRestarts": 0,
+      "working": 0,
+      "pending": 0,
+      "unknown": 0,
+      "contacts": 1,
+      "writable": 1,
+      "backgroundWritable": 1,
+      "testActive": false,
+      "inbox": {
+        "initialItems": 0,
+        "newItems": 0,
+        "waitMs": 1209,
+        "missingHeader": 403,
+        "unexpectedOrigin": 403
+      },
+      "page": {
+        "status": 200,
+        "active": false,
+        "contacts": 1,
+        "selectable": 1,
+        "widths": [
+          1280,
+          680,
+          390,
+          320
+        ],
+        "errors": 0,
+        "nonGet": 0,
+        "blockedExternal": 1,
+        "loadedExternal": 0
+      }
+    },
+    "window": {
+      "capturedUtc": "2026-12-12T23:39:18.448643+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    },
+    "database": {
+      "at": "2026-12-12T23:40:03.025Z",
+      "unchanged": {
+        "contacts": true,
+        "chats": true,
+        "messages": true,
+        "outbox": true,
+        "inbox": true,
+        "attempts": true,
+        "cursor": true,
+        "tail": true,
+        "prior": true,
+        "uniquePair": true,
+        "preview": true,
+        "clock": true,
+        "justNow": false
+      },
+      "confirmedInbound": 5,
+      "unacknowledged": 0,
+      "tailLength": 3,
+      "newOutbox": 0,
+      "newAttempts": 0
+    }
+  },
+  "restart": {
+    "smoke": {
+      "observedUtc": "2026-12-12T23:40:38.086Z",
+      "version": "0.4.5",
+      "port": 17631,
+      "mode": "ready",
+      "detail": "visible_chat_ready",
+      "heartbeatAgeMs": 164,
+      "workerRestarts": 0,
+      "coreRestarts": 0,
+      "working": 0,
+      "pending": 0,
+      "unknown": 0,
+      "contacts": 1,
+      "writable": 1,
+      "backgroundWritable": 1,
+      "testActive": false,
+      "inbox": {
+        "initialItems": 0,
+        "newItems": 0,
+        "waitMs": 1205,
+        "missingHeader": 403,
+        "unexpectedOrigin": 403
+      },
+      "page": {
+        "status": 200,
+        "active": false,
+        "contacts": 1,
+        "selectable": 1,
+        "widths": [
+          1280,
+          680,
+          390,
+          320
+        ],
+        "errors": 0,
+        "nonGet": 0,
+        "blockedExternal": 1,
+        "loadedExternal": 0
+      }
+    },
+    "window": {
+      "capturedUtc": "2026-12-12T23:40:41.0982192+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    },
+    "database": {
+      "at": "2026-12-12T23:40:22.958Z",
+      "unchanged": {
+        "contacts": true,
+        "chats": true,
+        "messages": true,
+        "outbox": true,
+        "inbox": true,
+        "attempts": true,
+        "cursor": true,
+        "tail": true,
+        "prior": true,
+        "uniquePair": true,
+        "preview": true,
+        "clock": true,
+        "justNow": false
+      },
+      "confirmedInbound": 5,
+      "unacknowledged": 0,
+      "tailLength": 3,
+      "newOutbox": 0,
+      "newAttempts": 0
+    }
+  },
+  "limitations": [
+    "Only one existing real chat. No live message entered, delivered or requested by this check. No external forwarding enabled.",
+    "justNow tracks relative sidebar time. It aged between visits. The history suffix and prior context remained equal.",
+    "Control availability is not a real delivery receipt. Real multi-sender operation requires separate authorized senders."
+  ]
+}

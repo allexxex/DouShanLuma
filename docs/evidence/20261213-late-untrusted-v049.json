@@ -1,0 +1,20 @@
+{
+  "version": "0.4.9",
+  "runtimeSHA256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "reportSHA256": "67e6c65038493518dee639060d1c45432d3e287062bb04c0465f88e15520f932",
+  "result": "fail",
+  "isolated": true,
+  "finished": "2026-12-13T11:38:35.676Z",
+  "scenario": "WinForms newest-first UIA, reject an untrusted receipt-shaped text",
+  "error": "untrusted receipt remains unresolved for A timed out",
+  "completedStages": 12,
+  "limitMs": 18000,
+  "firstAfterDeadline": {
+    "ms": 18100,
+    "unknown": 1,
+    "sent": 11
+  },
+  "unknownReason": "receipt_missing",
+  "windowAtEnd": "unknown",
+  "observation": "The first sample after the failed deadline showed 1 unresolved item. Its state remained unknown. The test did not reach the next negative case."
+}

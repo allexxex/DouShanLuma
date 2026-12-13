@@ -1,0 +1,317 @@
+{
+  "version": "0.4.10",
+  "runtimeSHA256": "5ef1007d0f0673cc3223e162384be4efa88275360135b7db37e515b55bf42cff",
+  "componentSHA256": {
+    "worker": "ac074bb04dd9815b9302e8630f56c4de15598e55e1b3fda499545ca6414ce058",
+    "core": "54d1c560aca1b32d7c74d3720d448dff7a109f9e71a1f8309e68d929622764b3",
+    "node": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "scenario": "Three generated senders in a hidden Windows fixture, local AstrBot and model on WSS. Reopen twice with an empty pane. No real contacts.",
+  "method": "No test-side wait. Read the outstanding completed turns at the exit request and after the Windows supervisor has stopped the Core.",
+  "totals": {
+    "runs": 6,
+    "replies": 36,
+    "restartChecks": 12,
+    "checksWithCompletedTurnsStillHeld": 0,
+    "maxCheckpointWaitMs": 0,
+    "remainingAtRestart": 0,
+    "cleanExitCount": 18,
+    "maxExitMs": 30
+  },
+  "runs": [
+    {
+      "completed": "2026-12-13T11:58:24.394Z",
+      "reportSHA256": "fbd60dc8863b85028a330860391974f37f661339190a2626052b68829e1d8d14",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 120,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        }
+      ],
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 21,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 20,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 19,
+          "starts": 1
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T11:59:03.547Z",
+      "reportSHA256": "92b817fcc8e06712bb0d490749c5daebd8b63d115980a2213a0c98640b751a3c",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 120,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        }
+      ],
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 23,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 17,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 19,
+          "starts": 1
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T11:59:49.859Z",
+      "reportSHA256": "e96f68a826aa3b57bb5b22d490a029b5ec1ef6d110941ad2cb20423da1e4c085",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 122,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        }
+      ],
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 22,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 27,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 18,
+          "starts": 1
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T12:00:39.161Z",
+      "reportSHA256": "ae70afa7e5b63fb5d353c52ca4da3dcc68793380e09aaa54b22c7d9dd8d8dd42",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 124,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        }
+      ],
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 19,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 17,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 30,
+          "starts": 1
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T12:01:16.994Z",
+      "reportSHA256": "de0d5e95d334bb1bea056278076ede335490b70d1d8dd7061168590aa37d7f39",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 123,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        }
+      ],
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 27,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 19,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 21,
+          "starts": 1
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T12:02:00.187Z",
+      "reportSHA256": "e1dd36a431a229131b122963f784420d9ae11d190d4cfcf906bd73ad348b8cc6",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 121,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "remaining": 0,
+          "waitMs": 0
+        }
+      ],
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 24,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 17,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 20,
+          "starts": 1
+        }
+      ]
+    }
+  ]
+}

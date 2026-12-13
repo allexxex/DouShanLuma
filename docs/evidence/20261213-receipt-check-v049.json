@@ -1,0 +1,42 @@
+{
+  "scope": "Only simulated private chats. Native Windows MSAA and local Core. Observed switches are increases in the two chat counters during this session, not an attribution of each switch to a particular event. No names, codes or message identifiers included.",
+  "archiveSHA256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "operatorTestsPassed": 25,
+  "suite": "Read-only receipt checks, hidden MSAA and packaged Windows service",
+  "isolated": true,
+  "packaged": true,
+  "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+  "syntheticWindow": true,
+  "editor": "Native oleacc and simulated keyboard",
+  "passed": [
+    "A/B/A/B, one restart midway and one after all replies. Same sources, jobs, attempts and receipts.",
+    "CLI ignored the completed session. Two stale duplicates caused no click. Only a fresh code earned a reply."
+  ],
+  "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "checkerSHA256": "efc15de58a376fef8e4bf39d50582b1ac496a8165b68bd7578e70520469ca12d",
+  "version": "0.4.9",
+  "inputs": 5,
+  "clicks": 5,
+  "restarts": 2,
+  "method": "GET",
+  "nativeCaptures": 91,
+  "verified": {
+    "result": "restored",
+    "total": 4,
+    "received": 4,
+    "confirmed": 4,
+    "switchedSenders": 2,
+    "switches": 5,
+    "senders": 2,
+    "perSender": 2,
+    "turns": 4,
+    "matched": 4,
+    "alternating": true,
+    "maxReplyMs": 949
+  },
+  "ignored": 2,
+  "newRound": 1,
+  "result": "pass",
+  "finished": "2026-12-13T08:18:12.106Z"
+}

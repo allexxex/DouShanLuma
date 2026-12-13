@@ -1,0 +1,489 @@
+{
+  "version": "0.4.9",
+  "startedUtc": "2026-12-13T11:42:25.5207107+00:00",
+  "checkedUtc": "2026-12-13T12:10:28.9646960+00:00",
+  "scope": "Exact extracted ZIP. Isolated synthetic contacts. No official account access or message sends.",
+  "visibleOnly": false,
+  "runtimeSha256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "checks": {
+    "nodeTestsPassed": 66,
+    "current-package-runtime.json": 7,
+    "bundledFiles": 8,
+    "visibleChatGroups": 55,
+    "visibleChatRegression": "passed",
+    "msaaConfirmed": 3,
+    "capacityConfirmed": 384,
+    "webui.json": 9,
+    "console-flow.json": 10,
+    "current-packaged-desktop.json": 10,
+    "current-packaged-reentry.json": 6,
+    "deliveryChecksPassed": 31,
+    "current-packaged-receipts.json": 2,
+    "deliveryCheckerSha256": "67c9084c25ce2ea02569c1aa0b2507761063fe897e72bd89b504578585be6657",
+    "delayedReplies": 12,
+    "delayedNativeReplies": 12,
+    "bundledSelfCheck": 2,
+    "current-packaged-burst.json": 3,
+    "current-packaged-windows.json": 13,
+    "restartActionResults": 2,
+    "packaged-astrbot.json": 3,
+    "current-packaged-visible-astrbot.json": 6,
+    "current-packaged-bot-recovery.json": 7,
+    "botRecoveryReplies": 15,
+    "invalidSwitchProbesRejected": 32,
+    "delayedTitleReplies": 24,
+    "skippedStaleFrames": 520,
+    "longSwitchReplies": 72,
+    "idleSwitchReplies": 72,
+    "astrbot": true,
+    "visibleAstrbot": true
+  },
+  "reports": {
+    "current-package-runtime.json": "b5c4961fc48153f6683fd6f19dd94c91a3fc1cb83b0427a7ce72280efa3af802",
+    "current-packaged-msaa.json": "a036e4faefca25dc4468a15b104cab33974b281f4611db8ebe26dd1597bb7cbb",
+    "current-packaged-capacity.json": "d2c9ec4ed058aea196cf0040b101370516d8a8b55cae800e218b7bb6e1eaf15f",
+    "webui.json": "a8fae5fa9d39ca096227808c3741718799d078f4690c2750edd9431e8ce9ad0f",
+    "console-flow.json": "226d5bbd93bce51634f81e0f3818e54659e9d7b6c66cd0f1dd26abda7dc66ea1",
+    "current-packaged-desktop.json": "98080dd55e092cad0897321b502812dc2fa8473fa2b5a7799a29b57e1e45155a",
+    "current-packaged-reentry.json": "cf9673529605d2a4f21b36db50e15cf6c44d17d4aa17a82784a211034371988b",
+    "current-packaged-receipts.json": "b77368158503fd96e1d022a82a5a93560177b96d9389a5d249f5c0dc910e608e",
+    "current-packaged-delayed.json": "b78b07cf53a932eef798dabcc66fe626a0a4c53f101600559dafd56a006a61c7",
+    "current-packaged-slow-msaa.json": "e3ae8620fc4cf81be277acc509951c2677e857acf8c37702f799bd6d0f833c3f",
+    "current-packaged-switch-check.json": "be3723d250164c3fba7b3309f6c6773129ebedd5feb0edf7bddf84d3968791ba",
+    "current-packaged-burst.json": "4f7ccb840a7a6156303a4a9314707f575481fdbf0f6e8c3eb8bc0c826ffa1e59",
+    "current-packaged-windows.json": "0b5b5a06df0d200a2b4c860edfa224d723bbc638ea009cd94305c1aae39c8995",
+    "packaged-astrbot.json": "c5a473af10aeef06fe5604ded8ef3bc99b7205421d984f3f173c534a2887dd65",
+    "current-packaged-visible-astrbot.json": "8b5a2ae634330f7f3f5fb4fa776099dbcfc5b63148468882b2fec33c04402deb",
+    "current-packaged-bot-recovery.json": "d7815b7a1afece99b2093e5f9ff3106b1e86bd4b1469432174583661fce0e15b",
+    "current-packaged-long-msaa.json": "5eac39ac88f0e219d12a51544541e1708aafcab4d7c1b2662a7253bffeb96d61",
+    "current-packaged-keep-pane.json": "1e29865285621749a1eff23b6c76b332a6f34592570bb27919e57506372b372d",
+    "current-packaged-slow-title.json": "4cb9d8b926ce5b33ee1e5f90acd870586a53cbe9df5b7782727a60352b1cd501"
+  },
+  "windowsFiles": 388,
+  "components": {
+    "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+    "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+    "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "series": {
+    "version": "0.4.9",
+    "native": {
+      "confirmed": 72,
+      "switches": 130,
+      "longestMs": 35852,
+      "medianFirstMs": 4294.5,
+      "staleSkips": 520
+    },
+    "kept": {
+      "confirmed": 72,
+      "switches": 120,
+      "longestMs": 5707,
+      "medianFirstMs": 230,
+      "matched": 12
+    },
+    "title": {
+      "confirmed": 24,
+      "longestInboundMs": 27390,
+      "longestMs": 29413
+    }
+  },
+  "latency": [
+    {
+      "name": "delayed",
+      "staleFrameDelayMs": 220,
+      "nativeMsaa": false,
+      "completed": 2,
+      "received": 12,
+      "confirmed": 12,
+      "switches": 21,
+      "maxActionWaitMs": 7569,
+      "wallSeconds": 35,
+      "verifiedStorage": true,
+      "errors": [],
+      "result": "pass",
+      "testCode": 0,
+      "onebot": 12,
+      "keyboardBatches": 12,
+      "clicks": 12,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 0,
+      "keepPane": false,
+      "timings": [
+        {
+          "round": 1,
+          "elapsed": 7569,
+          "firstMs": 1285
+        },
+        {
+          "round": 2,
+          "elapsed": 6651,
+          "firstMs": 216
+        }
+      ]
+    },
+    {
+      "name": "slow-msaa",
+      "staleFrameDelayMs": 550,
+      "nativeMsaa": true,
+      "completed": 2,
+      "received": 12,
+      "confirmed": 12,
+      "switches": 21,
+      "maxActionWaitMs": 24017,
+      "wallSeconds": 91,
+      "verifiedStorage": true,
+      "errors": [],
+      "result": "pass",
+      "testCode": 0,
+      "onebot": 12,
+      "keyboardBatches": 12,
+      "clicks": 12,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 0,
+      "msaa": {
+        "captures": 190,
+        "staleSkips": 84,
+        "objects": 19991,
+        "maxNodes": 149,
+        "maxCaptureMs": 480
+      },
+      "keepPane": false,
+      "timings": [
+        {
+          "round": 1,
+          "elapsed": 24017,
+          "firstMs": 4310
+        },
+        {
+          "round": 2,
+          "elapsed": 20698,
+          "firstMs": 543
+        }
+      ]
+    },
+    {
+      "name": "long-msaa",
+      "staleFrameDelayMs": 550,
+      "nativeMsaa": true,
+      "completed": 12,
+      "received": 72,
+      "confirmed": 72,
+      "switches": 130,
+      "maxActionWaitMs": 35852,
+      "wallSeconds": 622,
+      "verifiedStorage": true,
+      "errors": [],
+      "result": "pass",
+      "testCode": 0,
+      "onebot": 72,
+      "keyboardBatches": 72,
+      "clicks": 72,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 1,
+      "msaa": {
+        "captures": 1081,
+        "staleSkips": 520,
+        "objects": 160202,
+        "maxNodes": 203,
+        "maxCaptureMs": 816
+      },
+      "keepPane": false,
+      "timings": [
+        {
+          "round": 1,
+          "elapsed": 24044,
+          "firstMs": 3798
+        },
+        {
+          "round": 2,
+          "elapsed": 26508,
+          "firstMs": 1739
+        },
+        {
+          "round": 3,
+          "elapsed": 32688,
+          "firstMs": 4333
+        },
+        {
+          "round": 4,
+          "elapsed": 30758,
+          "firstMs": 4329
+        },
+        {
+          "round": 5,
+          "elapsed": 32173,
+          "firstMs": 6438
+        },
+        {
+          "round": 6,
+          "elapsed": 35852,
+          "firstMs": 5707
+        },
+        {
+          "round": 7,
+          "elapsed": 33108,
+          "firstMs": 7092
+        },
+        {
+          "round": 8,
+          "elapsed": 23637,
+          "firstMs": 655
+        },
+        {
+          "round": 9,
+          "elapsed": 25140,
+          "firstMs": 4283
+        },
+        {
+          "round": 10,
+          "elapsed": 25198,
+          "firstMs": 4306
+        },
+        {
+          "round": 11,
+          "elapsed": 24397,
+          "firstMs": 3919
+        },
+        {
+          "round": 12,
+          "elapsed": 25219,
+          "firstMs": 3888
+        }
+      ]
+    },
+    {
+      "name": "keep-pane",
+      "staleFrameDelayMs": 180,
+      "nativeMsaa": false,
+      "completed": 12,
+      "received": 72,
+      "confirmed": 72,
+      "switches": 120,
+      "maxActionWaitMs": 5707,
+      "wallSeconds": 167,
+      "verifiedStorage": true,
+      "errors": [],
+      "result": "pass",
+      "testCode": 0,
+      "onebot": 72,
+      "keyboardBatches": 72,
+      "clicks": 72,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 1,
+      "keepPane": true,
+      "timings": [
+        {
+          "round": 1,
+          "elapsed": 5441,
+          "firstMs": 229,
+          "matched": true
+        },
+        {
+          "round": 2,
+          "elapsed": 5549,
+          "firstMs": 230,
+          "matched": true
+        },
+        {
+          "round": 3,
+          "elapsed": 5546,
+          "firstMs": 231,
+          "matched": true
+        },
+        {
+          "round": 4,
+          "elapsed": 5574,
+          "firstMs": 241,
+          "matched": true
+        },
+        {
+          "round": 5,
+          "elapsed": 5568,
+          "firstMs": 231,
+          "matched": true
+        },
+        {
+          "round": 6,
+          "elapsed": 5425,
+          "firstMs": 233,
+          "matched": true
+        },
+        {
+          "round": 7,
+          "elapsed": 5548,
+          "firstMs": 230,
+          "matched": true
+        },
+        {
+          "round": 8,
+          "elapsed": 5405,
+          "firstMs": 230,
+          "matched": true
+        },
+        {
+          "round": 9,
+          "elapsed": 5707,
+          "firstMs": 228,
+          "matched": true
+        },
+        {
+          "round": 10,
+          "elapsed": 5397,
+          "firstMs": 123,
+          "matched": true
+        },
+        {
+          "round": 11,
+          "elapsed": 5398,
+          "firstMs": 123,
+          "matched": true
+        },
+        {
+          "round": 12,
+          "elapsed": 5549,
+          "firstMs": 127,
+          "matched": true
+        }
+      ]
+    },
+    {
+      "name": "slow-title",
+      "nativeMsaa": true,
+      "completed": 4,
+      "received": 24,
+      "confirmed": 24,
+      "switches": 24,
+      "wallSeconds": 107,
+      "verifiedStorage": true,
+      "errors": [],
+      "result": "pass",
+      "testCode": 24,
+      "onebot": 0,
+      "keyboardBatches": 24,
+      "clicks": 24,
+      "duplicateIncoming": 0,
+      "remainingDraftMarkers": 0,
+      "restarts": 1,
+      "msaa": {
+        "captures": 310,
+        "staleSkips": 72,
+        "objects": 38348,
+        "maxNodes": 203,
+        "maxCaptureMs": 518
+      },
+      "titleFrameDelayMs": 360,
+      "titleTimings": [
+        {
+          "round": 1,
+          "inboundMs": 21954,
+          "confirmedMs": 22875
+        },
+        {
+          "round": 2,
+          "inboundMs": 20267,
+          "confirmedMs": 21486
+        },
+        {
+          "round": 3,
+          "inboundMs": 27390,
+          "confirmedMs": 29413
+        },
+        {
+          "round": 4,
+          "inboundMs": 26111,
+          "confirmedMs": 26731
+        }
+      ]
+    }
+  ],
+  "restart": {
+    "restarts": 5,
+    "clicks": 9,
+    "inputs": 9,
+    "switches": 11,
+    "received": 11,
+    "ignored": 2,
+    "testReplies": 6,
+    "manualReplies": 3,
+    "pending": 0,
+    "preflights": [
+      {
+        "mode": "blocked",
+        "writable": 0,
+        "exit": 2
+      },
+      {
+        "mode": "partial",
+        "writable": 2,
+        "exit": 0
+      },
+      {
+        "mode": "ready",
+        "writable": 3,
+        "exit": 0
+      }
+    ]
+  },
+  "visibleChatBot": {
+    "senders": 3,
+    "restarts": 2,
+    "received": 6,
+    "inputs": 6,
+    "clicks": 6,
+    "switches": 13,
+    "uniqueReceipts": 6,
+    "modelCalls": 6,
+    "repliesPerSender": [
+      2,
+      2,
+      2
+    ],
+    "completionTokens": 42,
+    "pending": 0,
+    "working": 0,
+    "unknown": 0
+  },
+  "botRecovery": {
+    "senders": 3,
+    "restarts": 2,
+    "received": 15,
+    "inputs": 15,
+    "clicks": 15,
+    "switches": 25,
+    "uniqueReceipts": 15,
+    "modelCalls": 15,
+    "repliesPerSender": [
+      5,
+      5,
+      5
+    ],
+    "completionTokens": 43,
+    "pending": 0,
+    "working": 0,
+    "unknown": 0,
+    "distinctOutputs": 15,
+    "waitAfterRestartMs": 186877,
+    "resumedAfterMs": 191791,
+    "recoveryPageWidths": 4,
+    "countdownUpdated": true
+  },
+  "standaloneSelfCheck": {
+    "version": "0.4.9",
+    "result": "verified",
+    "runtimeSha256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+    "selfCheckSha256": "dc197854c3cb3a2132ed8f10bfe11a488e730e301fd255d4bd915dee2ecd7d83",
+    "reportSha256": "851cf697917462f8300a295f284f093a5089da0bf39e41e9c1804fd1b9e731cb",
+    "runs": 2,
+    "confirmed": 12,
+    "ignored": 4,
+    "realContacts": false
+  },
+  "invalidBotReportsRejected": 15,
+  "astrbotEvidence": {
+    "checks": 3
+  }
+}

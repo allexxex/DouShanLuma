@@ -1,0 +1,37 @@
+{
+  "suite": "official_background_composer_read_only",
+  "version": "1.1.36.0",
+  "foreground": false,
+  "minimized": false,
+  "uiaNodes": 8,
+  "msaaNodes": 425,
+  "previousUiaOnly": "unconfirmed",
+  "previousReason": "composer_pane_unconfirmed",
+  "passes": [
+    {
+      "selection": "auto",
+      "provider": "msaa",
+      "empty": true,
+      "editorAvailable": true,
+      "actionAvailable": true
+    },
+    {
+      "selection": "MSAA",
+      "provider": "msaa",
+      "empty": true,
+      "editorAvailable": true,
+      "actionAvailable": true
+    },
+    {
+      "selection": "auto",
+      "provider": "msaa",
+      "empty": true,
+      "editorAvailable": true,
+      "actionAvailable": true
+    }
+  ],
+  "focusChanges": 0,
+  "writes": 0,
+  "sends": 0,
+  "finished": "2026-12-12T09:06:07.1811835+00:00"
+}

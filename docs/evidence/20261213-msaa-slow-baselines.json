@@ -1,0 +1,83 @@
+{
+  "scope": "Isolated synthetic contacts only. A failed batch is never included in the count for completed rounds. The third case is a development attempt, not a published runtime.",
+  "attempts": [
+    {
+      "report": "endurance-v044-msaa.json",
+      "verified": "ec592834c730426af8d88a91d2b7d1efab17532d02ea08d92cc50bdbb50f0a47",
+      "checked": "2026-12-13T04:13:37.205Z",
+      "version": "0.4.4",
+      "packaged": true,
+      "workerSHA256": "d3474e2aad40f97f8427659fb9563f867b1be48ac2a3cedce6b37bbbe7405b4a",
+      "windowsMsaa": true,
+      "delayMs": null,
+      "completed": 628,
+      "wallSeconds": 40896,
+      "mode": {
+        "round": 629,
+        "mode": "onebot",
+        "fault": "slowHistory"
+      },
+      "errors": [
+        "Timed out: all OneBot action receipts"
+      ],
+      "confirmedInCompletedRounds": 4084,
+      "unconfirmedRound": null
+    },
+    {
+      "report": "endurance-v046-boundary-550-msaa.json",
+      "verified": "44b9eb858517f57584d2c63940b09bca343c2c4a6075c5ad2819ec508c306f16",
+      "checked": "2026-12-13T05:01:29.809Z",
+      "version": "0.4.6",
+      "packaged": true,
+      "workerSHA256": "ab99ea9918601e3a08b5d6ca15dd7ef4faf6ffd42a8d4f069247f1e67c156a64",
+      "windowsMsaa": true,
+      "delayMs": 550,
+      "completed": 0,
+      "wallSeconds": 80,
+      "mode": {
+        "round": 1,
+        "mode": "onebot",
+        "fault": "slowHistory"
+      },
+      "errors": [
+        "Timed out: all OneBot action receipts"
+      ],
+      "confirmedInCompletedRounds": 0,
+      "unconfirmedRound": {
+        "pending": 3,
+        "working": 1,
+        "unknown": 0,
+        "heartbeatAgeMs": 1408,
+        "answers": 2
+      }
+    },
+    {
+      "report": "endurance-v047-candidate-550-msaa.json",
+      "verified": "27275e117feab459fc12d39a6c43c0474ed931ac2a54b0307937ab8b7352048c",
+      "checked": "2026-12-13T05:08:49.167Z",
+      "version": "0.4.6",
+      "packaged": false,
+      "workerSHA256": "7644d68df83603c4e437b81616e940eb63e1c4fd6047af382e2605b8636becb3",
+      "windowsMsaa": true,
+      "delayMs": 550,
+      "completed": 3,
+      "wallSeconds": 275,
+      "mode": {
+        "round": 4,
+        "mode": "onebot",
+        "fault": "slowHistory"
+      },
+      "errors": [
+        "Timed out: all OneBot action receipts"
+      ],
+      "confirmedInCompletedRounds": 18,
+      "unconfirmedRound": {
+        "pending": 1,
+        "working": 1,
+        "unknown": 0,
+        "heartbeatAgeMs": 360,
+        "answers": 4
+      }
+    }
+  ]
+}

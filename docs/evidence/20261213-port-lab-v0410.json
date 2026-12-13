@@ -1,0 +1,112 @@
+{
+  "version": "0.4.10",
+  "runtime": "5ef1007d0f0673cc3223e162384be4efa88275360135b7db37e515b55bf42cff",
+  "selfCheck": "fbe869ac4e29090f3fe5c481763a02a5464511f35a3da6f01208d08b91738efe",
+  "worker": "ac074bb04dd9815b9302e8630f56c4de15598e55e1b3fda499545ca6414ce058",
+  "core": "54d1c560aca1b32d7c74d3720d448dff7a109f9e71a1f8309e68d929622764b3",
+  "releaseSha256": "38d0898f6e37cd9457bd56776d8f831c6d9369c4c7fc23a89ae77fe8e022bbd4",
+  "launcherSha256": "a196cc50349a81bff7ed0a4fbc02a2b186859f9601c53868b2a63e3d7ae977b6",
+  "isolated": true,
+  "started": "2026-12-13T11:54:38.617Z",
+  "tests": [
+    "separate ports and instance IDs, shutdown interrupts an idle long poll",
+    "local header, origin, controls and three synthetic recipients only",
+    "three simultaneous same-body inputs and correct recipients across restart",
+    "a hidden sender does not block the other two and is recovered once",
+    "bundled example skips old messages, replies to one new source and checks its receipt",
+    "manual reply to a selected source and literal rendering",
+    "long poll, wrong recipient blocked, repeated request and HTTP reply stay idempotent across restart",
+    "real test API routes in isolation, wrong-sender and repeated codes ignored",
+    "offline page, responsive layouts, redacted export and graceful exit"
+  ],
+  "blocked": [
+    {
+      "path": "api/inbox",
+      "expected": 403
+    },
+    {
+      "path": "api/health",
+      "expected": 403
+    },
+    {
+      "path": "api/settings",
+      "expected": 404
+    },
+    {
+      "path": "api/chats",
+      "expected": 404
+    },
+    {
+      "path": "api/test",
+      "expected": 403
+    },
+    {
+      "path": "lab/close",
+      "expected": 409
+    },
+    {
+      "path": "lab/deliver",
+      "expected": 400
+    },
+    {
+      "path": "lab/deliver",
+      "expected": 400
+    },
+    {
+      "path": "lab/deliver",
+      "expected": 400
+    },
+    {
+      "path": "lab/restart",
+      "expected": 409
+    },
+    {
+      "path": "lab/deliver",
+      "expected": 409
+    },
+    {
+      "path": "api/messages/17/reply",
+      "expected": 403
+    },
+    {
+      "path": "api/messages/17/reply",
+      "expected": 409
+    }
+  ],
+  "instances": 2,
+  "widths": [
+    1480,
+    1280,
+    1080,
+    1024,
+    940,
+    850,
+    831,
+    830,
+    768,
+    681,
+    680,
+    520,
+    414,
+    390,
+    360,
+    320
+  ],
+  "result": "pass",
+  "ended": "2026-12-13T11:55:17.292Z",
+  "external": 0,
+  "errors": [],
+  "restarts": 2,
+  "clicks": 12,
+  "inputs": 12,
+  "switches": 14,
+  "received": 14,
+  "confirmed": 12,
+  "ignored": 2,
+  "checked": true,
+  "negativeControls": 14,
+  "scope": "Isolated local integration port, simulated private senders and control interactions on a hidden Windows form.",
+  "realContacts": false,
+  "reportSha256": "5c61913bfa6b070e009d010268508152f643726df415f06fc58215feabc6c2a0",
+  "portLabSha256": "bd292db8564cb6b7244f9336eaabb33ee48d2a4989b3cbfaa60bda337607c79d"
+}

@@ -1,0 +1,237 @@
+{
+  "scope": "Isolated synthetic chat, simulated keyboard. Real Windows MSAA. Each transition includes five stale history frames held for 550 ms. Fixed deadline 45 s from the action submission batch. Not counted as a passed run.",
+  "runtimeSHA256": "5ef1007d0f0673cc3223e162384be4efa88275360135b7db37e515b55bf42cff",
+  "version": "0.4.10",
+  "workerSHA256": "ac074bb04dd9815b9302e8630f56c4de15598e55e1b3fda499545ca6414ce058",
+  "coreSHA256": "54d1c560aca1b32d7c74d3720d448dff7a109f9e71a1f8309e68d929622764b3",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "started": "2026-12-13T12:13:12.681Z",
+  "checked": "2026-12-13T12:21:47.194Z",
+  "result": "fail",
+  "errors": [
+    "Timed out: all OneBot action receipts"
+  ],
+  "completed": 7,
+  "received": 48,
+  "confirmed": 42,
+  "clicks": 42,
+  "switches": 78,
+  "restarts": 1,
+  "staleFrameDelayMs": 550,
+  "timings": [
+    {
+      "round": 1,
+      "elapsed": 30443,
+      "firstMs": 5251
+    },
+    {
+      "round": 2,
+      "elapsed": 30761,
+      "firstMs": 2099
+    },
+    {
+      "round": 3,
+      "elapsed": 33575,
+      "firstMs": 5522
+    },
+    {
+      "round": 4,
+      "elapsed": 34407,
+      "firstMs": 5738
+    },
+    {
+      "round": 5,
+      "elapsed": 29831,
+      "firstMs": 5116
+    },
+    {
+      "round": 6,
+      "elapsed": 40778,
+      "firstMs": 5871
+    },
+    {
+      "round": 7,
+      "elapsed": 43397,
+      "firstMs": 6255
+    },
+    {
+      "round": 8,
+      "elapsed": 45108,
+      "firstMs": 8185
+    }
+  ],
+  "maxActionWaitMs": 45108,
+  "running": {
+    "round": 8,
+    "mode": "onebot",
+    "fault": "slowHistory"
+  },
+  "failureState": {
+    "pending": 0,
+    "working": 1,
+    "unknown": 0,
+    "heartbeatAgeMs": 6662,
+    "answers": 5
+  },
+  "lastProbe": {
+    "round": 8,
+    "elapsed": 45108,
+    "trace": [
+      {
+        "ms": 20,
+        "replies": 0,
+        "pending": 6,
+        "working": 0,
+        "unknown": 0
+      },
+      {
+        "ms": 2632,
+        "replies": 0,
+        "pending": 5,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 5103,
+        "replies": 0,
+        "pending": 5,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 7569,
+        "replies": 0,
+        "pending": 5,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 10037,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 12509,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 15141,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 17607,
+        "replies": 2,
+        "pending": 3,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 20081,
+        "replies": 2,
+        "pending": 3,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 22548,
+        "replies": 2,
+        "pending": 3,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 25017,
+        "replies": 3,
+        "pending": 2,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 27634,
+        "replies": 3,
+        "pending": 2,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 30114,
+        "replies": 3,
+        "pending": 2,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 32592,
+        "replies": 4,
+        "pending": 1,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 35063,
+        "replies": 4,
+        "pending": 1,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 37533,
+        "replies": 4,
+        "pending": 1,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 40010,
+        "replies": 5,
+        "pending": 0,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 42640,
+        "replies": 5,
+        "pending": 0,
+        "working": 1,
+        "unknown": 0
+      }
+    ]
+  },
+  "msaa": {
+    "captures": 650,
+    "staleSkips": 312,
+    "objects": 90933,
+    "maxNodes": 203,
+    "maxCaptureMs": 1389
+  },
+  "snapshot": {
+    "switches": 23,
+    "counts": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "pending": 0,
+    "inputs": 12,
+    "clicks": 12,
+    "msaa": {
+      "captures": 190,
+      "objects": 30484,
+      "maxNodes": 203,
+      "maxCaptureMs": 1389,
+      "staleSkips": 92
+    }
+  },
+  "note": "The last fixture snapshot, taken after the deadline, has eight replies in all six windows. The server had only five action results and one working job at the deadline. The extra observed clicks are not treated as confirmed receipts."
+}

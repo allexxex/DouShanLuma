@@ -1,0 +1,45 @@
+{
+  "version": "0.4.2",
+  "runtimeSHA256": "73db21c32bb0aef41f2e2b680cb5c9ccf30cceb8d0bc96f0b569b9150c774625",
+  "scope": "Isolated Windows UIA fixtures with synthetic contacts. No official account, no deployment claim.",
+  "pairAfterRestart": {
+    "originalDeadlineMs": 18000,
+    "originalResult": "both background replies after full restart timed out",
+    "originalSHA256": "c44e9642786acb72f0343f797a6863fd69c123c5e0c20f66496343762540fc2c",
+    "observations": [
+      {
+        "elapsedMs": 18049,
+        "received": 8,
+        "sent": 7,
+        "failed": 0,
+        "unknown": 0
+      },
+      {
+        "elapsedMs": 19052,
+        "received": 8,
+        "sent": 8,
+        "failed": 0,
+        "unknown": 0
+      }
+    ],
+    "retrySHA256": "d744455e4017f8bfde68697ac5fd1a5652c4c241c9b8b324c45fbd7e06d94082",
+    "retryCompletedChecks": 13,
+    "retryPairMs": 6459,
+    "currentWarningMs": 18000,
+    "currentDeadlineMs": 30000
+  },
+  "rollingFixtureFirstRun": {
+    "result": "fail",
+    "sourceSHA256": "5cbd59b59ae5f9b9185edf25471208e7bfbb7fda7d643f74ebb9e29ffd16a8e2",
+    "incoming": 4,
+    "sent": 3,
+    "clicks": 3,
+    "reason": "existing_draft",
+    "editorLengthChange": {
+      "clearedLength": 0,
+      "newLength": 1,
+      "tickDeltaMs": 0
+    },
+    "cause": "Source of extra character unknown. The hidden test editor now ignores keyboard, IME and paste. Production rejects unfamiliar drafts as before."
+  }
+}

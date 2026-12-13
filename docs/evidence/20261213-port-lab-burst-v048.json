@@ -1,0 +1,105 @@
+{
+  "version": "0.4.8",
+  "runtime": "f832897dad23f57ac81fdbbecc618d8b14877bcd215085ff42abd838fcdcb847",
+  "selfCheck": "ad93a6af197b46a34432c7adac1df2aaaf468fc5e38e13641fec89a20ab30534",
+  "worker": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+  "core": "d8fcdd3146d1cb0a87ca9f1d75a8ce05eb3546a299ddc7562a2cc5bdcceafead",
+  "releaseSha256": "4fb8cd8483a480bfffe4e371834a2c03441fe8cdc466eae11cd1f99f3bde7a20",
+  "launcherSha256": "fe9e336aeebcdd0c7517a5ce7a3e7ca529d3f4eb0f4fd5b69dc71893fa9752d0",
+  "isolated": true,
+  "started": "2026-12-13T06:25:04.476Z",
+  "tests": [],
+  "blocked": [
+    {
+      "path": "lab/deliver",
+      "expected": 409
+    }
+  ],
+  "instances": 1,
+  "result": "pass",
+  "ended": "2026-12-13T06:31:21.869Z",
+  "limited": true,
+  "received": 96,
+  "confirmed": 96,
+  "clicks": 96,
+  "inputs": 96,
+  "switches": 119,
+  "restarts": 2,
+  "batches": [
+    {
+      "received": 12,
+      "confirmed": 12,
+      "inputs": 12,
+      "clicks": 12,
+      "switches": 15,
+      "restarts": 0,
+      "seconds": 51
+    },
+    {
+      "received": 24,
+      "confirmed": 24,
+      "inputs": 24,
+      "clicks": 24,
+      "switches": 29,
+      "restarts": 0,
+      "seconds": 95
+    },
+    {
+      "received": 36,
+      "confirmed": 36,
+      "inputs": 36,
+      "clicks": 36,
+      "switches": 44,
+      "restarts": 0,
+      "seconds": 145
+    },
+    {
+      "received": 48,
+      "confirmed": 48,
+      "inputs": 48,
+      "clicks": 48,
+      "switches": 59,
+      "restarts": 1,
+      "seconds": 192
+    },
+    {
+      "received": 60,
+      "confirmed": 60,
+      "inputs": 60,
+      "clicks": 60,
+      "switches": 74,
+      "restarts": 1,
+      "seconds": 241
+    },
+    {
+      "received": 72,
+      "confirmed": 72,
+      "inputs": 72,
+      "clicks": 72,
+      "switches": 88,
+      "restarts": 1,
+      "seconds": 286
+    },
+    {
+      "received": 84,
+      "confirmed": 84,
+      "inputs": 84,
+      "clicks": 84,
+      "switches": 103,
+      "restarts": 2,
+      "seconds": 334
+    },
+    {
+      "received": 96,
+      "confirmed": 96,
+      "inputs": 96,
+      "clicks": 96,
+      "switches": 119,
+      "restarts": 2,
+      "seconds": 377
+    }
+  ],
+  "scope": "Isolated local HTTP and Windows test desktop with simulated private chats only",
+  "realContacts": false,
+  "portLabSha256": "41d7d7351c4b6d82f3becac933a12aefba836a53a95b17dd7c7af9456cdea41c"
+}

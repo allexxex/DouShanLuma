@@ -1,0 +1,87 @@
+{
+  "suite": "six-sender delayed history probe",
+  "staleFrameDelayMs": 550,
+  "isolated": true,
+  "syntheticWindow": true,
+  "packaged": true,
+  "overlappingBursts": false,
+  "crashBoundaries": false,
+  "quiet": false,
+  "workerCuts": 0,
+  "coreCuts": 0,
+  "requestedSeconds": 0,
+  "intervalSeconds": 0,
+  "restartEvery": 6,
+  "requestedRounds": 12,
+  "nativeMsaa": true,
+  "dualLayoutRounds": 5,
+  "historyFrames": {
+    "flat": 418,
+    "wrapped": 424
+  },
+  "simulated": "Hidden synthetic WinForms provider via Windows oleacc. Simulated foreground and keyboard.",
+  "real": "Core, OneBot WS, HTTP, pipe, MTA worker, routing, SQLite, UI checks",
+  "workerSHA256": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+  "coreSHA256": "d8fcdd3146d1cb0a87ca9f1d75a8ce05eb3546a299ddc7562a2cc5bdcceafead",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "started": "2026-12-13T06:18:51.494Z",
+  "completed": 5,
+  "received": 36,
+  "confirmed": 30,
+  "clicks": 30,
+  "keyboardBatches": 30,
+  "switches": 59,
+  "restarts": 0,
+  "onebot": 30,
+  "http": 0,
+  "testCode": 0,
+  "refusedDuplicateSubmissions": 0,
+  "duplicateIncoming": 0,
+  "recoveries": {
+    "slowHistory": 5
+  },
+  "maxWorkerMB": 163,
+  "peakHeapMB": 24,
+  "maxCoreMB": 84,
+  "errors": [
+    "Timed out: all OneBot action receipts"
+  ],
+  "checked": "2026-12-13T06:25:21.080Z",
+  "wallSeconds": 389,
+  "roundMs": {
+    "median": 59268,
+    "p95": 69315,
+    "p99": 69315,
+    "max": 69315
+  },
+  "version": "0.4.8",
+  "maxActionWaitMs": 45135,
+  "msaa": {
+    "captures": 842,
+    "objects": 111885,
+    "maxNodes": 203,
+    "maxCaptureMs": 437
+  },
+  "running": {
+    "round": 6,
+    "mode": "onebot",
+    "fault": "slowHistory"
+  },
+  "result": "fail",
+  "failureState": {
+    "pending": 1,
+    "working": 0,
+    "unknown": 0,
+    "heartbeatAgeMs": 8191,
+    "answers": 4
+  },
+  "scope": "Simulated desktop only. Summary totals include completed rounds. At the timeout five of six simulated send actions had produced a bubble for round 6. This shows a latency failure, not evidence of duplicate delivery or permanent loss.",
+  "lastVisibleOutgoingCounts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5
+  ]
+}

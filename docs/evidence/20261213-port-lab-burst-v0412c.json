@@ -1,0 +1,103 @@
+{
+  "version": "0.4.12",
+  "runtime": "a401b04a2585aec1435732c70c697239350e3b13de8f6f2c69f67b5491612665",
+  "selfCheck": "6845853ca387e117cd07b3bd3030ce2dcfca5aea302258345485ac3c8db11eff",
+  "worker": "c718c6deab00f1a71da260964cc73e93892241ecee43159cea2bbe6a45a1d7ba",
+  "core": "7ebec9ceff349794e778bf76fb04dd4317832ab3326a9cde6061515632e9eea5",
+  "releaseSha256": "3bf623d380f578e6cbba8e1605198c49f4740a0bb8f3d4199410dd24f53ddf44",
+  "launcherSha256": "e75c8a0b3a0221c0dac824be08baec8225659b87b011eb2d608824d21ed6187f",
+  "isolated": true,
+  "started": "2026-12-13T14:06:05.718Z",
+  "tests": [],
+  "screens": [],
+  "blocked": [
+    {
+      "path": "lab/deliver",
+      "expected": 409
+    }
+  ],
+  "instances": 1,
+  "result": "pass",
+  "ended": "2026-12-13T14:13:01.096Z",
+  "limited": true,
+  "received": 96,
+  "confirmed": 96,
+  "clicks": 96,
+  "inputs": 96,
+  "switches": 110,
+  "restarts": 2,
+  "batches": [
+    {
+      "received": 12,
+      "confirmed": 12,
+      "inputs": 12,
+      "clicks": 12,
+      "switches": 12,
+      "restarts": 0,
+      "seconds": 34
+    },
+    {
+      "received": 24,
+      "confirmed": 24,
+      "inputs": 24,
+      "clicks": 24,
+      "switches": 29,
+      "restarts": 0,
+      "seconds": 88
+    },
+    {
+      "received": 36,
+      "confirmed": 36,
+      "inputs": 36,
+      "clicks": 36,
+      "switches": 42,
+      "restarts": 0,
+      "seconds": 142
+    },
+    {
+      "received": 48,
+      "confirmed": 48,
+      "inputs": 48,
+      "clicks": 48,
+      "switches": 56,
+      "restarts": 1,
+      "seconds": 200
+    },
+    {
+      "received": 60,
+      "confirmed": 60,
+      "inputs": 60,
+      "clicks": 60,
+      "switches": 70,
+      "restarts": 1,
+      "seconds": 253
+    },
+    {
+      "received": 72,
+      "confirmed": 72,
+      "inputs": 72,
+      "clicks": 72,
+      "switches": 83,
+      "restarts": 1,
+      "seconds": 320
+    },
+    {
+      "received": 84,
+      "confirmed": 84,
+      "inputs": 84,
+      "clicks": 84,
+      "switches": 96,
+      "restarts": 2,
+      "seconds": 362
+    },
+    {
+      "received": 96,
+      "confirmed": 96,
+      "inputs": 96,
+      "clicks": 96,
+      "switches": 110,
+      "restarts": 2,
+      "seconds": 415
+    }
+  ]
+}

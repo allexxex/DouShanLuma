@@ -1,0 +1,61 @@
+{
+  "version": "0.4.11",
+  "runtimeSha256": "f79b6055b716124749c64ad1b24caee2735e3594df2d24a425d9c18cb2eea57f",
+  "workerSHA256": "ee2372ee56663824111775ff1dfaeb59044c2feda5ef8030fd562e6d83f9be90",
+  "scope": "Isolated Windows UI Automation test with two simulated senders. No real contacts.",
+  "started": "2026-12-13T13:25:33.795Z",
+  "checked": "2026-12-13T13:31:16.887Z",
+  "deadlineMs": 55000,
+  "completedBatches": 3,
+  "confirmedInCompletedBatches": 12,
+  "interruptedBatch": {
+    "round": 4,
+    "polls": 224,
+    "maxPollGapMs": 259,
+    "inbound": [
+      4022,
+      4022,
+      4022,
+      4022
+    ],
+    "events": [
+      4270,
+      4270,
+      22616,
+      36447
+    ],
+    "jobs": [
+      4270,
+      4270,
+      22616,
+      36447
+    ],
+    "sent": [
+      22616,
+      36447,
+      44875
+    ],
+    "results": [
+      22616,
+      36447,
+      44875
+    ]
+  },
+  "observedAtFailure": {
+    "mode": "ready",
+    "detail": "ready",
+    "heartbeatAgeMs": 4867,
+    "working": 1,
+    "unknown": 0,
+    "switches": 47,
+    "invocations": 15,
+    "received": 16,
+    "sent": 15,
+    "activations": 0,
+    "ignoredEditorInput": 0
+  },
+  "result": "fail",
+  "errors": [
+    "Four replies not confirmed before timeout"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "suite": "Windows local server",
+  "version": "0.4.2",
+  "client": "1.1.36.0",
+  "observedUtc": "2026-12-12T11:34:28.4054483+00:00",
+  "role": "one Windows login, bound private senders",
+  "loopbackOnly": true,
+  "port": 17631,
+  "testPage": 200,
+  "online": true,
+  "agent": "ready",
+  "boundRecipientWritable": true,
+  "followBackground": true,
+  "automaticForwarding": false,
+  "outstanding": 0,
+  "testSessionActive": false,
+  "defaultInboxSkipsHistory": true,
+  "runtimeSHA256": "73db21c32bb0aef41f2e2b680cb5c9ccf30cceb8d0bc96f0b569b9150c774625",
+  "fromVersion": "0.4.1",
+  "originalState": {
+    "verifiedDatabaseCopies": 2,
+    "storedIncoming": 5,
+    "inboundIdentityAndFlowUnchanged": true,
+    "storedOutgoing": 0,
+    "stagedJobs": 0
+  },
+  "readOnlySmoke": {
+    "tail": 5,
+    "next": 5,
+    "received": 0,
+    "waitMs": 1218,
+    "missingHeader": 403,
+    "unexpectedOrigin": 403,
+    "absentJob": 404
+  },
+  "testPageRender": {
+    "page": 200,
+    "available": true,
+    "startButtonWhenSelected": true,
+    "active": false,
+    "errors": 0,
+    "requestsToChangeState": 0,
+    "noOverflow": true
+  },
+  "notes": "Existing one permitted chat. No new test session, no message sent. Windows tray ran with --no-client-restart. No multi-sender claim."
+}

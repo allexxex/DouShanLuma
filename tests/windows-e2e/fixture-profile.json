@@ -1,0 +1,52 @@
+{
+  "process": "DslFixture",
+  "version": "1.0.0",
+  "account": {
+    "property": "id",
+    "pattern": "^account-(?<key>test)$"
+  },
+  "row": {
+    "property": "id",
+    "pattern": "^private-(?<key>[AB])$",
+    "type": "Button"
+  },
+  "pane": {
+    "property": "id",
+    "pattern": "^chat-(?<key>[AB])$"
+  },
+  "history": {
+    "property": "id",
+    "pattern": "^history$"
+  },
+  "incoming": {
+    "property": "id",
+    "pattern": "^in-(?<key>[0-9]+)$"
+  },
+  "outgoing": {
+    "property": "id",
+    "pattern": "^out-(?<key>[0-9]+)$"
+  },
+  "editor": {
+    "property": "id",
+    "pattern": "^editor$",
+    "type": "Edit"
+  },
+  "send": {
+    "property": "id",
+    "pattern": "^send$",
+    "type": "Button"
+  },
+  "unread": {
+    "property": "description",
+    "pattern": "^unread=(?<count>[0-9]+)(?:;latest=(?<latest>[0-9]+))?$"
+  },
+  "confirmed": {
+    "property": "description",
+    "pattern": "^sent$"
+  },
+  "failed": {
+    "property": "description",
+    "pattern": "^failed$"
+  },
+  "textProperty": "name"
+}

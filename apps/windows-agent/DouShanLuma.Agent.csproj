@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><AssemblyName>DouShanLuma.Agent</AssemblyName></PropertyGroup>
+  <ItemGroup><PackageReference Include="FlaUI.UIA3" Version="5.0.0"/><PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15"/></ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="DouShanLuma.Inspector"/></ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="DouShanLuma.VisibleTests"/></ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="DouShanLuma.Check"/></ItemGroup>
+</Project>

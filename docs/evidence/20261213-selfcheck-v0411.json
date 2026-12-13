@@ -1,0 +1,91 @@
+{
+  "version": "0.4.11",
+  "scope": "Windows bundled and standalone simulator checks. Each program tested at 12 viewport widths. Fresh data in both slow and normal modes.",
+  "runtimeSHA256": "f79b6055b716124749c64ad1b24caee2735e3594df2d24a425d9c18cb2eea57f",
+  "standaloneSHA256": "41d1f9781cfe573aa79902d2b7e8308486afca57dd1e2c496693aecaad961e00",
+  "workerSHA256": "ee2372ee56663824111775ff1dfaeb59044c2feda5ef8030fd562e6d83f9be90",
+  "coreSHA256": "fff776f5f9db3a3e1c0a4787a88394d38421c4643aab55c99f696a6c731cbf55",
+  "realKeyboard": false,
+  "officialContacts": false,
+  "acceptance": [
+    {
+      "bundled": false,
+      "binarySHA256": "31c5a0199d0749f095e4a14134d539df36da9cce832eddab06c6509be4e07f34",
+      "identitySHA256": "e19fe4c02e5dadd074df431500b2c31c55606ec272b0b18c278b6501df42714d",
+      "isolated": true,
+      "checked": "2026-12-13T12:39:39.700Z",
+      "widths": 12,
+      "browserDownloads": 2,
+      "externalRequests": 0,
+      "result": "pass",
+      "runs": [
+        {
+          "slow": true,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 7,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 85,
+          "durationMs": 15652
+        },
+        {
+          "slow": false,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 7,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 84,
+          "durationMs": 12392
+        }
+      ]
+    },
+    {
+      "bundled": true,
+      "binarySHA256": "795e793cb8005da9428284ab8effd73231e9ac11499058ec39181a14de7c387c",
+      "identitySHA256": "e63cb3497c0291b43299039a22d7d280d29c0a34b6c7b8c9fac599a3e1755207",
+      "isolated": true,
+      "checked": "2026-12-13T13:01:50.708Z",
+      "widths": 12,
+      "browserDownloads": 2,
+      "externalRequests": 0,
+      "result": "pass",
+      "runs": [
+        {
+          "slow": true,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 7,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 85,
+          "durationMs": 13565
+        },
+        {
+          "slow": false,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 7,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 85,
+          "durationMs": 12523
+        }
+      ]
+    }
+  ],
+  "rejectedInconsistentReports": 12
+}

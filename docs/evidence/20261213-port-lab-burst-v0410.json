@@ -1,0 +1,106 @@
+{
+  "version": "0.4.10",
+  "runtime": "5ef1007d0f0673cc3223e162384be4efa88275360135b7db37e515b55bf42cff",
+  "selfCheck": "fbe869ac4e29090f3fe5c481763a02a5464511f35a3da6f01208d08b91738efe",
+  "worker": "ac074bb04dd9815b9302e8630f56c4de15598e55e1b3fda499545ca6414ce058",
+  "core": "54d1c560aca1b32d7c74d3720d448dff7a109f9e71a1f8309e68d929622764b3",
+  "releaseSha256": "38d0898f6e37cd9457bd56776d8f831c6d9369c4c7fc23a89ae77fe8e022bbd4",
+  "launcherSha256": "a196cc50349a81bff7ed0a4fbc02a2b186859f9601c53868b2a63e3d7ae977b6",
+  "isolated": true,
+  "started": "2026-12-13T11:55:26.486Z",
+  "tests": [],
+  "blocked": [
+    {
+      "path": "lab/deliver",
+      "expected": 409
+    }
+  ],
+  "instances": 1,
+  "result": "pass",
+  "ended": "2026-12-13T12:01:04.221Z",
+  "limited": true,
+  "received": 96,
+  "confirmed": 96,
+  "clicks": 96,
+  "inputs": 96,
+  "switches": 106,
+  "restarts": 2,
+  "batches": [
+    {
+      "received": 12,
+      "confirmed": 12,
+      "inputs": 12,
+      "clicks": 12,
+      "switches": 10,
+      "restarts": 0,
+      "seconds": 20
+    },
+    {
+      "received": 24,
+      "confirmed": 24,
+      "inputs": 24,
+      "clicks": 24,
+      "switches": 24,
+      "restarts": 0,
+      "seconds": 83
+    },
+    {
+      "received": 36,
+      "confirmed": 36,
+      "inputs": 36,
+      "clicks": 36,
+      "switches": 35,
+      "restarts": 0,
+      "seconds": 110
+    },
+    {
+      "received": 48,
+      "confirmed": 48,
+      "inputs": 48,
+      "clicks": 48,
+      "switches": 52,
+      "restarts": 1,
+      "seconds": 169
+    },
+    {
+      "received": 60,
+      "confirmed": 60,
+      "inputs": 60,
+      "clicks": 60,
+      "switches": 65,
+      "restarts": 1,
+      "seconds": 209
+    },
+    {
+      "received": 72,
+      "confirmed": 72,
+      "inputs": 72,
+      "clicks": 72,
+      "switches": 77,
+      "restarts": 1,
+      "seconds": 253
+    },
+    {
+      "received": 84,
+      "confirmed": 84,
+      "inputs": 84,
+      "clicks": 84,
+      "switches": 92,
+      "restarts": 2,
+      "seconds": 297
+    },
+    {
+      "received": 96,
+      "confirmed": 96,
+      "inputs": 96,
+      "clicks": 96,
+      "switches": 106,
+      "restarts": 2,
+      "seconds": 338
+    }
+  ],
+  "scope": "Isolated loopback batch test. 8 rounds, each with 4 turns per synthetic sender, identical message bodies and real-time rate limits.",
+  "realContacts": false,
+  "reportSha256": "00f57c52f0eb28ab2158e5cb2dbb3842364a5b8df933431e7c25c30fb9b22d97",
+  "portLabSha256": "bd292db8564cb6b7244f9336eaabb33ee48d2a4989b3cbfaa60bda337607c79d"
+}

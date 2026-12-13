@@ -1,0 +1,102 @@
+{
+  "version": "0.4.7",
+  "startedUtc": "2026-12-13T05:13:41.1903474+00:00",
+  "checkedUtc": "2026-12-13T05:19:59.3458526+00:00",
+  "scope": "Exact extracted ZIP. Isolated synthetic contacts. No official account access or message sends.",
+  "visibleOnly": true,
+  "runtimeSha256": "f7423732a7a8ae99ebd2bc0169bfe2a1b74118ea5fa7a66338e9dc2fab0a1721",
+  "checks": {
+    "nodeTestsPassed": 56,
+    "current-package-runtime.json": 7,
+    "bundledFiles": 8,
+    "visibleChatGroups": 42,
+    "visibleChatRegression": "passed",
+    "msaaConfirmed": 3,
+    "capacityConfirmed": 384,
+    "webui.json": 9,
+    "console-flow.json": 10,
+    "current-packaged-desktop.json": 10,
+    "current-packaged-reentry.json": 6,
+    "delayedReplies": 12,
+    "delayedNativeReplies": 12,
+    "bundledSelfCheck": 2,
+    "current-packaged-visible-astrbot.json": 6,
+    "astrbot": false,
+    "visibleAstrbot": true
+  },
+  "reports": {
+    "current-package-runtime.json": "94ee19d28ddf9cbcd0adeeee4c64980cc7f1c38b587d8cac367284b053c11d8f",
+    "current-packaged-msaa.json": "432c7a2edb5533a95981c061940e22d09ee7b04f2cd615a224a43dce4d52d5e3",
+    "current-packaged-capacity.json": "802fda2847df3b936325ced43b49cc5a9b9e25041ec2c65c152b08e385e9fba4",
+    "webui.json": "ab7294498c1cabfcc671109e09aedd88372ca6ea4e210223e61de55fe5622f48",
+    "console-flow.json": "e8af7b0f62017de650d2d424f0a1ed8f44065df2b5045c427607eebc2db62fd9",
+    "current-packaged-desktop.json": "3c6a2a42f3f12268ef4ab4bb75857097dd7d395200e168206f7434e0f3429b99",
+    "current-packaged-reentry.json": "f66b53e42b9301a8af60fc69ec3358fdf5a2908e201f3ed122b4c465c6ecfb45",
+    "current-packaged-delayed.json": "70c86f0af27c90b001af17c93108a8d108664f91f938392117d3d42a04afec4a",
+    "current-packaged-slow-msaa.json": "3ff77749ee9b60561db629a253fca8dc85db58203891128429ec077c5bc4943b",
+    "current-packaged-switch-check.json": "836387bb82eb63a58f92a3827fe2b563c670fbac9f89144b0ca181b4a1e64271",
+    "current-packaged-visible-astrbot.json": "14ee7433b6b2b23a2230e3bc7d1ed87632dfe494be1c8e7829c80cd88b061d8a"
+  },
+  "windowsFiles": 365,
+  "components": {
+    "agent": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+    "core": "b8d6a3a6b92fdc7560aa6547f48bff5d582b14a5b4ad93415b6f57b8994f0618",
+    "node": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "latency": [
+    {
+      "nativeMsaa": false,
+      "staleFrameDelayMs": 220,
+      "rounds": 2,
+      "received": 12,
+      "confirmed": 12,
+      "inputs": 12,
+      "clicks": 12,
+      "duplicateIncoming": 0,
+      "verifiedStorage": true,
+      "maxActionWaitMs": 9723
+    },
+    {
+      "nativeMsaa": true,
+      "staleFrameDelayMs": 550,
+      "rounds": 2,
+      "received": 12,
+      "confirmed": 12,
+      "inputs": 12,
+      "clicks": 12,
+      "duplicateIncoming": 0,
+      "verifiedStorage": true,
+      "maxActionWaitMs": 27952
+    }
+  ],
+  "restart": {
+    "restarts": 5,
+    "received": 11,
+    "testReplies": 6,
+    "manualReplies": 3,
+    "ignored": 2,
+    "preflightWritable": [
+      0,
+      2,
+      3
+    ]
+  },
+  "visibleChatBot": {
+    "senders": 3,
+    "repliesPerSender": [
+      2,
+      2,
+      2
+    ],
+    "restarts": 2,
+    "modelCalls": 6,
+    "uniqueReceipts": 6,
+    "inputs": 6,
+    "clicks": 6,
+    "remaining": [
+      0,
+      0,
+      0
+    ]
+  }
+}

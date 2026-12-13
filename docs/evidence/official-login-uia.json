@@ -1,0 +1,137 @@
+{
+  "desktopAvailable": true,
+  "windows": [
+    {
+      "process": "douyinim",
+      "version": "1.1.35.0",
+      "login": true,
+      "minimized": false,
+      "foreground": false,
+      "nodeCount": 8,
+      "nodes": [
+        {
+          "depth": 0,
+          "type": "Pane",
+          "automationId": null,
+          "className": "Chrome_WidgetWin_1",
+          "framework": "Win32",
+          "name": null,
+          "hasName": true,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem",
+            "Transform",
+            "Window"
+          ]
+        },
+        {
+          "depth": 1,
+          "type": "Pane",
+          "automationId": null,
+          "className": null,
+          "framework": null,
+          "name": null,
+          "hasName": false,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem"
+          ]
+        },
+        {
+          "depth": 2,
+          "type": "Pane",
+          "automationId": null,
+          "className": null,
+          "framework": null,
+          "name": null,
+          "hasName": false,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem"
+          ]
+        },
+        {
+          "depth": 3,
+          "type": "Pane",
+          "automationId": null,
+          "className": null,
+          "framework": null,
+          "name": null,
+          "hasName": false,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem"
+          ]
+        },
+        {
+          "depth": 4,
+          "type": "Pane",
+          "automationId": null,
+          "className": null,
+          "framework": null,
+          "name": null,
+          "hasName": false,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem"
+          ]
+        },
+        {
+          "depth": 5,
+          "type": "Pane",
+          "automationId": null,
+          "className": null,
+          "framework": null,
+          "name": null,
+          "hasName": false,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem"
+          ]
+        },
+        {
+          "depth": 6,
+          "type": "Pane",
+          "automationId": null,
+          "className": null,
+          "framework": null,
+          "name": null,
+          "hasName": false,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem"
+          ]
+        },
+        {
+          "depth": 6,
+          "type": "Pane",
+          "automationId": null,
+          "className": null,
+          "framework": null,
+          "name": null,
+          "hasName": false,
+          "description": null,
+          "help": null,
+          "patterns": [
+            "LegacyIAccessible",
+            "ScrollItem"
+          ]
+        }
+      ]
+    }
+  ]
+}

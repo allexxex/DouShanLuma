@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build just the local fixture entry point, without the tests that inspect a logged-in client. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>DouShanLuma.Check</AssemblyName>
+    <RootNamespace>DouShanLuma.SwitchCheck</RootNamespace>
+    <Product>DouShanLuma 三人收发自检</Product>
+    <Description>DouShanLuma 离线模拟收发验证</Description>
+    <FixtureDir>../../tests/windows-e2e/visible-driver</FixtureDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../apps/windows-agent/DouShanLuma.Agent.csproj"
+      GlobalPropertiesToRemove="PublishSingleFile;IncludeNativeLibrariesForSelfExtract;EnableCompressionInSingleFile" />
+    <Compile Include="$(FixtureDir)/AccessibleLabel.cs" Link="AccessibleLabel.cs" />
+    <Compile Include="$(FixtureDir)/ChatHubTests.cs" Link="ChatHubTests.cs" />
+    <Compile Include="$(FixtureDir)/NativeAccessibleDesktop.cs" Link="NativeAccessibleDesktop.cs" />
+    <Compile Include="$(FixtureDir)/VisiblePipeFixture.cs" Link="VisiblePipeFixture.cs" />
+  </ItemGroup>
+  <Target Name="CheckReleaseDriver" BeforeTargets="GenerateSingleFileBundle" DependsOnTargets="PrepareForBundle" Condition="'$(ReleaseDriverSHA256)'!=''">
+    <ItemGroup>
+      <_EmbeddedDriver Include="@(FilesToBundle)" Condition="'%(FilesToBundle.Filename)%(FilesToBundle.Extension)' == 'DouShanLuma.Agent.dll'" />
+    </ItemGroup>
+    <GetFileHash Files="@(_EmbeddedDriver)" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="_DriverHash" />
+    </GetFileHash>
+    <Error Condition="'$(_DriverHash)'!='$(ReleaseDriverSHA256)'" Text="Bundled worker differs from Windows package. Got $(_DriverHash)." />
+    <Message Text="Confirmed embedded release driver $(_DriverHash)" Importance="High" />
+  </Target>
+</Project>

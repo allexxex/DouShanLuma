@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "desktop dashboard",
+    "settings saved and persisted",
+    "mobile search and viewport",
+    "cross-origin and CSRF rejection",
+    "token hidden",
+    "Core stayed online after the browser closed"
+  ],
+  "finished": "2026-11-23T16:23:07.825Z"
+}

@@ -1,0 +1,73 @@
+{
+  "scope": "Synthetic Windows contacts, authentic local AstrBot and a supervised local model. Separate test network and state. No messages sent to live accounts.",
+  "earlierExperiment": {
+    "workerSHA256": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+    "restarts": 3,
+    "inputs": 237,
+    "clicks": 237,
+    "version": "0.4.8",
+    "result": "fail",
+    "started": "2026-12-13T06:30:01.721Z",
+    "requestedSeconds": 15600,
+    "interval": 85,
+    "restartEvery": 21,
+    "completed": 63,
+    "modelCalls": 237,
+    "error": "Timed out: local AstrBot reverse WSS",
+    "finished": "2026-12-13T08:01:22.437Z"
+  },
+  "cause": "Temporary listener leaf and CA both expired after 60 minutes. With batches every 85 seconds and restart every 21 batches, the first two reconnects were within one hour. A fresh handshake at ~89 minutes required a new valid certificate. The original report captured a WSS timeout, not the individual TLS error.",
+  "change": "Keep the short exercise at one hour. For synthetic model endurance only issue both certificates for 25 hours and require more than 24 hours of remaining validity at launch. No live trust changes. No TLS verification bypass.",
+  "checks": {
+    "certificateProfiles": 2,
+    "verifiedLoopbackHandshakesPerProfile": 3,
+    "deadlineChecksLongMinutes": [
+      30,
+      59,
+      90,
+      1440
+    ],
+    "clockChange": false,
+    "checksHostSAN": true,
+    "invalidReportsRejected": 21
+  },
+  "smoke": {
+    "suite": "Three synthetic Windows chats with continuous local AstrBot and model",
+    "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+    "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+    "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+    "restarts": 5,
+    "inputs": 39,
+    "clicks": 39,
+    "switches": 57,
+    "transport": "wss, certificate chain and loopback IP SAN verified",
+    "version": "0.4.9",
+    "result": "pass",
+    "started": "2026-12-13T08:05:17.351Z",
+    "interval": 0,
+    "restartEvery": 2,
+    "completed": 10,
+    "modelCalls": 39,
+    "hiddenRounds": 2,
+    "minimizedRounds": 1,
+    "heldWhileMissing": 2,
+    "confirmedWhileMissing": 4,
+    "repliesContainingMarker": 39,
+    "wallSeconds": 121,
+    "received": 39,
+    "uniqueReceipts": 39,
+    "distinctJobs": 39,
+    "repliesPerSender": [
+      13,
+      13,
+      13
+    ],
+    "pending": 0,
+    "working": 0,
+    "unknown": 0,
+    "verifiedHistory": true,
+    "finished": "2026-12-13T08:07:18.563Z",
+    "reportSHA256": "07f8882b46ae47e9da4d03885e8ea8e3f1677d7e688926265c0d1d8459160120",
+    "runtimeSHA256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241"
+  }
+}

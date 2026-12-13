@@ -1,0 +1,193 @@
+[
+  {
+    "version": "0.4.10",
+    "workerSHA256": "ac074bb04dd9815b9302e8630f56c4de15598e55e1b3fda499545ca6414ce058",
+    "started": "2026-12-13T12:10:33.832Z",
+    "checked": "2026-12-13T13:31:02.776Z",
+    "completed": 164,
+    "confirmed": 984,
+    "result": "fail",
+    "restarts": 0,
+    "requestedRounds": 240,
+    "titleFrameDelayMs": 0,
+    "readInProgress": {
+      "wanted": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "deadlineMs": 35000,
+      "progress": [
+        {
+          "ms": 1,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "ms": 5105,
+          "counts": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "ms": 19051,
+          "counts": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "ms": 25844,
+          "counts": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "ms": 31533,
+          "counts": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "polls": 227,
+      "lastPollMs": 34925
+    },
+    "msaa": {
+      "captures": 15196,
+      "staleSkips": 2955,
+      "objects": 2423888,
+      "maxNodes": 203,
+      "maxCaptureMs": 2674
+    },
+    "errors": [
+      "Timed out: all inbound 6"
+    ]
+  },
+  {
+    "version": "0.4.12",
+    "workerSHA256": "0fb25f73ee025d7667a14a571739242b5af31e76b0c67c7959f708f0cc4bd852",
+    "started": "2026-12-13T14:10:36.721Z",
+    "checked": "2026-12-13T14:13:04.067Z",
+    "completed": 3,
+    "confirmed": 18,
+    "result": "fail",
+    "restarts": 1,
+    "requestedRounds": 4,
+    "titleFrameDelayMs": 360,
+    "readInProgress": {
+      "wanted": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "deadlineMs": 35000,
+      "progress": [
+        {
+          "ms": 1,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "ms": 5093,
+          "counts": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "ms": 18430,
+          "counts": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "ms": 23823,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "ms": 30295,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "polls": 227,
+      "lastPollMs": 34935
+    },
+    "msaa": {
+      "captures": 221,
+      "staleSkips": 70,
+      "skipsByFrame": [
+        16,
+        18,
+        18,
+        18,
+        0
+      ],
+      "objects": 25373,
+      "maxNodes": 176,
+      "maxCaptureMs": 810
+    },
+    "errors": [
+      "Timed out: all inbound 6"
+    ]
+  }
+]

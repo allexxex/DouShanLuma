@@ -1,0 +1,146 @@
+{
+  "purpose": "Six simulated private chats, the same text eight times per round. One sender repeats it three times. A different first row is held unavailable until a real selection attempt is observed.",
+  "scope": "Independent synthetic test using the released Windows binaries on a hidden WinForms window. No live messages. Not part of the six endurance totals.",
+  "historicalFailure": {
+    "version": "0.4.8",
+    "workerSHA256": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+    "started": "2026-12-13T06:10:14.786Z",
+    "checked": "2026-12-13T07:54:37.662Z",
+    "result": "fail",
+    "roundsChecked": 87,
+    "confirmedInCompletedRounds": 566,
+    "received": 574,
+    "failedRound": 88,
+    "phase": "Timed out: all HTTP receipts",
+    "deadlineSeconds": 60,
+    "lastBatchSentEvents": 7,
+    "statusAtFailure": {
+      "working": 1,
+      "pending": 0,
+      "unknown": 0
+    },
+    "interpretation": "The final batch missed its receipt deadline. Its last in-progress item has no verified outcome in this report. This was a different run with an older binary and different system load."
+  },
+  "verification": "After three restarts, repost the last eight HTTP replies each time. Require the same job, sender, source and receipt, no additional keyboard input or clicks, no pending or unknown outcomes. Each receipt deadline starts after HTTP submission.",
+  "archiveSHA256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "probe": {
+    "suite": "six-sender repeated HTTP replay probe",
+    "forcedRejections": 12,
+    "replayedAfterRestart": 24,
+    "httpTimings": [
+      {
+        "round": 1,
+        "inboundMs": 6017,
+        "receiptMs": 6343,
+        "totalReplyMs": 6380
+      },
+      {
+        "round": 2,
+        "inboundMs": 6344,
+        "receiptMs": 5909,
+        "totalReplyMs": 5942
+      },
+      {
+        "round": 3,
+        "inboundMs": 8031,
+        "receiptMs": 11169,
+        "totalReplyMs": 11195
+      },
+      {
+        "round": 4,
+        "inboundMs": 9102,
+        "receiptMs": 14504,
+        "totalReplyMs": 14539
+      },
+      {
+        "round": 5,
+        "inboundMs": 9090,
+        "receiptMs": 11923,
+        "totalReplyMs": 11950
+      },
+      {
+        "round": 6,
+        "inboundMs": 7238,
+        "receiptMs": 12439,
+        "totalReplyMs": 12464
+      },
+      {
+        "round": 7,
+        "inboundMs": 11848,
+        "receiptMs": 23878,
+        "totalReplyMs": 23912
+      },
+      {
+        "round": 8,
+        "inboundMs": 13923,
+        "receiptMs": 23158,
+        "totalReplyMs": 23195
+      },
+      {
+        "round": 9,
+        "inboundMs": 11365,
+        "receiptMs": 13851,
+        "totalReplyMs": 13884
+      },
+      {
+        "round": 10,
+        "inboundMs": 7864,
+        "receiptMs": 13934,
+        "totalReplyMs": 13967
+      },
+      {
+        "round": 11,
+        "inboundMs": 9506,
+        "receiptMs": 15309,
+        "totalReplyMs": 15345
+      },
+      {
+        "round": 12,
+        "inboundMs": 8924,
+        "receiptMs": 15845,
+        "totalReplyMs": 15877
+      }
+    ],
+    "isolated": true,
+    "syntheticWindow": true,
+    "restartEvery": 4,
+    "requestedRounds": 12,
+    "nativeMsaa": true,
+    "dualLayoutRounds": 12,
+    "historyFrames": {
+      "flat": 574,
+      "wrapped": 592
+    },
+    "simulated": "Hidden synthetic WinForms provider via Windows oleacc. Simulated foreground and keyboard.",
+    "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+    "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+    "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+    "started": "2026-12-13T07:57:31.858Z",
+    "completed": 12,
+    "received": 96,
+    "confirmed": 96,
+    "clicks": 96,
+    "keyboardBatches": 96,
+    "switches": 145,
+    "restarts": 3,
+    "refusedDuplicateSubmissions": 12,
+    "duplicateIncoming": 0,
+    "recoveries": {
+      "selectionFailed": 12
+    },
+    "errors": [],
+    "checked": "2026-12-13T08:02:23.185Z",
+    "wallSeconds": 291,
+    "version": "0.4.9",
+    "msaa": {
+      "captures": 1166,
+      "staleSkips": 0,
+      "objects": 176441,
+      "maxNodes": 206,
+      "maxCaptureMs": 751
+    },
+    "remainingDraftMarkers": 0,
+    "verifiedStorage": true,
+    "result": "pass"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "version": "0.4.9",
+  "scope": "Separate and bundled Windows self-checks using the same packaged code with three synthetic private chats. Each ran twice with fresh data.",
+  "runtimeSHA256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "standaloneSHA256": "dc197854c3cb3a2132ed8f10bfe11a488e730e301fd255d4bd915dee2ecd7d83",
+  "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+  "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+  "realKeyboard": false,
+  "officialContacts": false,
+  "acceptance": [
+    {
+      "bundled": false,
+      "binarySHA256": "be1d260ffce18726da819d3c75227d4339f0b5fc4261ef5bd67021235131acf5",
+      "identitySHA256": "ea8b19c76e3c5592f8d123c08f6295c8e7ec8f0c7392ac3121a372aaa9c95149",
+      "isolated": true,
+      "checked": "2026-12-13T07:29:37.189Z",
+      "widths": 12,
+      "browserDownloads": 2,
+      "externalRequests": 0,
+      "result": "pass",
+      "runs": [
+        {
+          "slow": true,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 9,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 90,
+          "durationMs": 15851
+        },
+        {
+          "slow": false,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 7,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 83,
+          "durationMs": 13589
+        }
+      ]
+    },
+    {
+      "bundled": true,
+      "binarySHA256": "4a83e05b4795cf50934a93f189b004ef6490b1facd21df727ab06a43843da1b2",
+      "identitySHA256": "cbe51657c299d88c0d3ac73585e77545ba617f90a49e9708a2c57b4774077183",
+      "isolated": true,
+      "checked": "2026-12-13T07:33:11.138Z",
+      "widths": 12,
+      "browserDownloads": 2,
+      "externalRequests": 0,
+      "result": "pass",
+      "runs": [
+        {
+          "slow": true,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 7,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 85,
+          "durationMs": 15349
+        },
+        {
+          "slow": false,
+          "received": 6,
+          "confirmed": 6,
+          "ignored": 2,
+          "clicks": 6,
+          "typed": 6,
+          "switches": 9,
+          "restarted": true,
+          "verifiedStorage": true,
+          "captures": 88,
+          "durationMs": 12493
+        }
+      ]
+    }
+  ],
+  "rejectedInconsistentReports": 12
+}

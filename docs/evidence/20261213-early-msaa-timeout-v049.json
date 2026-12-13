@@ -1,0 +1,65 @@
+{
+  "scope": "Early Windows candidate049a, hidden synthetic chat controls read via MSAA, no account, no actual input. Excluded from candidate049b and 0.4.10 release measurements.",
+  "result": "fail",
+  "workerSHA256": "e6cf686e7269079f6c2fb7f9e6ef399a2b2cb76d85b5bebcf5097b4604b14c2f",
+  "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+  "started": "2026-12-13T06:59:21.359Z",
+  "checked": "2026-12-13T11:37:33.466Z",
+  "completed": 222,
+  "received": 1444,
+  "confirmed": 1444,
+  "clicks": 1444,
+  "switches": 3568,
+  "running": {
+    "round": 223,
+    "mode": "test",
+    "fault": "delayedSelection"
+  },
+  "failureState": {
+    "pending": 1,
+    "working": 0,
+    "unknown": 0,
+    "heartbeatAgeMs": 3530,
+    "answers": 0
+  },
+  "errors": [
+    "Timed out: all inbound 6"
+  ],
+  "roundMs": {
+    "median": 15126,
+    "p95": 29678,
+    "p99": 42390,
+    "max": 55674
+  },
+  "msaa": {
+    "captures": 36187,
+    "objects": 5779080,
+    "maxNodes": 206,
+    "maxCaptureMs": 1450
+  },
+  "deadlineMs": 35000,
+  "staleTitleFramesPerSelection": 4,
+  "injectedTitleDelayMs": 0,
+  "observedDuringFailedRound": {
+    "matchingReceipts": 3,
+    "visibleMatchesInRetainedAudit": 4,
+    "snapshotReplyCounts": [
+      222,
+      261,
+      223,
+      222,
+      296,
+      223
+    ],
+    "additionalClicksObserved": 3,
+    "additionalSwitchesObserved": 12,
+    "selectedUid": 3,
+    "waitingUids": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "assessment": "Four distinct test jobs are present in the retained activity tail. Three receipts arrived and one job remained pending. The test did not obtain six incoming rows by the fixed 35 s deadline. The original run did not retain per-contact read times. It does not establish permanent loss or the cause of the delay. Failed-round counts are separate from completed-round figures."
+}

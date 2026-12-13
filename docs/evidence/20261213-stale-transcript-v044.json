@@ -1,0 +1,71 @@
+{
+  "scope": "Isolated Windows fixtures only. A timeout or rejected action is not counted as a completed round. Development checks and release results are separate.",
+  "olderMsaa": {
+    "version": "0.4.3",
+    "sha256": "1b75e13e87eda2db311d67c27f9a58e391f80445c41386bed4d6765ee0de4b2d",
+    "result": "fail",
+    "completed": 220,
+    "confirmed": 1432,
+    "received": 1438,
+    "running": {
+      "round": 221,
+      "mode": "onebot",
+      "fault": "slowHistory"
+    },
+    "checked": "2026-12-12T16:20:25.066Z",
+    "failure": "chat_not_writable",
+    "historyGapCount": 1
+  },
+  "olderNative": {
+    "version": "0.4.2",
+    "sha256": "03b8ce32ebfe8016ebe8e433649111e57bfc91c022af3fbe3abe841e5c70ad39",
+    "result": "fail",
+    "completed": 321,
+    "confirmed": 1284,
+    "failure": "Four replies not confirmed before timeout",
+    "nextRound": [
+      {
+        "state": "pending",
+        "count": 1
+      },
+      {
+        "state": "sent",
+        "count": 2
+      },
+      {
+        "state": "working",
+        "count": 1
+      }
+    ]
+  },
+  "development": {
+    "label": "pre-release, new visible driver with prior Core build",
+    "packaged": false,
+    "synthetic": true,
+    "msaa": true,
+    "versionReportedByCore": "0.4.3",
+    "result": "pass",
+    "rounds": 36,
+    "replies": 234,
+    "clicks": 234,
+    "inputs": 234,
+    "duplicateIncoming": 0,
+    "storage": true,
+    "delayedTranscript": 3
+  },
+  "protocolScenario": {
+    "packaged": false,
+    "synthetic": true,
+    "acceptedHeldReply": 1,
+    "finished": "2026-12-12T16:46:09.039Z",
+    "matched": [
+      "OneBot held a verified reply under the wrong body and then clicked Bob once"
+    ]
+  },
+  "regression": {
+    "suite": "tests/windows-e2e/visible-driver/VisibleReliabilityTests.cs",
+    "before": "A known previous pane cannot establish a history gap: visible_history_gap",
+    "after": "The old transcript prevents typing and clicks. The matching pane resumes once. The unchanged conflict stops deferring after eight seconds. A different real gap remains blocked.",
+    "duplicateRows": "Conflicting visible titles stop action before typing and again after text entry. Once unambiguous, only the already owned draft is used."
+  }
+}

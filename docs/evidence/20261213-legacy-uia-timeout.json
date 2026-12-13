@@ -1,0 +1,78 @@
+{
+  "suite": "WinForms UIA, rolling chat window, packaged tray and reverse OneBot",
+  "result": "fail",
+  "version": "0.4.4",
+  "isolated": true,
+  "syntheticWindow": true,
+  "packaged": true,
+  "workerSHA256": "d3474e2aad40f97f8427659fb9563f867b1be48ac2a3cedce6b37bbbe7405b4a",
+  "coreSHA256": "6a62921e94381b13502dfed7ac7a2b81f876eb5accbe2a0386628fffc7929e26",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "started": "2026-12-12T17:00:01.167Z",
+  "updated": "2026-12-13T07:54:42.214Z",
+  "wallSeconds": 53681,
+  "requestedSeconds": 68400,
+  "intervalSeconds": 70,
+  "restartEvery": 32,
+  "completed": 766,
+  "received": 3064,
+  "confirmed": 3064,
+  "clicks": 3064,
+  "trayRestarts": 23,
+  "workerRestarts": 0,
+  "coreRestarts": 0,
+  "maxWorkerMB": 160,
+  "maxCoreMB": 86,
+  "slowRounds": 450,
+  "ignoredEditorInput": 0,
+  "activations": 0,
+  "roundMs": {
+    "median": 19153,
+    "p95": 37038,
+    "p99": 46160,
+    "max": 54944
+  },
+  "errors": [
+    "Four replies not confirmed before timeout"
+  ],
+  "scope": "Historical, isolated Windows UI Automation soak. Excluded from the 0.4.9 release totals. Completed counters and latency quantiles cover only fully verified rounds. The fixture presents up to 20 messages per chat.",
+  "incomplete": {
+    "round": 767,
+    "deadlineMs": 55000,
+    "received": 4,
+    "windowSendClicks": 2,
+    "windowOutgoingRows": 2,
+    "deliveryStates": [
+      {
+        "state": "sent",
+        "reason": "",
+        "attempts": 1
+      },
+      {
+        "state": "unknown",
+        "reason": "agent_timeout",
+        "attempts": 1
+      },
+      {
+        "state": "working",
+        "reason": "",
+        "attempts": 1
+      },
+      {
+        "state": "pending",
+        "reason": "",
+        "attempts": 0
+      }
+    ],
+    "oneBotEvents": 4,
+    "oneBotRetcodes": [
+      0,
+      1502
+    ],
+    "pending": 1,
+    "working": 1,
+    "unknown": 1,
+    "heartbeatAgeMs": 2036
+  },
+  "otherFailure": "A separate 0.4.8 MSAA run also ended at 07:54 UTC. This timing does not establish causation or the ultimate delivery status of unconfirmed jobs."
+}

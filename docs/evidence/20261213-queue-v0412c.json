@@ -1,0 +1,50 @@
+{
+  "scope": "Storage queries against an in-memory SQLite database of synthetic messages. Source test only. Timings exclude window reads, network access and durable disk writes.",
+  "version": "0.4.12",
+  "result": "pass",
+  "unit": "ms",
+  "priorMessages": 200000,
+  "contacts": 24,
+  "tail": {
+    "n": 30,
+    "median": 0.027,
+    "p95": 0.039,
+    "max": 0.132
+  },
+  "byContact": {
+    "n": 30,
+    "median": 0.025,
+    "p95": 0.04,
+    "max": 0.087
+  },
+  "recent": {
+    "n": 30,
+    "median": 0.037,
+    "p95": 0.095,
+    "max": 0.113
+  },
+  "latest": {
+    "n": 30,
+    "median": 0.058,
+    "p95": 0.081,
+    "max": 0.189
+  },
+  "ingest": {
+    "n": 72,
+    "median": 0.122,
+    "p95": 0.22,
+    "max": 2.023
+  },
+  "schedule": {
+    "n": 72,
+    "median": 0.394,
+    "p95": 0.867,
+    "max": 1.786
+  },
+  "empty": {
+    "n": 30,
+    "median": 0.001,
+    "p95": 0.003,
+    "max": 0.055
+  }
+}

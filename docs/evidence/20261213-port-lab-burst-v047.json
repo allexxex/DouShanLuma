@@ -1,0 +1,103 @@
+{
+  "version": "0.4.7",
+  "runtime": "f7423732a7a8ae99ebd2bc0169bfe2a1b74118ea5fa7a66338e9dc2fab0a1721",
+  "selfCheck": "1a7f8550bc7d85e04290bc20d4fc872eed32464bb1203364bcbaf1f3924fd021",
+  "worker": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+  "core": "b8d6a3a6b92fdc7560aa6547f48bff5d582b14a5b4ad93415b6f57b8994f0618",
+  "releaseSha256": "68e7f2e3f65b504780fa51931f22215266586ed8c0b40a7f9f9d1ebf215a4b87",
+  "launcherSha256": "cbbb68552e136f1fe47c5bc8e3c2185982fdf09c06976a697771db9a703dd36d",
+  "isolated": true,
+  "started": "2026-12-13T05:49:02.503Z",
+  "blocked": [
+    {
+      "path": "lab/deliver",
+      "expected": 409
+    }
+  ],
+  "instances": 1,
+  "result": "pass",
+  "ended": "2026-12-13T05:54:32.409Z",
+  "limited": true,
+  "received": 96,
+  "confirmed": 96,
+  "clicks": 96,
+  "inputs": 96,
+  "switches": 121,
+  "restarts": 2,
+  "batches": [
+    {
+      "received": 12,
+      "confirmed": 12,
+      "inputs": 12,
+      "clicks": 12,
+      "switches": 14,
+      "restarts": 0,
+      "seconds": 34
+    },
+    {
+      "received": 24,
+      "confirmed": 24,
+      "inputs": 24,
+      "clicks": 24,
+      "switches": 30,
+      "restarts": 0,
+      "seconds": 84
+    },
+    {
+      "received": 36,
+      "confirmed": 36,
+      "inputs": 36,
+      "clicks": 36,
+      "switches": 43,
+      "restarts": 0,
+      "seconds": 119
+    },
+    {
+      "received": 48,
+      "confirmed": 48,
+      "inputs": 48,
+      "clicks": 48,
+      "switches": 60,
+      "restarts": 1,
+      "seconds": 170
+    },
+    {
+      "received": 60,
+      "confirmed": 60,
+      "inputs": 60,
+      "clicks": 60,
+      "switches": 78,
+      "restarts": 1,
+      "seconds": 208
+    },
+    {
+      "received": 72,
+      "confirmed": 72,
+      "inputs": 72,
+      "clicks": 72,
+      "switches": 91,
+      "restarts": 1,
+      "seconds": 249
+    },
+    {
+      "received": 84,
+      "confirmed": 84,
+      "inputs": 84,
+      "clicks": 84,
+      "switches": 107,
+      "restarts": 2,
+      "seconds": 296
+    },
+    {
+      "received": 96,
+      "confirmed": 96,
+      "inputs": 96,
+      "clicks": 96,
+      "switches": 121,
+      "restarts": 2,
+      "seconds": 330
+    }
+  ],
+  "scope": "Published lab ZIP, eight batches of 12, three contacts each submitting four identical messages per batch, two in-place service restarts, default per-contact rate limit left active. Previous IDs and individual HTTP receipts re-read after each batch and restart. Entry 97 rejected at session capacity. No real contact or login.",
+  "archiveSha256": "83e977b47240b6af405fa17ddc8281b2be01dd13fa66acadb6a3ce30b445876a"
+}

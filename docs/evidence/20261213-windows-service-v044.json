@@ -1,0 +1,87 @@
+{
+  "suite": "Windows local server",
+  "version": "0.4.4",
+  "client": "1.1.36.0",
+  "observedUtc": "2026-12-12T17:04:57.833Z",
+  "role": "one Windows login, one approved private chat",
+  "loopbackOnly": true,
+  "port": 17631,
+  "testPage": 200,
+  "online": false,
+  "agent": "blocked",
+  "detail": "target_row_missing",
+  "boundRecipientWritable": false,
+  "followBackground": true,
+  "automaticForwarding": false,
+  "outstanding": 0,
+  "testSessionActive": false,
+  "defaultInboxSkipsHistory": true,
+  "runtimeSHA256": "1092bd05dac9fcf14964dd48e70253be00e6c6cccdfad76d47ff984478a10c46",
+  "fromVersion": "0.4.3",
+  "originalState": {
+    "verifiedDatabaseCopies": 2,
+    "storedIncoming": 5,
+    "inboundIdentityAndFlowUnchanged": true,
+    "storedOutgoing": 0,
+    "stagedJobs": 0
+  },
+  "priorDiagnostic": "target_row_ambiguous_or_missing",
+  "passiveCheck": {
+    "sidebarProblem": "target_row_missing",
+    "active": false,
+    "minimized": false,
+    "foregroundUnchanged": true,
+    "matchedStaticTitle": false
+  },
+  "readOnlySmoke": {
+    "observedUtc": "2026-12-12T17:04:57.833Z",
+    "version": "0.4.4",
+    "port": 17631,
+    "mode": "blocked",
+    "detail": "target_row_missing",
+    "heartbeatAgeMs": 638,
+    "working": 0,
+    "pending": 0,
+    "unknown": 0,
+    "contacts": 1,
+    "writable": 0,
+    "backgroundWritable": 0,
+    "testActive": false,
+    "inbox": {
+      "initialItems": 0,
+      "newItems": 0,
+      "waitMs": 1212,
+      "missingHeader": 403,
+      "unexpectedOrigin": 403
+    },
+    "page": {
+      "status": 200,
+      "active": false,
+      "contacts": 1,
+      "selectable": 0,
+      "widths": [
+        1280,
+        680,
+        390,
+        320
+      ],
+      "errors": 0,
+      "nonGet": 0,
+      "blockedExternal": 1,
+      "loadedExternal": 0
+    },
+    "requireWritableExitCode": 2
+  },
+  "notes": "Tray restarted using --no-client-restart. No new chat test, no outgoing message, no changes to forwarding or startup settings. The API responded while a contact was absent from the visible sidebar. The isolated page test denied an additional external script request, and the packaged HTML contains only local assets. Not a live multi-sender pass.",
+  "additionalPassiveCheck": {
+    "capturedUtc": "2026-12-12T17:41:19.0517523+00:00",
+    "version": "1.1.36.0",
+    "minimized": false,
+    "selected": false,
+    "sidebar": "target_row_missing",
+    "anyExactLabel": false,
+    "anyFormattingVariant": false,
+    "foregroundUnchanged": true
+  },
+  "scopeOfLabelCheck": "Exact and formatting-only comparisons on the visible Windows accessibility tree. No matches were observed. A missing label says nothing about hidden rows, offline contacts or authorization. No navigation, typing or clicking."
+}

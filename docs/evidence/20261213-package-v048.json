@@ -1,0 +1,149 @@
+{
+  "version": "0.4.8",
+  "startedUtc": "2026-12-13T06:13:07.6601042+00:00",
+  "checkedUtc": "2026-12-13T06:23:17.3898584+00:00",
+  "scope": "Exact extracted ZIP. Isolated synthetic contacts. No official account access or message sends.",
+  "visibleOnly": true,
+  "runtimeSha256": "f832897dad23f57ac81fdbbecc618d8b14877bcd215085ff42abd838fcdcb847",
+  "checks": {
+    "nodeTestsPassed": 62,
+    "current-package-runtime.json": 7,
+    "bundledFiles": 8,
+    "visibleChatGroups": 45,
+    "visibleChatRegression": "passed",
+    "msaaConfirmed": 3,
+    "capacityConfirmed": 384,
+    "webui.json": 9,
+    "console-flow.json": 10,
+    "current-packaged-desktop.json": 10,
+    "current-packaged-reentry.json": 6,
+    "delayedReplies": 12,
+    "delayedNativeReplies": 12,
+    "bundledSelfCheck": 2,
+    "current-packaged-visible-astrbot.json": 6,
+    "current-packaged-bot-recovery.json": 7,
+    "botRecoveryReplies": 15,
+    "astrbot": false,
+    "visibleAstrbot": true
+  },
+  "reports": {
+    "current-package-runtime.json": "1abe27bc59358d52ebbaa48b93ab6f421173d7cad19fa3ced18e72962839d1e3",
+    "current-packaged-msaa.json": "97dabbcdeb9892ddbe1faa117642cccf6cb8e799af4845d8622da889b2ae4820",
+    "current-packaged-capacity.json": "44971f704b7354aba4e83804b64bd65f231988c86f5482d16161e91aaddf679a",
+    "webui.json": "5a0295589c4787e63a3737dbaeb771e3ce11adb24c40cfd2e6d6146b7ce16248",
+    "console-flow.json": "7512f24d2c5a3a15e858f28794f3e718f1881b6c2b77848194ab8d9231f06b46",
+    "current-packaged-desktop.json": "a8896b8ae7bf424cf8c1d555a8acf6defa0a3df32185ff9b58fae01f299ce9a3",
+    "current-packaged-reentry.json": "7bee8533de8521485051046b119a7d522cd3158aac120b30c6bc2c991f238840",
+    "current-packaged-delayed.json": "b43d71864d3b9118e7b78ae525f6d8aa4646980fa3dc3595897c8f760b1ed2ca",
+    "current-packaged-slow-msaa.json": "1e024aae09e6a71787180b08cfc20e92c099c47fbeb39f2ce1739d9ba090705c",
+    "current-packaged-switch-check.json": "d537383f7edcc6e2e7a6ac03fe3f12f2a9f108995a40f9a0132eb38f7ad044d6",
+    "current-packaged-visible-astrbot.json": "0f29ef10c751fc7120f2f13e2fd430231c9bf90494881d8b9456d3b9770c9d77",
+    "current-packaged-bot-recovery.json": "2154e6f3f7708fc23f138aa14a711b70d04a4bfddf70ef55c29ea08a22112eec"
+  },
+  "windowsFiles": 374,
+  "components": {
+    "workerSHA256": "47b953b1389f38ed9e49fe6341c036822cf554dee4bfbebd31ec5b6b6af84d7b",
+    "coreSHA256": "d8fcdd3146d1cb0a87ca9f1d75a8ce05eb3546a299ddc7562a2cc5bdcceafead",
+    "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "latency": [
+    {
+      "staleFrameDelayMs": 220,
+      "nativeMsaa": false,
+      "completed": 2,
+      "received": 12,
+      "confirmed": 12,
+      "switches": 24,
+      "maxActionWaitMs": 9768,
+      "wallSeconds": 37,
+      "verifiedStorage": true,
+      "errors": [],
+      "result": "pass"
+    },
+    {
+      "staleFrameDelayMs": 550,
+      "nativeMsaa": true,
+      "completed": 2,
+      "received": 12,
+      "confirmed": 12,
+      "switches": 22,
+      "maxActionWaitMs": 28707,
+      "wallSeconds": 104,
+      "verifiedStorage": true,
+      "errors": [],
+      "result": "pass"
+    }
+  ],
+  "restart": {
+    "restarts": 5,
+    "clicks": 9,
+    "inputs": 9,
+    "switches": 10,
+    "received": 11,
+    "ignored": 2,
+    "testReplies": 6,
+    "manualReplies": 3,
+    "pending": 0,
+    "preflights": [
+      {
+        "mode": "blocked",
+        "writable": 0,
+        "exit": 2
+      },
+      {
+        "mode": "partial",
+        "writable": 2,
+        "exit": 0
+      },
+      {
+        "mode": "ready",
+        "writable": 3,
+        "exit": 0
+      }
+    ]
+  },
+  "visibleChatBot": {
+    "senders": 3,
+    "restarts": 2,
+    "received": 6,
+    "inputs": 6,
+    "clicks": 6,
+    "switches": 9,
+    "uniqueReceipts": 6,
+    "modelCalls": 6,
+    "repliesPerSender": [
+      2,
+      2,
+      2
+    ],
+    "completionTokens": 42,
+    "pending": 0,
+    "working": 0,
+    "unknown": 0
+  },
+  "botRecovery": {
+    "senders": 3,
+    "restarts": 2,
+    "received": 15,
+    "inputs": 15,
+    "clicks": 15,
+    "switches": 21,
+    "uniqueReceipts": 15,
+    "modelCalls": 15,
+    "repliesPerSender": [
+      5,
+      5,
+      5
+    ],
+    "completionTokens": 43,
+    "pending": 0,
+    "working": 0,
+    "unknown": 0,
+    "distinctOutputs": 15,
+    "waitAfterRestartMs": 178434,
+    "resumedAfterMs": 185414,
+    "recoveryPageWidths": 4,
+    "countdownUpdated": true
+  },
+  "invalidBotReportsRejected": 15
+}

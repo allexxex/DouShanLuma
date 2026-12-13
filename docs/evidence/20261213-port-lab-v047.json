@@ -1,0 +1,261 @@
+{
+  "result": "verified",
+  "version": "0.4.7",
+  "runtimeSha256": "f7423732a7a8ae99ebd2bc0169bfe2a1b74118ea5fa7a66338e9dc2fab0a1721",
+  "selfCheckSha256": "1a7f8550bc7d85e04290bc20d4fc872eed32464bb1203364bcbaf1f3924fd021",
+  "portLabSha256": "83e977b47240b6af405fa17ddc8281b2be01dd13fa66acadb6a3ce30b445876a",
+  "reportSha256": "fe9dc2315f52d2ea16206c2ddd2ef21cce21100c2320012a7d812d46b4b4ff88",
+  "received": 14,
+  "confirmed": 12,
+  "ignored": 2,
+  "restarts": 2,
+  "widths": 16,
+  "realContacts": false,
+  "scope": "Windows test port launched from a fresh ZIP extraction. Hidden synthetic WinForms contacts only. Browser and program clients used the packaged Core over loopback HTTP.",
+  "validation": {
+    "version": "0.4.7",
+    "runtime": "f7423732a7a8ae99ebd2bc0169bfe2a1b74118ea5fa7a66338e9dc2fab0a1721",
+    "selfCheck": "1a7f8550bc7d85e04290bc20d4fc872eed32464bb1203364bcbaf1f3924fd021",
+    "worker": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+    "core": "b8d6a3a6b92fdc7560aa6547f48bff5d582b14a5b4ad93415b6f57b8994f0618",
+    "releaseSha256": "68e7f2e3f65b504780fa51931f22215266586ed8c0b40a7f9f9d1ebf215a4b87",
+    "launcherSha256": "cbbb68552e136f1fe47c5bc8e3c2185982fdf09c06976a697771db9a703dd36d",
+    "isolated": true,
+    "started": "2026-12-13T05:45:50.462Z",
+    "tests": [
+      "separate ports and instance IDs, shutdown interrupts an idle long poll",
+      "local header, origin, controls and three synthetic recipients only",
+      "three simultaneous same-body inputs and correct recipients across restart",
+      "a hidden sender does not block the other two and is recovered once",
+      "bundled example skips old messages, replies to one new source and checks its receipt",
+      "manual reply to a selected source and literal rendering",
+      "long poll, wrong recipient blocked, repeated request and HTTP reply stay idempotent across restart",
+      "real test API routes in isolation, wrong-sender and repeated codes ignored",
+      "offline page, responsive layouts, redacted export and graceful exit"
+    ],
+    "screens": [
+      "ready",
+      "three",
+      "mobile",
+      "hidden",
+      "example",
+      "receipts"
+    ],
+    "blocked": [
+      {
+        "path": "api/inbox",
+        "expected": 403
+      },
+      {
+        "path": "api/health",
+        "expected": 403
+      },
+      {
+        "path": "api/settings",
+        "expected": 404
+      },
+      {
+        "path": "api/chats",
+        "expected": 404
+      },
+      {
+        "path": "api/test",
+        "expected": 403
+      },
+      {
+        "path": "lab/close",
+        "expected": 409
+      },
+      {
+        "path": "lab/deliver",
+        "expected": 400
+      },
+      {
+        "path": "lab/deliver",
+        "expected": 400
+      },
+      {
+        "path": "lab/deliver",
+        "expected": 400
+      },
+      {
+        "path": "lab/restart",
+        "expected": 409
+      },
+      {
+        "path": "lab/deliver",
+        "expected": 409
+      },
+      {
+        "path": "api/messages/18/reply",
+        "expected": 403
+      },
+      {
+        "path": "api/messages/18/reply",
+        "expected": 409
+      }
+    ],
+    "instances": 2,
+    "widths": [
+      1480,
+      1280,
+      1080,
+      1024,
+      940,
+      850,
+      831,
+      830,
+      768,
+      681,
+      680,
+      520,
+      414,
+      390,
+      360,
+      320
+    ],
+    "result": "pass",
+    "ended": "2026-12-13T05:46:39.503Z",
+    "external": 0,
+    "errors": [],
+    "restarts": 2,
+    "clicks": 12,
+    "inputs": 12,
+    "switches": 19,
+    "received": 14,
+    "confirmed": 12,
+    "ignored": 2,
+    "checked": true,
+    "receipts": [
+      {
+        "uid": 2,
+        "sourceId": 1,
+        "jobId": 1,
+        "outgoingId": 3,
+        "state": "sent",
+        "openAtArrival": 2
+      },
+      {
+        "uid": 1,
+        "sourceId": 2,
+        "jobId": 2,
+        "outgoingId": 5,
+        "state": "sent",
+        "openAtArrival": 2
+      },
+      {
+        "uid": 3,
+        "sourceId": 4,
+        "jobId": 3,
+        "outgoingId": 7,
+        "state": "sent",
+        "openAtArrival": 2
+      },
+      {
+        "uid": 2,
+        "sourceId": 8,
+        "jobId": 4,
+        "outgoingId": 10,
+        "state": "sent",
+        "openAtArrival": 2
+      },
+      {
+        "uid": 3,
+        "sourceId": 9,
+        "jobId": 5,
+        "outgoingId": 11,
+        "state": "sent",
+        "openAtArrival": 2
+      },
+      {
+        "uid": 1,
+        "sourceId": 12,
+        "jobId": 6,
+        "outgoingId": 13,
+        "state": "sent",
+        "openAtArrival": 2
+      },
+      {
+        "uid": 3,
+        "sourceId": 14,
+        "jobId": 7,
+        "outgoingId": 15,
+        "state": "sent",
+        "openAtArrival": 1
+      },
+      {
+        "uid": 1,
+        "sourceId": 16,
+        "jobId": 8,
+        "outgoingId": 17,
+        "state": "sent",
+        "openAtArrival": 3
+      },
+      {
+        "uid": 2,
+        "sourceId": 18,
+        "jobId": 9,
+        "outgoingId": 19,
+        "state": "sent",
+        "openAtArrival": 1
+      },
+      {
+        "uid": 1,
+        "sourceId": 20,
+        "jobId": 10,
+        "outgoingId": 24,
+        "state": "sent",
+        "openAtArrival": 1
+      },
+      {
+        "uid": 1,
+        "sourceId": 21,
+        "jobId": null,
+        "outgoingId": null,
+        "state": null,
+        "openAtArrival": 1
+      },
+      {
+        "uid": 2,
+        "sourceId": 22,
+        "jobId": null,
+        "outgoingId": null,
+        "state": null,
+        "openAtArrival": 1
+      },
+      {
+        "uid": 2,
+        "sourceId": 23,
+        "jobId": 11,
+        "outgoingId": 26,
+        "state": "sent",
+        "openAtArrival": 1
+      },
+      {
+        "uid": 3,
+        "sourceId": 25,
+        "jobId": 12,
+        "outgoingId": 28,
+        "state": "sent",
+        "openAtArrival": 1
+      }
+    ]
+  },
+  "negativeControls": [
+    "wrong runtime",
+    "unmatched client",
+    "unmatched worker",
+    "input duplicated",
+    "click duplicated",
+    "real network",
+    "missing restart",
+    "wrong recipient",
+    "missing switch",
+    "conflict not tested",
+    "reused source",
+    "reused task",
+    "reused output",
+    "unexpected payload"
+  ],
+  "documentedPowerShell": "Invoked the documented UTF-8 request on a new isolated port. One Alice input and one verified reply, no other messages."
+}

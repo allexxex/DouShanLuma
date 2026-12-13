@@ -1,0 +1,23 @@
+{
+  "suite": "windows_fixture",
+  "runId": "9f520e47b30a",
+  "passed": [
+    "authenticated reverse WebSocket and live UIA desktop",
+    "background inactive B, bursts and interleaved A/B, distinct recipients, no self-loop",
+    "first unread range retained an extra incoming during the selection action",
+    "newest-first UIA history reported inbound messages in chronological order",
+    "minimized desktop fixture restored and receipt confirmed",
+    "full fixture/Agent/Core restart preserved identities and reconciled the same delayed receipt",
+    "background A/B after full restart kept contact IDs and routed repeated text as new messages",
+    "WebSocket reconnect and explicit client error persisted",
+    "client exit/restart and successful delivery with preserved transcript",
+    "temporarily disabled editor retried automatically with one confirmed send",
+    "captured a no-badge message injected after the last read and immediately before switching away",
+    "manual reply crossed the real Agent once with auto off, rejected a wrong recipient and deduplicated concurrent submissions",
+    "receipt-shaped body text and duplicate receipt controls did not confirm delivery",
+    "read-only UIA comparison preserves hierarchy and redacts fixture labels and text",
+    "read-only MSAA preserves hierarchy and redacts fixture labels, text and URLs"
+  ],
+  "newestFirstHistory": true,
+  "finished": "2026-12-12T08:51:46.430Z"
+}

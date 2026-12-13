@@ -1,0 +1,54 @@
+{
+  "version": "0.4.6",
+  "result": "verified",
+  "runtimeSha256": "0ae56042441ec925d1bf3d90533773d2d180efa216ef0052b06939e14be9a5f1",
+  "selfCheckSha256": "b976ac32041b7d7474d3341d18ff6278f93a125f8aa10a119f8072c76c74cf55",
+  "reportSha256": "d00d6e5ab66366dc3c3ca212daa342cd7881caa00ae1557867af3db07583ddfe",
+  "runs": 2,
+  "confirmed": 12,
+  "ignored": 4,
+  "realContacts": false,
+  "driverSHA256": "ab99ea9918601e3a08b5d6ca15dd7ef4faf6ffd42a8d4f069247f1e67c156a64",
+  "checked": "2026-12-13T04:55:23.424Z",
+  "scope": "Win-x64 self-check using a temporary database and three simulated senders. No live contact, account, keyboard or sending test.",
+  "browser": "Edge, static responses compared byte for byte to the release and replayed in the browser. API requests live on loopback. Off-origin requests blocked.",
+  "widths": 12,
+  "browserDownloads": 2,
+  "verifiedStaticResponses": 3,
+  "externalRequests": 0,
+  "checks": [
+    "A second instance selected another loopback port",
+    "No writes on load, no freeform sender, message, external origin or production API",
+    "Delayed pane, restart, missing contact, duplicates, six verified receipts, browser refresh and export",
+    "Second run with no injected latency and new empty data",
+    "Clean exit, 12 viewport widths, no external requests or page errors"
+  ],
+  "details": [
+    {
+      "slow": true,
+      "wallMs": 15317,
+      "switches": 8,
+      "captures": 133,
+      "received": 6,
+      "confirmed": 6,
+      "ignored": 2,
+      "clicks": 6,
+      "typed": 6,
+      "restarted": true,
+      "verifiedStorage": true
+    },
+    {
+      "slow": false,
+      "wallMs": 15519,
+      "switches": 9,
+      "captures": 131,
+      "received": 6,
+      "confirmed": 6,
+      "ignored": 2,
+      "clicks": 6,
+      "typed": 6,
+      "restarted": true,
+      "verifiedStorage": true
+    }
+  ]
+}

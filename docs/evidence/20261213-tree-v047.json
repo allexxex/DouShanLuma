@@ -1,0 +1,15 @@
+{
+  "version": "0.4.7",
+  "agentSha256": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+  "isolated": true,
+  "unauthorizedFlagsRefused": 2,
+  "checkedUtc": "2026-12-13T05:53:21.8667338+00:00",
+  "groups": 45,
+  "cases": [
+    "PASS passive resume validates repeated text, durable IDs, pending events and a changed window",
+    "PASS empty sidebar and incomplete views preserve three same-text arrivals and recover routing",
+    "PASS tree disappears before typing, after typing and after click across two durable restarts"
+  ],
+  "scope": "Published desktop assembly inside a disposable test process. No real login, clipboard, desktop input or delivery. Five cases of missing or invalid frames and a real SQLite ledger reopened twice. Each of three synthetic senders received one matching reply.",
+  "note": "This reproduces error states and recovery. It does not establish the cause or the duration of a transient real-client sidebar failure."
+}

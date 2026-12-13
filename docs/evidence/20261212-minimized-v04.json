@@ -1,0 +1,30 @@
+[
+  {
+    "state": "observed",
+    "version": "1.1.36.0",
+    "minimized": true,
+    "active": true,
+    "sidebar": false,
+    "history": true,
+    "preview": false,
+    "headerProblem": null,
+    "sidebarProblem": "target_row_ambiguous_or_missing",
+    "historyProblem": null,
+    "foregroundUnchanged": true,
+    "capturedUtc": "2026-12-12T18:00:17.0952421+08:00"
+  },
+  {
+    "state": "observed",
+    "version": "1.1.36.0",
+    "minimized": true,
+    "active": true,
+    "sidebar": false,
+    "history": true,
+    "preview": false,
+    "headerProblem": null,
+    "sidebarProblem": "target_row_ambiguous_or_missing",
+    "historyProblem": null,
+    "foregroundUnchanged": true,
+    "capturedUtc": "2026-12-12T18:00:17.4995243+08:00"
+  }
+]

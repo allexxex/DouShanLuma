@@ -1,0 +1,27 @@
+{
+  "result": {
+    "result": "verified",
+    "version": "0.4.12",
+    "runtimeSha256": "a401b04a2585aec1435732c70c697239350e3b13de8f6f2c69f67b5491612665",
+    "reportSha256": "030a81458e5482956e60e4b56957e7508cbbbdf1b12a6d1a713c1e63660e3bb3",
+    "completed": 18,
+    "wallSeconds": 245,
+    "restarts": 5,
+    "modelCalls": 69,
+    "repliesPerSender": [
+      23,
+      23,
+      23
+    ],
+    "repliesContainingMarker": 69,
+    "hiddenRounds": 3,
+    "minimizedRounds": 3,
+    "realContacts": false,
+    "normalExits": 6,
+    "maxExitMs": 30,
+    "exitChecks": 6,
+    "exitReceiptReads": 288,
+    "unwrittenTurns": 0
+  },
+  "negative": 26
+}

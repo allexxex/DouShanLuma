@@ -1,0 +1,41 @@
+{
+  "suite": "Windows visible private chats, real local AstrBot, hidden MSAA and persisted receipts",
+  "isolated": true,
+  "packaged": true,
+  "workerSHA256": "2cdb6d934425a98e766aaf39b7b8920c03ce8709df31a1d63b17d9d800688e3b",
+  "syntheticWindow": true,
+  "editor": "Isolated WinForms HWND, native oleacc capture and simulated keyboard",
+  "passed": [
+    "Authenticated real AstrBot on loopback WSS with three isolated visible chats",
+    "Three simultaneous messages produced one visible model reply each",
+    "Cold restart preserved receipts and let two visible senders continue before the missing row",
+    "Restored the last sender and answered its waiting message once",
+    "Second reconnect produced no extra input, click, inbound or queued task",
+    "Matched six unique receipts and per-contact conversation traces against the real model outputs"
+  ],
+  "coreSHA256": "68fabed0f423d1d1d9ac949b18defbf50f057af4d69e249948361ef3bc8a50d2",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "senders": 3,
+  "restarts": 2,
+  "inputs": 6,
+  "clicks": 6,
+  "switches": 17,
+  "nativeCaptures": 193,
+  "flat": 90,
+  "wrapped": 94,
+  "transport": "wss, certificate chain and loopback IP SAN verified",
+  "version": "0.4.5",
+  "received": 6,
+  "uniqueReceipts": 6,
+  "modelCalls": 6,
+  "completionTokens": 44,
+  "pending": 0,
+  "working": 0,
+  "unknown": 0,
+  "repliesPerSender": [
+    2,
+    2,
+    2
+  ],
+  "finished": "2026-12-12T23:53:19.696Z"
+}

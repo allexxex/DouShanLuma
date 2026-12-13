@@ -1,0 +1,135 @@
+name: Windows preview
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*-preview.*'
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 45
+    outputs:
+      artifact: ${{ steps.info.outputs.artifact }}
+      version: ${{ steps.info.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+          architecture: x64
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.404'
+
+      - name: Check version and pin build tools
+        id: info
+        run: |
+          $pkg = Get-Content package.json -Raw | ConvertFrom-Json
+          $version = $pkg.version
+          $props = [xml](Get-Content Directory.Build.props -Raw)
+          if ($version -notmatch '^\d+\.\d+\.\d+$' -or $version -ne $props.Project.PropertyGroup.Version) {
+            throw 'Project versions disagree'
+          }
+          if ($env:GITHUB_EVENT_NAME -eq 'push' -and $env:GITHUB_REF_NAME -cnotmatch ('^v' + [regex]::Escape($version) + '-preview\.[0-9]+$')) {
+            throw 'Expected a preview tag matching package.json'
+          }
+          "version=$version" >> $env:GITHUB_OUTPUT
+          "artifact=windows-v$version-$env:GITHUB_RUN_ATTEMPT" >> $env:GITHUB_OUTPUT
+          if (!(Test-Path -LiteralPath global.json)) {
+            '{"sdk":{"version":"10.0.404","rollForward":"disable"}}' | Set-Content global.json -Encoding utf8
+          }
+          if ((dotnet --version) -ne '10.0.404') { throw 'Unexpected SDK version' }
+          if ($pkg.packageManager -cnotmatch '^pnpm@\d+\.\d+\.\d+$') { throw 'Pin pnpm in package.json' }
+          $bin = Join-Path $env:RUNNER_TEMP 'pnpm-bin'
+          npm install --global --prefix $bin $pkg.packageManager
+          if ($LASTEXITCODE) { throw 'pnpm setup failed' }
+          $bin >> $env:GITHUB_PATH
+
+      - name: Build and test the service
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          pnpm install --frozen-lockfile
+          pnpm build
+          pnpm test
+
+      - name: Test isolated Windows conversations and withdrawal bursts
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          $dir = 'tests/windows-e2e/visible-driver'
+          dotnet build "$dir/DouShanLuma.VisibleTests.csproj" -c Release --nologo
+          $suite = "$dir/bin/Release/net10.0-windows/DouShanLuma.VisibleTests.dll"
+          dotnet $suite
+          dotnet $suite --withdrawal-burst
+
+      - name: Package runtime, self-check, source and handoff
+        run: |
+          & ./scripts/Build-Windows.ps1 -Candidate github
+          & ./scripts/Build-SwitchCheck.ps1 -Candidate github
+          & ./scripts/Pack-ReleaseAssets.ps1 -Candidate github
+          $v = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          $dir = "artifacts/release-v$v"
+          & ./scripts/Verify-ReleaseAssets.ps1 -Directory $dir
+          $manifest = Get-Content -LiteralPath "$dir/manifest.json" -Raw | ConvertFrom-Json
+          if ($manifest.version -ne $v -or $manifest.channel -ne 'preview' -or
+              $manifest.unattendedValidated -ne $false -or $manifest.productionDataIncluded -ne $false) {
+            throw 'Invalid preview manifest'
+          }
+          $names = @("DouShanLuma-win-x64-v$v-preview.zip", "DouShanLuma-source-v$v.zip",
+                     "DouShanLuma-handoff-v$v.zip", "DouShanLuma-SelfCheck-win-x64-v$v.zip",
+                     'manifest.json', 'README.md', 'SHA256SUMS.txt')
+          if (Compare-Object $names @(Get-ChildItem -LiteralPath $dir -Force -Name)) {
+            throw 'Unexpected release contents'
+          }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.info.outputs.artifact }}
+          if-no-files-found: error
+          compression-level: 0
+          path: |
+            artifacts/release-v${{ steps.info.outputs.version }}/*.zip
+            artifacts/release-v${{ steps.info.outputs.version }}/SHA256SUMS.txt
+            artifacts/release-v${{ steps.info.outputs.version }}/README.md
+            artifacts/release-v${{ steps.info.outputs.version }}/manifest.json
+
+  prerelease:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: build
+    permissions:
+      contents: write
+    runs-on: windows-2025
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.build.outputs.artifact }}
+          path: preview
+      - name: Verify artifacts and create a GitHub prerelease
+        working-directory: preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          if ($tag -cnotmatch ('^v' + [regex]::Escape($env:VERSION) + '-preview\.[0-9]+$')) { throw 'Invalid tag' }
+          $assets = @(Get-ChildItem -File -Filter '*.zip' -Name) + @('README.md', 'manifest.json')
+          $sums = @(foreach ($name in $assets) {
+            (Get-FileHash -LiteralPath $name -Algorithm SHA256).Hash.ToLowerInvariant() + '  ' + $name
+          })
+          if ($assets.Count -ne 6 -or (Compare-Object $sums @(Get-Content -LiteralPath SHA256SUMS.txt))) {
+            throw 'Release checksum mismatch'
+          }
+          $assets += 'SHA256SUMS.txt'
+          gh release create $tag @assets --repo $env:GITHUB_REPOSITORY --verify-tag --prerelease --latest=false --notes-file README.md --title "DouShanLuma $tag"
+          if ($LASTEXITCODE) { throw 'GitHub prerelease creation failed' }

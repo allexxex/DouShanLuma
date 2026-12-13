@@ -1,0 +1,50 @@
+{
+  "suite": "six-sender delayed history probe",
+  "simulated": "Hidden synthetic WinForms provider via Windows oleacc. Simulated foreground and keyboard.",
+  "real": "Core, OneBot WS, HTTP, pipe, MTA worker, routing, SQLite, UI checks",
+  "version": "0.4.7",
+  "started": "2026-12-13T05:14:03.115Z",
+  "checked": "2026-12-13T05:25:05.327Z",
+  "wallSeconds": 662,
+  "workerSHA256": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+  "coreSHA256": "b8d6a3a6b92fdc7560aa6547f48bff5d582b14a5b4ad93415b6f57b8994f0618",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "packaged": true,
+  "nativeMsaa": true,
+  "isolated": true,
+  "staleFrameDelayMs": 550,
+  "restartEvery": 6,
+  "restarts": 1,
+  "completed": 12,
+  "dualLayoutRounds": 12,
+  "historyFrames": {
+    "flat": 977,
+    "wrapped": 988
+  },
+  "msaa": {
+    "captures": 1965,
+    "objects": 292508,
+    "maxNodes": 203,
+    "maxCaptureMs": 638
+  },
+  "received": 72,
+  "confirmed": 72,
+  "onebot": 72,
+  "duplicateIncoming": 0,
+  "clicks": 72,
+  "keyboardBatches": 72,
+  "switches": 136,
+  "roundMs": {
+    "median": 53536,
+    "p95": 66169,
+    "p99": 66169,
+    "max": 66169
+  },
+  "maxActionWaitMs": 40058,
+  "remainingDraftMarkers": 0,
+  "verifiedStorage": true,
+  "errors": [],
+  "result": "pass",
+  "maxActionWaitDefinition": "Milliseconds after submitting the final OneBot action for the batch until all its confirmations. Batch limit 45000 ms. Not end-to-end latency.",
+  "reportSha256": "94b80ea86c20cd24442da847914ce2a00c636f9aef3c85e078ae6a33910d7b87"
+}

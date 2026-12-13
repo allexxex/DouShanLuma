@@ -1,0 +1,99 @@
+{
+  "scenario": "in-memory queue scale, 100000 prior exchanges, milliseconds",
+  "before": {
+    "result": "pass",
+    "unit": "ms",
+    "priorMessages": 200000,
+    "contacts": 24,
+    "tail": {
+      "n": 30,
+      "median": 2.417,
+      "p95": 2.624,
+      "max": 2.638
+    },
+    "byContact": {
+      "n": 30,
+      "median": 2.401,
+      "p95": 2.534,
+      "max": 2.556
+    },
+    "recent": {
+      "n": 30,
+      "median": 1.872,
+      "p95": 2.916,
+      "max": 3.294
+    },
+    "latest": {
+      "n": 30,
+      "median": 31.956,
+      "p95": 33.147,
+      "max": 34.27
+    },
+    "ingest": {
+      "n": 72,
+      "median": 0.112,
+      "p95": 0.212,
+      "max": 1.993
+    },
+    "schedule": {
+      "n": 72,
+      "median": 47.18,
+      "p95": 81.065,
+      "max": 86.557
+    },
+    "empty": {
+      "n": 30,
+      "median": 0.026,
+      "p95": 0.062,
+      "max": 0.109
+    }
+  },
+  "after": {
+    "result": "pass",
+    "unit": "ms",
+    "priorMessages": 200000,
+    "contacts": 24,
+    "tail": {
+      "n": 30,
+      "median": 0.026,
+      "p95": 0.04,
+      "max": 0.131
+    },
+    "byContact": {
+      "n": 30,
+      "median": 0.024,
+      "p95": 0.03,
+      "max": 0.038
+    },
+    "recent": {
+      "n": 30,
+      "median": 0.033,
+      "p95": 0.037,
+      "max": 0.085
+    },
+    "latest": {
+      "n": 30,
+      "median": 0.054,
+      "p95": 0.081,
+      "max": 0.133
+    },
+    "ingest": {
+      "n": 72,
+      "median": 0.102,
+      "p95": 0.181,
+      "max": 1.7
+    },
+    "schedule": {
+      "n": 72,
+      "median": 0.407,
+      "p95": 0.801,
+      "max": 1.347
+    },
+    "empty": {
+      "n": 30,
+      "median": 0.027,
+      "p95": 0.067,
+      "max": 0.089
+    }
+  }
+}

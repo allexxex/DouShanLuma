@@ -1,0 +1,136 @@
+{
+  "scope": "Three rotated reply orders using generated chats, a local WebSocket, real-time per-sender protection, simulated typing and clicks and the packaged tray supervisor. The first result was written on the original connection. Two pending actions survived the first exit and no reply to their old socket was claimed. Six new messages each received one reply. The final restart added no clicks.",
+  "version": "0.4.11",
+  "runtimeSHA256": "f79b6055b716124749c64ad1b24caee2735e3594df2d24a425d9c18cb2eea57f",
+  "workerSHA256": "ee2372ee56663824111775ff1dfaeb59044c2feda5ef8030fd562e6d83f9be90",
+  "coreSHA256": "fff776f5f9db3a3e1c0a4787a88394d38421c4643aab55c99f696a6c731cbf55",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "isolated": true,
+  "realContacts": false,
+  "realKeyboard": false,
+  "runs": [
+    {
+      "lead": 1,
+      "hidden": 2,
+      "restarts": 2,
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 1826,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 82,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 19,
+          "starts": 1
+        }
+      ],
+      "inputs": 9,
+      "clicks": 9,
+      "switches": 10,
+      "deferredAtExit": 2,
+      "reservedJobsRestored": 2,
+      "remainingMs": 173978,
+      "queued": 4,
+      "otherReplies": 2,
+      "samples": 172,
+      "received": 9,
+      "confirmed": 9,
+      "attempts": 9,
+      "responses": 7,
+      "postRestartClicks": 0,
+      "remainingTurns": 0,
+      "finished": "2026-12-13T12:49:23.880Z"
+    },
+    {
+      "lead": 2,
+      "hidden": 3,
+      "restarts": 2,
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 1827,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 55,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 20,
+          "starts": 1
+        }
+      ],
+      "inputs": 9,
+      "clicks": 9,
+      "switches": 9,
+      "deferredAtExit": 2,
+      "reservedJobsRestored": 2,
+      "remainingMs": 174486,
+      "queued": 4,
+      "otherReplies": 2,
+      "samples": 172,
+      "received": 9,
+      "confirmed": 9,
+      "attempts": 9,
+      "responses": 7,
+      "postRestartClicks": 0,
+      "remainingTurns": 0,
+      "finished": "2026-12-13T12:52:53.892Z"
+    },
+    {
+      "lead": 3,
+      "hidden": 1,
+      "restarts": 2,
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 1827,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 30,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 21,
+          "starts": 1
+        }
+      ],
+      "inputs": 9,
+      "clicks": 9,
+      "switches": 9,
+      "deferredAtExit": 2,
+      "reservedJobsRestored": 2,
+      "remainingMs": 174401,
+      "queued": 4,
+      "otherReplies": 2,
+      "samples": 172,
+      "received": 9,
+      "confirmed": 9,
+      "attempts": 9,
+      "responses": 7,
+      "postRestartClicks": 0,
+      "remainingTurns": 0,
+      "finished": "2026-12-13T12:56:22.888Z"
+    }
+  ]
+}

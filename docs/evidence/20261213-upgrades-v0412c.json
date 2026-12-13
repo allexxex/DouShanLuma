@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-13",
+  "target": "0.4.12",
+  "runtimeSha256": "a401b04a2585aec1435732c70c697239350e3b13de8f6f2c69f67b5491612665",
+  "scope": "Synthetic temporary history only. Windows packages use one receiver and three senders, with the same SQLite data before and after upgrading. The first case uses the same desktop and server component hashes as the prior 0.4.5 installation. No real chat state was modified.",
+  "cases": [
+    {
+      "suite": "Windows server, restore private conversations after an empty client restart",
+      "isolated": true,
+      "packaged": true,
+      "workerSHA256": "c718c6deab00f1a71da260964cc73e93892241ecee43159cea2bbe6a45a1d7ba",
+      "syntheticWindow": true,
+      "editor": "MSAA composer, synthetic accessible objects and keyboard",
+      "passed": [
+        "Empty startup preserved the original contact, inbound ID, receipt and unconsumed test codes",
+        "Two visible contacts switched and replied while the third remained absent",
+        "Duplicate title, repeated code and cross-sender code could not consume a held reply across restart",
+        "The held source was recovered from its original conversation and confirmed just once",
+        "Twelve concurrent submissions for three equal bodies resolved to three original receipts after restart",
+        "Final empty startup, reappearance and a second read had zero duplicate inputs or clicks"
+      ],
+      "upgrade": {
+        "version": "0.4.5",
+        "target": "0.4.12",
+        "workerSHA256": "2cdb6d934425a98e766aaf39b7b8920c03ce8709df31a1d63b17d9d800688e3b",
+        "coreSHA256": "68fabed0f423d1d1d9ac949b18defbf50f057af4d69e249948361ef3bc8a50d2",
+        "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+        "stableContacts": 3,
+        "preservedReceipts": 1
+      },
+      "coreSHA256": "7ebec9ceff349794e778bf76fb04dd4317832ab3326a9cde6061515632e9eea5",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "version": "0.4.12",
+      "restarts": 5,
+      "clicks": 9,
+      "inputs": 9,
+      "switches": 11,
+      "received": 11,
+      "ignored": 2,
+      "testReplies": 6,
+      "manualReplies": 3,
+      "pending": 0,
+      "preflights": [
+        {
+          "mode": "blocked",
+          "writable": 0,
+          "exit": 2
+        },
+        {
+          "mode": "partial",
+          "writable": 2,
+          "exit": 0
+        },
+        {
+          "mode": "ready",
+          "writable": 3,
+          "exit": 0
+        }
+      ],
+      "finished": "2026-12-13T14:03:46.4Z"
+    },
+    {
+      "suite": "Windows server, restore private conversations after an empty client restart",
+      "isolated": true,
+      "packaged": true,
+      "workerSHA256": "c718c6deab00f1a71da260964cc73e93892241ecee43159cea2bbe6a45a1d7ba",
+      "syntheticWindow": true,
+      "editor": "MSAA composer, synthetic accessible objects and keyboard",
+      "passed": [
+        "Empty startup preserved the original contact, inbound ID, receipt and unconsumed test codes",
+        "Two visible contacts switched and replied while the third remained absent",
+        "Duplicate title, repeated code and cross-sender code could not consume a held reply across restart",
+        "The held source was recovered from its original conversation and confirmed just once",
+        "Twelve concurrent submissions for three equal bodies resolved to three original receipts after restart",
+        "Final empty startup, reappearance and a second read had zero duplicate inputs or clicks"
+      ],
+      "upgrade": {
+        "version": "0.4.11",
+        "target": "0.4.12",
+        "workerSHA256": "ee2372ee56663824111775ff1dfaeb59044c2feda5ef8030fd562e6d83f9be90",
+        "coreSHA256": "fff776f5f9db3a3e1c0a4787a88394d38421c4643aab55c99f696a6c731cbf55",
+        "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+        "stableContacts": 3,
+        "preservedReceipts": 1
+      },
+      "coreSHA256": "7ebec9ceff349794e778bf76fb04dd4317832ab3326a9cde6061515632e9eea5",
+      "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "version": "0.4.12",
+      "restarts": 5,
+      "clicks": 9,
+      "inputs": 9,
+      "switches": 11,
+      "received": 11,
+      "ignored": 2,
+      "testReplies": 6,
+      "manualReplies": 3,
+      "pending": 0,
+      "preflights": [
+        {
+          "mode": "blocked",
+          "writable": 0,
+          "exit": 2
+        },
+        {
+          "mode": "partial",
+          "writable": 2,
+          "exit": 0
+        },
+        {
+          "mode": "ready",
+          "writable": 3,
+          "exit": 0
+        }
+      ],
+      "finished": "2026-12-13T14:04:10.478Z"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "state": "login_required",
+  "version": "1.1.35.0",
+  "autoReply": false,
+  "passed": [
+    "self-contained inspector from extracted zip",
+    "tray, bundled Node, IPC and WebUI with fresh user data",
+    "supervisor recovered a forcibly terminated Core",
+    "Windows job cleaned up Core on abrupt Agent exit",
+    "same data directory reopened successfully"
+  ],
+  "finished": "2026-11-23T16:24:06.1087195Z"
+}

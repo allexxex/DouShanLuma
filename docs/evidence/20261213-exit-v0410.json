@@ -1,0 +1,223 @@
+{
+  "version": "0.4.10",
+  "runtimeSHA256": "5ef1007d0f0673cc3223e162384be4efa88275360135b7db37e515b55bf42cff",
+  "workerSHA256": "ac074bb04dd9815b9302e8630f56c4de15598e55e1b3fda499545ca6414ce058",
+  "coreSHA256": "54d1c560aca1b32d7c74d3720d448dff7a109f9e71a1f8309e68d929622764b3",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "scope": "Windows ServiceChild, packaged Core, job object, real local WebSocket, simulated private contacts with a hidden Windows accessibility window. Does not contact a live account.",
+  "method": "Each run holds the first receipt until after the normal exit request, gives the second no time to confirm before the worker stops, reads the stored transcript again on restart, then checks the third contact. A 503 is required for a late settings body. An unfinished local request must not prevent shutdown.",
+  "outcome": "The first and third senders each got one action result. The second clicked reply was reconciled from history without receiving a new action result on a different socket. Only that sender retained its recovery deadline. Every send had one attempt.",
+  "trials": 12,
+  "totalConfirmed": 36,
+  "totalRestarts": 24,
+  "normalProcessExits": 36,
+  "workerInterruptionsAfterClick": 12,
+  "inputs": 36,
+  "clicks": 36,
+  "settledExitMs": [
+    307,
+    601
+  ],
+  "timedOutExitMs": [
+    1822,
+    1836
+  ],
+  "unfinishedBodyExitMs": [
+    667,
+    688
+  ],
+  "results": [
+    {
+      "finished": "2026-12-13T11:53:21.663Z",
+      "reportSHA256": "8113bd471b6fa1763c59daf853d63b4b9ab4486efad316760aa9bc44548955d6",
+      "confirmed": 3,
+      "normalMs": 476,
+      "timedOutMs": 1830,
+      "unfinishedBodyExitMs": 679,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:53:36.173Z",
+      "reportSHA256": "bd3ae7b7e375b0a5dc5c5298bb26592fd90c511abd195104991927ae9b70f3e0",
+      "confirmed": 3,
+      "normalMs": 341,
+      "timedOutMs": 1825,
+      "unfinishedBodyExitMs": 688,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:53:49.889Z",
+      "reportSHA256": "c689a7730c8d55b4fbe76d53c544342dd24e6103fd029c718f83ccb67ff1ecf0",
+      "confirmed": 3,
+      "normalMs": 382,
+      "timedOutMs": 1835,
+      "unfinishedBodyExitMs": 674,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:54:06.255Z",
+      "reportSHA256": "3d9dbdd17b75984d6a1cbe4051caf7949d1ea977813bcca8fbad4fb16364234b",
+      "confirmed": 3,
+      "normalMs": 335,
+      "timedOutMs": 1822,
+      "unfinishedBodyExitMs": 679,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:54:23.626Z",
+      "reportSHA256": "eea00e3559604de8995f3db0859034f446ed0381b83f54641e0af477913b3448",
+      "confirmed": 3,
+      "normalMs": 601,
+      "timedOutMs": 1825,
+      "unfinishedBodyExitMs": 673,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:54:38.558Z",
+      "reportSHA256": "0e205bfbee3495171e7006156fa64db77dfdfa5f4971657e027af1ad7f32c158",
+      "confirmed": 3,
+      "normalMs": 349,
+      "timedOutMs": 1829,
+      "unfinishedBodyExitMs": 680,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:54:53.292Z",
+      "reportSHA256": "66ccfe01ac9ffdce6529e91866716d22b22bbc6479fcfa58ad1d89cb16bd9381",
+      "confirmed": 3,
+      "normalMs": 406,
+      "timedOutMs": 1834,
+      "unfinishedBodyExitMs": 672,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:55:09.014Z",
+      "reportSHA256": "5d2c8a85a5e9e78db7c2814afc38bb9f8bd031103e498d2e76f5f6b9103a7e99",
+      "confirmed": 3,
+      "normalMs": 307,
+      "timedOutMs": 1833,
+      "unfinishedBodyExitMs": 687,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:55:24.545Z",
+      "reportSHA256": "24e05a22f72f6b60f14b7341ef2640991220d21d7deaee654e66ccca6ff2795a",
+      "confirmed": 3,
+      "normalMs": 475,
+      "timedOutMs": 1824,
+      "unfinishedBodyExitMs": 674,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:55:42.362Z",
+      "reportSHA256": "324d7785fa209b180607a6dea7261ea1d15b96eb152a706512f47976d8c15b16",
+      "confirmed": 3,
+      "normalMs": 520,
+      "timedOutMs": 1836,
+      "unfinishedBodyExitMs": 680,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:55:58.564Z",
+      "reportSHA256": "a4d70c00bbd036567742d76e04d9ec729227e7379fdfd5e89ca77b24595e71ca",
+      "confirmed": 3,
+      "normalMs": 573,
+      "timedOutMs": 1833,
+      "unfinishedBodyExitMs": 667,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    },
+    {
+      "finished": "2026-12-13T11:56:14.676Z",
+      "reportSHA256": "6fe71937e3e7a3b9aac5ebda0afe8971192e86f62b12c8b58fb9098251792729",
+      "confirmed": 3,
+      "normalMs": 319,
+      "timedOutMs": 1835,
+      "unfinishedBodyExitMs": 682,
+      "inputs": 3,
+      "clicks": 3,
+      "attempts": [
+        1,
+        1,
+        1
+      ],
+      "deliveredResultFrames": 2
+    }
+  ]
+}

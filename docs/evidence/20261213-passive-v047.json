@@ -1,0 +1,121 @@
+{
+  "suite": "Read-only official client, one previously approved private conversation",
+  "version": "0.4.7",
+  "workerSHA256": "af751ccca10983f19b4ca101415c4e11c600de1e718de55be4f08733ad50d494",
+  "scope": "Two independent diagnostic processes using the published Windows agent assembly. Each re-read the official window and both stores twice. Compared the saved history and preceding context with the live visible bubbles using ResumeAfter, then compared accepted inbound IDs, order and text across the desktop ledger, Core and live window. Neither process ran a sender or changed the desktop.",
+  "limits": "The formal tray remained on the version in liveStatus. Not a restart of the formal service, a new real message or a real multi-contact send. Identity refers to the local durable message ID, not a remote platform message ID.",
+  "runs": [
+    {
+      "capturedUtc": "2026-12-13T05:27:02.5256375+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "resume": {
+        "matchedInbound": 5,
+        "distinctIds": 5,
+        "tailLength": 3,
+        "newMessages": 0
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    },
+    {
+      "capturedUtc": "2026-12-13T05:27:08.6490169+00:00",
+      "version": "1.1.36.0",
+      "minimized": false,
+      "selected": true,
+      "sidebar": "confirmed",
+      "layout": {
+        "parsed": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "wrapped": true,
+        "editor": "blank",
+        "msaa": "blank"
+      },
+      "resume": {
+        "matchedInbound": 5,
+        "distinctIds": 5,
+        "tailLength": 3,
+        "newMessages": 0
+      },
+      "anyExactLabel": true,
+      "anyFormattingVariant": false,
+      "foregroundUnchanged": true
+    }
+  ],
+  "comparedWithPreUpgradeBackup": {
+    "at": "2026-12-13T05:27:08.960Z",
+    "unchanged": {
+      "contacts": true,
+      "chats": true,
+      "messages": true,
+      "outbox": true,
+      "inbox": true,
+      "attempts": true,
+      "cursor": true,
+      "tail": true,
+      "prior": true,
+      "uniquePair": true,
+      "preview": true,
+      "clock": true,
+      "justNow": true
+    },
+    "confirmedInbound": 5,
+    "unacknowledged": 0,
+    "tailLength": 3,
+    "newOutbox": 0,
+    "newAttempts": 0
+  },
+  "liveStatus": {
+    "observedUtc": "2026-12-13T05:27:11.585Z",
+    "version": "0.4.5",
+    "port": 17631,
+    "mode": "ready",
+    "detail": "visible_chat_ready",
+    "heartbeatAgeMs": 867,
+    "workerRestarts": 0,
+    "coreRestarts": 0,
+    "working": 0,
+    "pending": 0,
+    "unknown": 0,
+    "contacts": 1,
+    "writable": 1,
+    "backgroundWritable": 1,
+    "testActive": false,
+    "inbox": {
+      "initialItems": 0,
+      "newItems": 0,
+      "waitMs": 1211,
+      "missingHeader": 403,
+      "unexpectedOrigin": 403
+    },
+    "page": {
+      "status": 200,
+      "active": false,
+      "contacts": 1,
+      "selectable": 1,
+      "widths": [
+        1280,
+        680,
+        390,
+        320
+      ],
+      "errors": 0,
+      "nonGet": 0,
+      "blockedExternal": 1,
+      "loadedExternal": 0
+    }
+  },
+  "productionForwarding": false
+}

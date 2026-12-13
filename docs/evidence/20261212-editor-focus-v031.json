@@ -1,0 +1,48 @@
+{
+  "suite": "official_editor_focus_only",
+  "beforeRecovery": {
+    "version": "1.1.36.0",
+    "fromBackground": true,
+    "fromFixture": true,
+    "attempts": 3,
+    "selected": "msaa",
+    "foreground": false,
+    "ready": false,
+    "reason": "visible_editor_not_focused",
+    "restored": true,
+    "writes": 0,
+    "sends": 0,
+    "finished": "2026-12-12T17:25:25.4065555+08:00"
+  },
+  "observations": [
+    {
+      "version": "1.1.36.0",
+      "fromBackground": true,
+      "fromFixture": true,
+      "attempts": 2,
+      "selected": "uia",
+      "foreground": true,
+      "ready": true,
+      "reason": "",
+      "restored": true,
+      "writes": 0,
+      "sends": 0,
+      "finished": "2026-12-12T17:25:13.0059745+08:00"
+    },
+    {
+      "version": "1.1.36.0",
+      "fromBackground": true,
+      "fromFixture": true,
+      "attempts": 2,
+      "selected": "msaa",
+      "foreground": true,
+      "ready": true,
+      "reason": "",
+      "restored": true,
+      "writes": 0,
+      "sends": 0,
+      "finished": "2026-12-12T17:26:46.0380663+08:00"
+    }
+  ],
+  "notes": "The foreground app was our WinForms fixture. Each run confirmed the signed official window and approved chat, requested focus, then restored the fixture. MSAA can also request UIA editor focus if the document returns. No typing or send action."
+}

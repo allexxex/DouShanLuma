@@ -1,0 +1,14 @@
+{
+  "result": "pass",
+  "simulatedChildren": true,
+  "realWindowsJob": true,
+  "silenceMs": 45049,
+  "elapsedMs": 47228,
+  "healthyRestarts": 0,
+  "coreRestarts": 1,
+  "workerRestarts": 1,
+  "cleanedUp": true,
+  "finished": "2026-12-12T11:46:50.8001975Z",
+  "workerSHA256": "958a19464ecf850dc14dd6bbf6722d0acf62bfdb7875ba3899850461ef401641",
+  "runtimeSHA256": "73db21c32bb0aef41f2e2b680cb5c9ccf30cceb8d0bc96f0b569b9150c774625"
+}

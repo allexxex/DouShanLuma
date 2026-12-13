@@ -1,0 +1,203 @@
+{
+  "version": "0.4.9",
+  "runtimeSHA256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "componentSHA256": {
+    "worker": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+    "core": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+    "node": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "scenario": "Three generated senders in a hidden Windows fixture, local AstrBot and model on WSS. Reopen twice with an empty pane. No real contacts.",
+  "method": "A read-only checkpoint polls the active ledger up to 5 s before interrupting Core. The waiting time includes polling delay, not exact network latency.",
+  "previousFailure": {
+    "finished": "2026-12-13T11:27:45.025Z",
+    "reportSHA256": "84f0de5accbe32e187fc20bbba07be8f8e2d0a6434e6540ffe244fecc9daaf19",
+    "error": "Timed out: confirmed model replies 5",
+    "restarts": 1,
+    "firstConfirmed": 3,
+    "observation": "The earlier timeout had no per-action write diagnostic. The cause of that individual timeout is not proven."
+  },
+  "totals": {
+    "runs": 6,
+    "replies": 36,
+    "restartChecks": 12,
+    "checksWithCompletedTurnsStillHeld": 6,
+    "maxCheckpointWaitMs": 124,
+    "remainingAtRestart": 0
+  },
+  "runs": [
+    {
+      "completed": "2026-12-13T11:30:03.185Z",
+      "reportSHA256": "a9453a3b50d2a314b1a955b49e2ad7cfe25d7251474f5f7386c0d965ccb73bc2",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 124,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 1,
+          "waitMs": 116,
+          "remaining": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "waitMs": 0,
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T11:30:34.698Z",
+      "reportSHA256": "43f57a29ec00a379910933e0f78208c87280231a08a99dfc13d39a7ababefa80",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 125,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "waitMs": 1,
+          "remaining": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 1,
+          "waitMs": 116,
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T11:31:09.264Z",
+      "reportSHA256": "418476ec6f3bae5b1aa828377dd67ca4e20582db7c018b8d149a646a3a25e807",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 121,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 1,
+          "waitMs": 124,
+          "remaining": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "waitMs": 0,
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T11:31:42.127Z",
+      "reportSHA256": "9af7bda3b5b3be89eb8c9dd35c9815d603aebe3fc5dd4413f50072009a62884c",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 123,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "waitMs": 0,
+          "remaining": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 0,
+          "waitMs": 0,
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T11:32:16.918Z",
+      "reportSHA256": "b994f255edf9a0a7c2fae3749ab438dff6320472dcc85b99a8685b84e792c51f",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 122,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 0,
+          "waitMs": 1,
+          "remaining": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 1,
+          "waitMs": 118,
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "completed": "2026-12-13T11:32:52.745Z",
+      "reportSHA256": "176a68c853ac9e6ebf5e3018fd268f414e0027cfaaf3277f248a3192cc9dee13",
+      "confirmed": 6,
+      "inputs": 6,
+      "clicks": 6,
+      "repliesPerSender": [
+        2,
+        2,
+        2
+      ],
+      "modelCalls": 6,
+      "nativeCaptures": 125,
+      "restarts": 2,
+      "checkpoints": [
+        {
+          "confirmed": 3,
+          "inFlight": 1,
+          "waitMs": 115,
+          "remaining": 0
+        },
+        {
+          "confirmed": 6,
+          "inFlight": 1,
+          "waitMs": 115,
+          "remaining": 0
+        }
+      ]
+    }
+  ]
+}

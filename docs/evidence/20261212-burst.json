@@ -1,0 +1,63 @@
+{
+  "suite": "repeat synthetic two-contact desktop burst",
+  "target": "DslFixture",
+  "cases": [
+    {
+      "runId": "148f7c495273",
+      "order": "oldest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:12.098Z"
+    },
+    {
+      "runId": "d1dbb02fcc30",
+      "order": "newest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:18.833Z"
+    },
+    {
+      "runId": "1bd4b836d479",
+      "order": "oldest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:23.775Z"
+    },
+    {
+      "runId": "96b026e74c90",
+      "order": "newest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:30.376Z"
+    },
+    {
+      "runId": "388fcdfa45fa",
+      "order": "oldest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:35.41Z"
+    },
+    {
+      "runId": "cdf22af966e6",
+      "order": "newest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:42.024Z"
+    },
+    {
+      "runId": "d98b9db2ed37",
+      "order": "oldest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:47.037Z"
+    },
+    {
+      "runId": "aa840cfb8a8d",
+      "order": "newest-first",
+      "receipts": 4,
+      "otherSendEvents": 0,
+      "finished": "2026-12-12T08:16:53.624Z"
+    }
+  ],
+  "totalConfirmed": 32.0
+}

@@ -1,0 +1,66 @@
+{
+  "version": "0.4.12",
+  "workerSHA256": "c718c6deab00f1a71da260964cc73e93892241ecee43159cea2bbe6a45a1d7ba",
+  "coreSHA256": "7ebec9ceff349794e778bf76fb04dd4317832ab3326a9cde6061515632e9eea5",
+  "syntheticWindow": true,
+  "isolated": true,
+  "result": "pass",
+  "wallSeconds": 523,
+  "restarts": 1,
+  "received": 64,
+  "confirmed": 64,
+  "clicks": 64,
+  "keyboardBatches": 64,
+  "duplicateIncoming": 0,
+  "quietTraffic": [
+    {
+      "round": 1,
+      "reset": false,
+      "receivedWithCue": 28,
+      "maxWithCueMs": 1555,
+      "alsoActive": 4,
+      "firstIdleMs": 156175,
+      "idleAtMs": [
+        156175
+      ],
+      "quietInboundMs": [
+        157571,
+        161620,
+        166440,
+        170480
+      ],
+      "quietConfirmedMs": [
+        158039,
+        161928,
+        167060,
+        170944
+      ]
+    },
+    {
+      "round": 2,
+      "reset": true,
+      "receivedWithCue": 28,
+      "maxWithCueMs": 1708,
+      "alsoActive": 4,
+      "firstIdleMs": 156194,
+      "idleAtMs": [
+        156194,
+        217359,
+        278748,
+        340159
+      ],
+      "quietInboundMs": [
+        157031,
+        218437,
+        279836,
+        341087
+      ],
+      "quietConfirmedMs": [
+        157347,
+        218746,
+        280144,
+        341395
+      ]
+    }
+  ]
+}

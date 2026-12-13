@@ -1,0 +1,159 @@
+{
+  "result": "fail",
+  "started": "2026-12-13T14:05:18Z",
+  "checked": "2026-12-13T14:09:48.271Z",
+  "completed": 3,
+  "confirmed": 18,
+  "errors": [
+    "Timed out: all OneBot action receipts"
+  ],
+  "msaa": {
+    "captures": 252,
+    "staleSkips": 164,
+    "skipsByFrame": [
+      32,
+      33,
+      33,
+      33,
+      33
+    ],
+    "objects": 28963,
+    "maxNodes": 176,
+    "maxCaptureMs": 707
+  },
+  "maxActionWaitMs": 45022,
+  "staleFrameDelayMs": 550,
+  "workerSHA256": "45261851ec78acd3fe37592a4c98f2735533f23c0f4ccfd9c7e6fe9f236cc9ed",
+  "lastProbe": {
+    "round": 4,
+    "elapsed": 45022,
+    "trace": [
+      {
+        "ms": 27,
+        "replies": 0,
+        "pending": 6,
+        "working": 0,
+        "unknown": 0
+      },
+      {
+        "ms": 2633,
+        "replies": 0,
+        "pending": 5,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 5083,
+        "replies": 0,
+        "pending": 5,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 7532,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 10133,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 12585,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 15028,
+        "replies": 1,
+        "pending": 4,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 17626,
+        "replies": 2,
+        "pending": 3,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 20068,
+        "replies": 2,
+        "pending": 3,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 22517,
+        "replies": 2,
+        "pending": 3,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 25124,
+        "replies": 3,
+        "pending": 2,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 27584,
+        "replies": 3,
+        "pending": 2,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 30050,
+        "replies": 3,
+        "pending": 2,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 32514,
+        "replies": 4,
+        "pending": 1,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 35129,
+        "replies": 4,
+        "pending": 1,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 37597,
+        "replies": 4,
+        "pending": 1,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 40070,
+        "replies": 5,
+        "pending": 0,
+        "working": 1,
+        "unknown": 0
+      },
+      {
+        "ms": 42545,
+        "replies": 5,
+        "pending": 0,
+        "working": 1,
+        "unknown": 0
+      }
+    ]
+  }
+}

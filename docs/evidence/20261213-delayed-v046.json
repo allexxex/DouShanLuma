@@ -1,0 +1,64 @@
+{
+  "version": "0.4.6",
+  "checked": "2026-12-13T03:15:04.2369878+00:00",
+  "runtimeSHA256": "0ae56042441ec925d1bf3d90533773d2d180efa216ef0052b06939e14be9a5f1",
+  "scope": "Exact extracted ZIP. Isolated synthetic contacts. No official account access or message sends.",
+  "checks": {
+    "nodeTestsPassed": 56,
+    "current-package-runtime.json": 7,
+    "bundledFiles": 8,
+    "visibleChatGroups": 37,
+    "visibleChatRegression": "passed",
+    "msaaConfirmed": 3,
+    "capacityConfirmed": 384,
+    "webui.json": 9,
+    "console-flow.json": 10,
+    "current-packaged-desktop.json": 10,
+    "current-packaged-reentry.json": 6,
+    "delayedReplies": 12,
+    "current-packaged-visible-astrbot.json": 6,
+    "astrbot": false,
+    "visibleAstrbot": true
+  },
+  "delayed": {
+    "rounds": 2,
+    "received": 12,
+    "clicks": 12,
+    "confirmed": 12,
+    "inputs": 12,
+    "duplicateIncoming": 0,
+    "maxActionWaitMs": 9654,
+    "delayMsPerStaleFrame": 220,
+    "verifiedStorage": true,
+    "switches": 24,
+    "roundMs": {
+      "median": 17477,
+      "p95": 19044,
+      "p99": 19044,
+      "max": 19044
+    }
+  },
+  "localAstrBot": {
+    "calls": 6,
+    "receipts": 6,
+    "bySender": [
+      2,
+      2,
+      2
+    ],
+    "restarts": 2,
+    "nativeCaptures": 178,
+    "keyboard": "Isolated WinForms HWND, native oleacc capture and simulated keyboard"
+  },
+  "reports": {
+    "current-package-runtime.json": "0d7a2a12b2ba018c8a0fb871e6f5f4e9225eb8508cca8dffdb210c5a1b2bc214",
+    "current-packaged-msaa.json": "abe4b7bb953b8919604105e9ab9a2dd5deb51d662b4395b688f0841be4e4875e",
+    "current-packaged-capacity.json": "e4842924c595bbf27807b1839914ad8d14413640acc3ed78bb0695bb8ac97f9e",
+    "webui.json": "0bdb19b704d7a80b6cf5e4ac25195016940b07a4f69de35e8193e8b952f74e5f",
+    "console-flow.json": "eb1168e1dab891c4d71a0edbbdeed98f38f47b35a54f8470667eb7e411012d43",
+    "current-packaged-desktop.json": "02260e982d7f3ae7253b1204bbd5ddc222cf2c57c86fcca884324419e73e5773",
+    "current-packaged-reentry.json": "2f0816940d51392a3305f57af6a69db060e27fc1c8d6285a552019bcad9751f9",
+    "current-packaged-delayed.json": "bef44c8658d0e056d3c6cecd1cbb7fa06804a19d7173393052e8ad5aafa7d158",
+    "current-packaged-visible-astrbot.json": "1960eae0248066b004cfd9560ff8daade9000889f35c168edf74c7c3f34a16f0"
+  }
+}

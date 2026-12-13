@@ -1,0 +1,25 @@
+{
+  "version": "0.4.5",
+  "checked": "2026-12-13T00:05:45.4959149+00:00",
+  "control": "completed cuts and read-only health sample, other reports absent",
+  "correctlyIncomplete": true,
+  "rejected": [
+    "worker digest",
+    "duplicate inbound",
+    "second click",
+    "extra keyboard input",
+    "pending draft",
+    "truncated run",
+    "missing crash point",
+    "miscounted crash points",
+    "skipped layout round",
+    "no flat samples",
+    "no wrapped samples",
+    "multiple builds",
+    "online while unreachable",
+    "unrecognized mode",
+    "mode total",
+    "bad transition",
+    "unaccounted time"
+  ]
+}

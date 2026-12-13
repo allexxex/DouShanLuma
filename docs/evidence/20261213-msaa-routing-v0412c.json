@@ -1,0 +1,96 @@
+{
+  "version": "0.4.12",
+  "runtimeSHA256": "a401b04a2585aec1435732c70c697239350e3b13de8f6f2c69f67b5491612665",
+  "testDriverSHA256": "d979be7971d84cd7637c1c97dada87051c60e2590c268df025dbe7a7a53fc652",
+  "isolated": true,
+  "syntheticWindow": true,
+  "passed": [
+    "PASS a line arriving during the switch stays with the departing sender",
+    "PASS matching previews and matching cropped histories wait for distinct context across restart",
+    "PASS older repeated words before a distinct checkpoint cannot block a new line",
+    "PASS a second sender can start one line earlier than the open checkpoint",
+    "PASS a window growing during a switch cannot erase the shorter competing history",
+    "PASS a lagging preview cannot rule out the departing sender",
+    "PASS switching from an unbound chat cannot import its matching history",
+    "PASS the new transcript cannot be attributed to an old heading",
+    "PASS two cropped identical chats cannot authorize typing until context returns",
+    "PASS an old heading cannot claim another contact's matching outgoing receipt",
+    "PASS an overdue quiet contact gets a turn despite nonstop busy senders",
+    "PASS revisits after queued replies cannot starve an overdue quiet sender"
+  ],
+  "windowsReads": [
+    {
+      "captures": 47,
+      "objects": 3891,
+      "flat": 23,
+      "wrapped": 24
+    },
+    {
+      "captures": 47,
+      "objects": 4789,
+      "flat": 23,
+      "wrapped": 24
+    },
+    {
+      "captures": 21,
+      "objects": 1836,
+      "flat": 10,
+      "wrapped": 11
+    },
+    {
+      "captures": 24,
+      "objects": 2156,
+      "flat": 12,
+      "wrapped": 12
+    },
+    {
+      "captures": 25,
+      "objects": 2456,
+      "flat": 12,
+      "wrapped": 13
+    },
+    {
+      "captures": 25,
+      "objects": 2357,
+      "flat": 12,
+      "wrapped": 13
+    },
+    {
+      "captures": 35,
+      "objects": 3014,
+      "flat": 17,
+      "wrapped": 18
+    },
+    {
+      "captures": 22,
+      "objects": 1909,
+      "flat": 10,
+      "wrapped": 12
+    },
+    {
+      "captures": 20,
+      "objects": 1698,
+      "flat": 10,
+      "wrapped": 10
+    },
+    {
+      "captures": 17,
+      "objects": 1451,
+      "flat": 8,
+      "wrapped": 9
+    },
+    {
+      "captures": 87,
+      "objects": 9112,
+      "flat": 43,
+      "wrapped": 44
+    },
+    {
+      "captures": 115,
+      "objects": 13584,
+      "flat": 57,
+      "wrapped": 58
+    }
+  ],
+  "finished": "2026-12-13T14:04:05.7673734Z"
+}

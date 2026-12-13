@@ -1,0 +1,28 @@
+{
+  "selfCheck": {
+    "version": "0.4.12",
+    "result": "verified",
+    "runtimeSha256": "a401b04a2585aec1435732c70c697239350e3b13de8f6f2c69f67b5491612665",
+    "selfCheckSha256": "6845853ca387e117cd07b3bd3030ce2dcfca5aea302258345485ac3c8db11eff",
+    "reportSha256": "c42f7bb1ffe63ed904486a96fa7d3fefa69d1d06bd1475eb1817fb91f4063a08",
+    "runs": 2,
+    "confirmed": 12,
+    "ignored": 4,
+    "realContacts": false
+  },
+  "portLab": {
+    "result": "verified",
+    "version": "0.4.12",
+    "runtimeSha256": "a401b04a2585aec1435732c70c697239350e3b13de8f6f2c69f67b5491612665",
+    "selfCheckSha256": "6845853ca387e117cd07b3bd3030ce2dcfca5aea302258345485ac3c8db11eff",
+    "portLabSha256": "82c0d00e58babb99174d92bbb998eb0cd5db0451680240b2cee4c80e5694774f",
+    "reportSha256": "d4d0c101455b92b98db59494ceccf978a24d5b43e46e02d3275141b3c9992627",
+    "received": 14,
+    "confirmed": 12,
+    "ignored": 2,
+    "restarts": 2,
+    "widths": 16,
+    "realContacts": false
+  },
+  "rejectedInvalidReports": 14
+}

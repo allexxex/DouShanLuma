@@ -1,0 +1,154 @@
+{
+  "archiveSHA256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "scope": "Separate synthetic regression with hidden Windows contacts and native accessibility. Counts excluded from the six endurance groups.",
+  "timing": "Real elapsed time. Every round four quiet messages first, then 24 active plus four occasional messages, then a 60 s wait. No cue (badge, preview, clock or order) for the four quiet messages. The simulated idle flag remains true on odd rounds. On even rounds the fixture models a new 60 s interval per successful quiet reply. Quiet confirmation times start at injection, not first idle. This does not predict real Windows input timing or guarantee delivery latency.",
+  "suite": "six-sender quiet review after active message traffic",
+  "quietTraffic": [
+    {
+      "round": 1,
+      "reset": false,
+      "receivedWithCue": 28,
+      "maxWithCueMs": 5763,
+      "alsoActive": 4,
+      "firstIdleMs": 158229,
+      "idleAtMs": [
+        158229
+      ],
+      "quietInboundMs": [
+        158998,
+        163168,
+        167626,
+        172566
+      ],
+      "quietConfirmedMs": [
+        160078,
+        164397,
+        168393,
+        173180
+      ]
+    },
+    {
+      "round": 2,
+      "reset": true,
+      "receivedWithCue": 28,
+      "maxWithCueMs": 4033,
+      "alsoActive": 4,
+      "firstIdleMs": 156232,
+      "idleAtMs": [
+        156231,
+        218237,
+        280249,
+        342626
+      ],
+      "quietInboundMs": [
+        157002,
+        218855,
+        281532,
+        343706
+      ],
+      "quietConfirmedMs": [
+        158231,
+        220239,
+        282617,
+        344167
+      ]
+    },
+    {
+      "round": 3,
+      "reset": false,
+      "receivedWithCue": 28,
+      "maxWithCueMs": 6156,
+      "alsoActive": 4,
+      "firstIdleMs": 158399,
+      "idleAtMs": [
+        158398
+      ],
+      "quietInboundMs": [
+        159632,
+        164399,
+        168248,
+        172095
+      ],
+      "quietConfirmedMs": [
+        161326,
+        165629,
+        169784,
+        172860
+      ]
+    },
+    {
+      "round": 4,
+      "reset": true,
+      "receivedWithCue": 28,
+      "maxWithCueMs": 2835,
+      "alsoActive": 4,
+      "firstIdleMs": 156209,
+      "idleAtMs": [
+        156209,
+        218060,
+        279928,
+        341798
+      ],
+      "quietInboundMs": [
+        157131,
+        218835,
+        280551,
+        342723
+      ],
+      "quietConfirmedMs": [
+        158056,
+        219911,
+        281784,
+        343958
+      ]
+    }
+  ],
+  "isolated": true,
+  "syntheticWindow": true,
+  "packaged": true,
+  "requestedRounds": 4,
+  "nativeMsaa": true,
+  "dualLayoutRounds": 4,
+  "historyFrames": {
+    "flat": 1197,
+    "wrapped": 1199
+  },
+  "simulated": "Hidden synthetic WinForms provider via Windows oleacc. Simulated foreground and keyboard.",
+  "real": "Core, OneBot WS, HTTP, pipe, MTA worker, routing, SQLite, UI checks",
+  "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+  "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "started": "2026-12-13T09:34:12.967Z",
+  "completed": 4,
+  "received": 128,
+  "confirmed": 128,
+  "clicks": 128,
+  "keyboardBatches": 128,
+  "switches": 155,
+  "restarts": 1,
+  "onebot": 128,
+  "http": 0,
+  "refusedDuplicateSubmissions": 0,
+  "duplicateIncoming": 0,
+  "recoveries": {},
+  "errors": [],
+  "checked": "2026-12-13T09:51:50.349Z",
+  "wallSeconds": 1057,
+  "roundMs": {
+    "median": 178474,
+    "p95": 348680,
+    "p99": 348680,
+    "max": 348680
+  },
+  "version": "0.4.9",
+  "msaa": {
+    "captures": 2396,
+    "staleSkips": 0,
+    "objects": 364312,
+    "maxNodes": 203,
+    "maxCaptureMs": 1307
+  },
+  "remainingDraftMarkers": 0,
+  "verifiedStorage": true,
+  "result": "pass"
+}

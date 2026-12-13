@@ -1,0 +1,113 @@
+{
+  "scope": "Two pre-release builds with a deterministic virtual clock, not wall time. After Bob, Cara, Bob, Bob, Bob receive a verified response each, a duplicate incoming text must also be found in Alice without a sidebar hint. elapsed is a synthetic clock offset in ms. hidden includes the original and the quiet duplicate. No real window or keyboard.",
+  "early": {
+    "worker": "e6cf686e7269079f6c2fb7f9e6ef399a2b2cb76d85b5bebcf5097b4604b14c2f",
+    "turns": [
+      {
+        "turn": 1,
+        "expected": "Bob",
+        "open": "Bob",
+        "switches": 1,
+        "elapsed": 8100,
+        "hidden": 1,
+        "inputs": 1,
+        "clicks": 1
+      },
+      {
+        "turn": 2,
+        "expected": "Cara",
+        "open": "Cara",
+        "switches": 2,
+        "elapsed": 16200,
+        "hidden": 1,
+        "inputs": 2,
+        "clicks": 2
+      },
+      {
+        "turn": 3,
+        "expected": "Bob",
+        "open": "Bob",
+        "switches": 3,
+        "elapsed": 24300,
+        "hidden": 1,
+        "inputs": 3,
+        "clicks": 3
+      },
+      {
+        "turn": 4,
+        "expected": "Bob",
+        "open": "Alice",
+        "switches": 4,
+        "elapsed": 32400,
+        "hidden": 2,
+        "inputs": 4,
+        "clicks": 4
+      },
+      {
+        "turn": 5,
+        "expected": "Bob",
+        "open": "Bob",
+        "switches": 5,
+        "elapsed": 40500,
+        "hidden": 2,
+        "inputs": 5,
+        "clicks": 5
+      }
+    ]
+  },
+  "mixed": {
+    "worker": "b762ccb4c7714824d273a7c0a314a516e64d2fcf53780a4313e6e7f8126ef223",
+    "turns": [
+      {
+        "turn": 1,
+        "expected": "Bob",
+        "open": "Bob",
+        "switches": 1,
+        "elapsed": 8100,
+        "hidden": 1,
+        "inputs": 1,
+        "clicks": 1
+      },
+      {
+        "turn": 2,
+        "expected": "Cara",
+        "open": "Cara",
+        "switches": 2,
+        "elapsed": 16200,
+        "hidden": 1,
+        "inputs": 2,
+        "clicks": 2
+      },
+      {
+        "turn": 3,
+        "expected": "Bob",
+        "open": "Bob",
+        "switches": 3,
+        "elapsed": 24300,
+        "hidden": 1,
+        "inputs": 3,
+        "clicks": 3
+      },
+      {
+        "turn": 4,
+        "expected": "Bob",
+        "open": "Bob",
+        "switches": 3,
+        "elapsed": 32400,
+        "hidden": 1,
+        "inputs": 4,
+        "clicks": 4
+      },
+      {
+        "turn": 5,
+        "expected": "Bob",
+        "open": "Alice",
+        "switches": 4,
+        "elapsed": 40500,
+        "hidden": 2,
+        "inputs": 5,
+        "clicks": 5
+      }
+    ]
+  }
+}

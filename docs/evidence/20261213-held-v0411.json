@@ -1,0 +1,187 @@
+{
+  "version": "0.4.11",
+  "scope": "Three independent slow WebSocket result trials. Each uses three simulated senders with identical text, the packaged service and Windows accessibility on a hidden form. Input is simulated. Unknown results are reconciled without retrying the click.",
+  "runtimeSHA256": "f79b6055b716124749c64ad1b24caee2735e3594df2d24a425d9c18cb2eea57f",
+  "workerSHA256": "ee2372ee56663824111775ff1dfaeb59044c2feda5ef8030fd562e6d83f9be90",
+  "coreSHA256": "fff776f5f9db3a3e1c0a4787a88394d38421c4643aab55c99f696a6c731cbf55",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "realContacts": false,
+  "realKeyboard": false,
+  "isolated": true,
+  "runs": [
+    {
+      "restarts": 1,
+      "stages": [
+        {
+          "uid": 1,
+          "toClickMs": 494,
+          "heartbeatAgeMs": 21014,
+          "mode": "offline",
+          "heldMs": 20362,
+          "toResultMs": 21069,
+          "retcode": 0
+        },
+        {
+          "uid": 2,
+          "toClickMs": 483,
+          "heartbeatAgeMs": 20997,
+          "mode": "offline",
+          "preReconcile": "unknown",
+          "attemptsBefore": 1,
+          "heldMs": 24786,
+          "toResultMs": 25223,
+          "retcode": 1502
+        },
+        {
+          "uid": 3,
+          "toResultMs": 1210,
+          "retcode": 0
+        }
+      ],
+      "inputs": 3,
+      "clicks": 3,
+      "switches": 4,
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 24,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 20,
+          "starts": 1
+        }
+      ],
+      "received": 3,
+      "confirmed": 3,
+      "uniqueReceipts": 3,
+      "attempts": 3,
+      "frames": 3,
+      "successes": 2,
+      "unconfirmedAtDeadline": 1,
+      "unconfirmedAfterReconciliation": 0,
+      "postRestartClicks": 0,
+      "verifiedStorage": true,
+      "finished": "2026-12-13T12:32:35.482Z"
+    },
+    {
+      "restarts": 1,
+      "stages": [
+        {
+          "uid": 1,
+          "toClickMs": 737,
+          "heartbeatAgeMs": 21236,
+          "mode": "offline",
+          "heldMs": 20363,
+          "toResultMs": 21594,
+          "retcode": 0
+        },
+        {
+          "uid": 2,
+          "toClickMs": 1118,
+          "heartbeatAgeMs": 21753,
+          "mode": "offline",
+          "preReconcile": "unknown",
+          "attemptsBefore": 1,
+          "heldMs": 24069,
+          "toResultMs": 25108,
+          "retcode": 1502
+        },
+        {
+          "uid": 3,
+          "toResultMs": 583,
+          "retcode": 0
+        }
+      ],
+      "inputs": 3,
+      "clicks": 3,
+      "switches": 4,
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 22,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 17,
+          "starts": 1
+        }
+      ],
+      "received": 3,
+      "confirmed": 3,
+      "uniqueReceipts": 3,
+      "attempts": 3,
+      "frames": 3,
+      "successes": 2,
+      "unconfirmedAtDeadline": 1,
+      "unconfirmedAfterReconciliation": 0,
+      "postRestartClicks": 0,
+      "verifiedStorage": true,
+      "finished": "2026-12-13T12:47:45.847Z"
+    },
+    {
+      "restarts": 1,
+      "stages": [
+        {
+          "uid": 1,
+          "toClickMs": 975,
+          "heartbeatAgeMs": 21516,
+          "mode": "offline",
+          "heldMs": 20357,
+          "toResultMs": 21512,
+          "retcode": 0
+        },
+        {
+          "uid": 2,
+          "toClickMs": 1353,
+          "heartbeatAgeMs": 21987,
+          "mode": "offline",
+          "preReconcile": "unknown",
+          "attemptsBefore": 1,
+          "heldMs": 23923,
+          "toResultMs": 25153,
+          "retcode": 1502
+        },
+        {
+          "uid": 3,
+          "toResultMs": 2541,
+          "retcode": 0
+        }
+      ],
+      "inputs": 3,
+      "clicks": 3,
+      "switches": 4,
+      "cleanCoreExits": [
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 26,
+          "starts": 1
+        },
+        {
+          "exitCode": 0,
+          "pulsed": true,
+          "elapsedMs": 23,
+          "starts": 1
+        }
+      ],
+      "received": 3,
+      "confirmed": 3,
+      "uniqueReceipts": 3,
+      "attempts": 3,
+      "frames": 3,
+      "successes": 2,
+      "unconfirmedAtDeadline": 1,
+      "unconfirmedAfterReconciliation": 0,
+      "postRestartClicks": 0,
+      "verifiedStorage": true,
+      "finished": "2026-12-13T12:49:01.529Z"
+    }
+  ]
+}

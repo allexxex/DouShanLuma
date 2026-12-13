@@ -1,0 +1,15 @@
+{
+  "suite": "astrbot_fixture",
+  "runId": "2799ce456f32",
+  "passed": [
+    "authenticated reverse WebSocket and live UIA desktop",
+    "real AstrBot model reply routed to A and confirmed by UIA",
+    "four interleaved A/B messages matched to individual model completions and UI receipts"
+  ],
+  "transport": "wss, certificate chain and loopback IP SAN verified",
+  "input": "你好。",
+  "reply": "你好，有什么可以帮你？",
+  "model": "dsl-test",
+  "completionTokens": 43,
+  "finished": "2026-12-12T08:13:20.530Z"
+}

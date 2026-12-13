@@ -1,0 +1,54 @@
+{
+  "scope": "Isolated Windows UIA, two simulated private contacts, packaged components and local OneBot peer. No live chat. The ordinary restart is also a preflight check. These runs are excluded from long-run totals.",
+  "version": "0.4.9",
+  "runtimeSha256": "114a62d4627d81b012b906042037b4ce88b60550c78173bb1fa8aaa15aa0b241",
+  "workerSHA256": "6898b592268cf1ab7965821f0f99093c3ec47d5681c526f1ca1cf598de4fbaf5",
+  "coreSHA256": "ff870ddb03063fbbea66a7170fc43c1e347eaf53f6df0293e9dcb9dc757b1333",
+  "nodeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "initialObservation": {
+    "result": "fail",
+    "observed": "2026-12-13T11:06:16.522Z",
+    "reportSHA256": "fc03ab355b17e99129d9cf38399aa9239becea9aeb295598346a9dd40961dd0e",
+    "phase": "both background replies after full restart timed out",
+    "limitMs": 30000,
+    "received": 8,
+    "confirmed": 7,
+    "afterTimeoutSamples": 40,
+    "lastObservationMs": 69387,
+    "inboxQueued": 1,
+    "uncertainty": "The old test shut down as soon as the queue showed an uncertain receipt. It did not record whether the OneBot response had arrived before disconnecting. No claim that it was lost in this particular run."
+  },
+  "intentionalDisconnect": {
+    "result": "pass",
+    "observed": "2026-12-13T11:17:01.773Z",
+    "reportSHA256": "bc3823cd6df8170f57a04c4afdcd2028e6f33b4b73eed97e48b37b9cd20ef3cf",
+    "checks": 13,
+    "command": "node tests/windows-e2e/run.mjs --newest-first --lose-unknown-result",
+    "stage": "Break the local WebSocket after a pending click and before the uncertain result. Reconcile the old click after a full restart, deliver B's new message, and verify A remains the only queued contact until recovery.",
+    "otherMs": 5308,
+    "waitMs": 164071,
+    "samples": 162,
+    "queued": 1,
+    "remainingRecoveryCheck": "No old result on a new connection. The wait is the remaining portion of the 190 s recovery window, observed separately from ordinary delivery.",
+    "confirmedMsAfterGate": 3343,
+    "actionResults": 2
+  },
+  "ordinary": {
+    "result": "pass",
+    "observed": "2026-12-13T11:24:30.361Z",
+    "reportSHA256": "6f5fa8a02dd1e7d4532bfd87eba253fad90fddc1e6f150f3350136cb0ef4b9a9",
+    "checks": 13,
+    "command": "node tests/windows-e2e/run.mjs --newest-first",
+    "resultCodeBeforeRestart": 1502,
+    "uncertainResultWaitMs": 0,
+    "oldReceiptReconciledMs": 14199,
+    "bothConfirmedMs": 5653,
+    "limitMs": 30000,
+    "actionResults": 2
+  },
+  "checks": [
+    "Original delayed reply still appears exactly once after the restart.",
+    "The next pair of repeated texts belongs to the original two contacts but has new IDs and independent OneBot results.",
+    "No production timeouts or recovery gates changed."
+  ]
+}

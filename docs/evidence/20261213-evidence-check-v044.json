@@ -1,0 +1,39 @@
+{
+  "scope": "negative controls using disposable copies of an isolated cuts run and a local health sample",
+  "version": "0.4.4",
+  "rejected": [
+    "changed worker",
+    "duplicate inbound",
+    "extra click",
+    "missing draft cleanup",
+    "early finish",
+    "missing crash boundary",
+    "inconsistent cuts",
+    "wrong service version",
+    "mode count mismatch",
+    "unaccounted interval",
+    "invalid state transition"
+  ],
+  "correctlyIncomplete": true,
+  "checked": "2026-12-12T17:27:00.3311991+00:00",
+  "runtimeSha256": "1092bd05dac9fcf14964dd48e70253be00e6c6cccdfad76d47ff984478a10c46",
+  "renderer": {
+    "mode": "progress only",
+    "widths": [
+      1280,
+      1024,
+      880,
+      846,
+      840,
+      768,
+      640,
+      548,
+      390,
+      375,
+      320
+    ],
+    "panelsOpened": 6,
+    "externalRequests": 0
+  },
+  "observedStatus": "not_ready/target_row_missing"
+}

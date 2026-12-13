@@ -1,0 +1,85 @@
+{
+  "version": "0.4.12",
+  "candidate": "candidate0412a",
+  "promoted": false,
+  "syntheticOnly": true,
+  "runtimeSha256": "5abf63345741bfa4cd65071a194b5009192aa909e5194b26af7c7096682ba24b",
+  "entries": [
+    {
+      "tag": "cuts",
+      "workerSHA256": "0fb25f73ee025d7667a14a571739242b5af31e76b0c67c7959f708f0cc4bd852",
+      "round": 7,
+      "received": 40,
+      "confirmed": 40,
+      "issue": [
+        "Timed out: all inbound 8"
+      ],
+      "details": [
+        "visible_waiting_for_conversation",
+        "visible_waiting_for_conversation",
+        "visible_waiting_for_conversation",
+        "visible_waiting_for_conversation",
+        "visible_source_ambiguous",
+        "visible_waiting_for_conversation"
+      ],
+      "expected": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "observed": {
+        "ms": 3721,
+        "counts": [
+          1,
+          3,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "limit": 35000
+    },
+    {
+      "tag": "msaa",
+      "workerSHA256": "0fb25f73ee025d7667a14a571739242b5af31e76b0c67c7959f708f0cc4bd852",
+      "round": 13,
+      "received": 78,
+      "confirmed": 78,
+      "issue": [
+        "Timed out: all inbound 8"
+      ],
+      "details": [
+        "visible_waiting_for_conversation",
+        "visible_waiting_for_conversation",
+        "visible_waiting_for_conversation",
+        "visible_waiting_for_conversation",
+        "visible_source_ambiguous",
+        "visible_waiting_for_conversation"
+      ],
+      "expected": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "observed": {
+        "ms": 7601,
+        "counts": [
+          1,
+          3,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "limit": 35000
+    }
+  ]
+}
